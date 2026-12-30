@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Locked } from "@/components/Locked";
+import { SoundTest } from "@/components/hoc/ui";
+import { LockedUnit } from "@/components/Locked";
 import { Pic } from "@/components/Pic";
 import { UnitPath } from "@/components/UnitPath";
 import { openUnit } from "@/lib/access";
@@ -12,8 +13,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return { title: u ? `Unit ${u.number}: ${u.title}` : "Bài học" };
 }
 export default async function Page({ params }: P) {
-  const { unit, student, locked } = await openUnit((await params).unit);
-  if (locked) return <Locked title="Bài này cần tài khoản" text="Bé đang học thử Unit 1. Bố mẹ tạo tài khoản miễn phí để mở mọi bài và lưu tiến độ của bé." />;
+  const { unit, student, signedIn, total, lock } = await openUnit((await params).unit);
+  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} signedIn={signedIn} />;
   const done = student ? (await doneKinds(student.id))[unit.id] ?? [] : null;
   return (
     <div className="space-y-6">
@@ -28,6 +29,7 @@ export default async function Page({ params }: P) {
           {unit.vocab.slice(0, 8).map((v) => <li key={v.id} className="flex w-18 flex-col items-center rounded-2xl bg-white/80 p-2"><Pic src={v.image} emoji={v.emoji} className="h-10 w-10" /><span lang="en" className="text-center text-xs font-extrabold text-brand-dark">{v.word}</span></li>)}
         </ul>
       </header>
+      <SoundTest />
       <UnitPath unit={unit.id} done={done} />
       <section className="grid gap-4 md:grid-cols-2">
         <div className="card"><h2 className="text-lg font-black text-brand-dark">Chơi cùng bố mẹ</h2><p className="mt-1 font-semibold text-slate-700">{unit.activity}</p></div>

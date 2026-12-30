@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Player } from "@/components/hoc/Player";
-import { Locked } from "@/components/Locked";
+import { LockedUnit } from "@/components/Locked";
 import { openUnit } from "@/lib/access";
 import { ACTIVITIES } from "@/lib/activities";
 import { shuffle } from "@/lib/content";
@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function Page({ params }: P) {
   const p = await params;
   if (!ACTIVITIES.some((a) => a.kind === p.kind)) notFound();
-  const { unit, student, locked } = await openUnit(p.unit);
-  if (locked) return <Locked title="Bài này cần tài khoản" text="Bố mẹ tạo tài khoản miễn phí để mở mọi bài và lưu tiến độ của bé." />;
+  const { unit, student, signedIn, total, lock } = await openUnit(p.unit);
+  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} signedIn={signedIn} />;
   const of = (t: string) => unit.exercises.filter((e) => e.type === t);
   const word = (w: string) => unit.vocab.find((v) => v.word === w)!;
   const listen = shuffle(of("listen_choose")).map((e) => ({

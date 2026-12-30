@@ -99,7 +99,7 @@ async function grade(c: PoolClient, studentId: number, unitPk: number | null, r:
       seen.add(a.exercise);
       const { rows: [e] } = await c.query(
         `SELECT e.id, e.vocab_id, e.payload, e.unit_id FROM exercises e JOIN units u ON u.id = e.unit_id
-         WHERE e.ext_id = $1 AND u.status = 'published' AND ($2::int IS NULL OR e.unit_id = $2)`, [a.exercise, unitPk]);
+         WHERE e.ext_id = $1 AND u.status = 'published' AND (e.unit_id = $2 OR ($2::int IS NULL AND EXISTS (SELECT 1 FROM vocab_progress p WHERE p.student_id = $3 AND p.vocab_id = e.vocab_id)))`, [a.exercise, unitPk, studentId]);
       if (!e) throw new ApiError(400, "Câu hỏi không thuộc bài học này.");
       let ok = true;
       if (Array.isArray(a.pairs)) {

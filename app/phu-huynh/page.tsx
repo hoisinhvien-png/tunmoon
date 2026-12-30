@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { redirect } from "next/navigation";
 import { ParentPanel, type Report } from "@/components/ParentPanel";
+import { Locked } from "@/components/Locked";
 import { PinGate } from "@/components/forms";
 import { KINDS } from "@/lib/activities";
 import { getSession, listStudents } from "@/lib/auth";
@@ -9,7 +9,7 @@ import { q, TODAY } from "@/lib/db";
 export const metadata: Metadata = { title: "Góc Phụ huynh" };
 export default async function Page() {
   const s = await getSession();
-  if (!s) redirect("/dang-nhap");
+  if (!s) return <Locked title="Góc Phụ huynh" text="Bố mẹ xem số phút học, từ bé hay sai và đặt giới hạn thời gian. Cần tài khoản miễn phí để lưu kết quả của bé." />;
   if (!s.parentOpen) return <PinGate />;
   const list = await listStudents(s.accountId);
   const reports: Report[] = await Promise.all(list.map(async (p) => {

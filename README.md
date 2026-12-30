@@ -26,6 +26,10 @@ Mỗi lần Vercel dựng bản chính thức (nhánh `main`), app tự tạo b�
 
 Không đưa tệp `.env`, mật khẩu hay token lên GitHub. `.gitignore` đã chặn `.env` khi dùng Git, nhưng **không chặn khi kéo thả tệp trên trang GitHub**.
 
+## Mức mở bài
+
+Khách học thử 2 bài đầu của mỗi lớp. Người đã đăng nhập học tối đa 60% số bài của mỗi lớp, làm tròn xuống (lớp 1: 10 trên 17 bài). Giáo viên và quản trị xem được mọi bài. Muốn đổi thì sửa `GUEST_UNITS` và `ACCOUNT_PERCENT` ở đầu tệp `lib/access.ts`.
+
 ## Nội dung
 
 Câu ví dụ, hội thoại, vần điệu và bài tập là tự soạn. Đây là sản phẩm độc lập, không phải của Nhà xuất bản Giáo dục Việt Nam hay Macmillan. Giấy phép hình, giọng đọc và phông chữ: `GIAY-PHEP-BEN-THU-BA.md`.

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { hasVietnamese, speak, speakVi } from "../audio";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { hasVietnamese, isBlocked, onBlocked, replay, speak, speakVi } from "../audio";
 
 /** Khung chung của một hoạt động: nút thoát, thanh tiến độ, câu hướng dẫn có nút nghe tiếng Việt. */
 export function Frame({ back, step, total, guide, children }: { back: string; step: number; total: number; guide: string; children: React.ReactNode }) {
@@ -26,7 +26,31 @@ export function Frame({ back, step, total, guide, children }: { back: string; st
         <h1 className="text-xl font-black text-balance text-brand-dark sm:text-2xl">{guide}</h1>
         {vi && <button onClick={() => void speakVi(guide)} aria-label="Nghe hướng dẫn tiếng Việt" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-amber-100 hover:bg-amber-200"><SpeakerSvg className="h-6 w-6 text-amber-800" /></button>}
       </div>
+      <SoundOff />
       {children}
+    </div>
+  );
+}
+
+/** Hiện khi trình duyệt chặn tiếng: bé chạm một lần là nghe được. */
+function SoundOff() {
+  const off = useSyncExternalStore(onBlocked, isBlocked, () => false);
+  if (!off) return null;
+  return <button type="button" onClick={() => void replay()} className="flex min-h-14 w-full animate-pop items-center justify-center gap-3 rounded-2xl border-2 border-amber-300 bg-amber-50 px-4 text-lg font-black text-amber-900"><SpeakerSvg />Chạm vào đây để bật tiếng</button>;
+}
+
+/** Thử loa ở đầu bài học, kèm cách sửa khi máy không ra tiếng. */
+export function SoundTest() {
+  const [s, setS] = useState<"" | "playing" | "done" | "fail">("");
+  const test = async () => { setS("playing"); setS((await speak("Great job!", { unit: "chung" })) ? "done" : "fail"); };
+  return (
+    <div className="flex flex-col items-start gap-3 rounded-2xl border border-sky-200 bg-white p-4 sm:flex-row sm:items-center">
+      <button type="button" onClick={() => void test()} className="btn-soft shrink-0"><SpeakerSvg />{s === "playing" ? "Đang phát..." : "Thử loa"}</button>
+      <p role="status" className="font-semibold text-slate-700">
+        {s === "done" ? <>App vừa phát xong câu &ldquo;Great job!&rdquo;. Nếu bé không nghe thấy: tăng âm lượng, gạt nút im lặng trên iPhone, tắt tai nghe Bluetooth, hoặc bấm chuột phải vào thẻ trang và chọn bật tiếng.</>
+          : s === "fail" ? <>Trình duyệt này không phát được tiếng. Bố mẹ mở trang bằng Chrome hoặc Safari, không mở trong Zalo hay Facebook.</>
+          : "Bấm để kiểm tra bé có nghe được giọng đọc không."}
+      </p>
     </div>
   );
 }
