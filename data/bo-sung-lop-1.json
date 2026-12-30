@@ -1,0 +1,533 @@
+{
+ "l1-u01": {
+  "ipa": {
+   "ball": "/bɔːl/",
+   "bike": "/baɪk/",
+   "book": "/bʊk/",
+   "boy": "/bɔɪ/"
+  },
+  "phonics": {
+   "letter": "b",
+   "sound": "/b/",
+   "tipVi": "Mím hai môi rồi bật ra: b, b, b."
+  },
+  "chant": [
+   {
+    "en": "Bounce, bounce, bounce the ball!",
+    "vi": "Nảy, nảy, nảy quả bóng!"
+   },
+   {
+    "en": "Ride, ride, ride the bike!",
+    "vi": "Đạp, đạp, đạp chiếc xe!"
+   },
+   {
+    "en": "Open, open, open the book!",
+    "vi": "Mở, mở, mở quyển sách!"
+   },
+   {
+    "en": "Hi, boy! Come and play!",
+    "vi": "Chào cậu bé! Lại đây chơi nào!"
+   }
+  ]
+ },
+ "l1-u02": {
+  "ipa": {
+   "cake": "/keɪk/",
+   "car": "/kɑːr/",
+   "cat": "/kæt/",
+   "cup": "/kʌp/"
+  },
+  "phonics": {
+   "letter": "c",
+   "sound": "/k/",
+   "tipVi": "Âm bật ra từ cuống họng: c, c, c."
+  },
+  "chant": [
+   {
+    "en": "A cat, a cat, a little cat,",
+    "vi": "Một chú mèo, chú mèo nhỏ,"
+   },
+   {
+    "en": "Sits in a car with a cup.",
+    "vi": "Ngồi trong ô tô với cái cốc."
+   },
+   {
+    "en": "A cake, a cake, a yummy cake,",
+    "vi": "Một cái bánh, chiếc bánh ngon,"
+   },
+   {
+    "en": "Cat, cat, eat it up!",
+    "vi": "Mèo ơi, ăn hết nào!"
+   }
+  ]
+ },
+ "l1-u03": {
+  "ipa": {
+   "apple": "/ˈæpəl/",
+   "bag": "/bæɡ/",
+   "can": "/kæn/",
+   "hat": "/hæt/"
+  },
+  "phonics": {
+   "letter": "a",
+   "sound": "/æ/",
+   "tipVi": "Há miệng rộng và ngang: a, a, a."
+  },
+  "chant": [
+   {
+    "en": "An apple in my bag,",
+    "vi": "Một quả táo trong túi,"
+   },
+   {
+    "en": "A hat on my head,",
+    "vi": "Một cái mũ trên đầu,"
+   },
+   {
+    "en": "A can in my hand,",
+    "vi": "Một cái lon trong tay,"
+   },
+   {
+    "en": "And I'm so glad!",
+    "vi": "Và mình thật vui!"
+   }
+  ]
+ },
+ "l1-u04": {
+  "ipa": {
+   "desk": "/desk/",
+   "dog": "/dɔːɡ/",
+   "door": "/dɔːr/",
+   "duck": "/dʌk/"
+  },
+  "phonics": {
+   "letter": "d",
+   "sound": "/d/",
+   "tipVi": "Đầu lưỡi chạm sau răng trên rồi bật ra: d, d, d."
+  },
+  "chant": [
+   {
+    "en": "Knock, knock, on the door!",
+    "vi": "Cốc, cốc, gõ cửa!"
+   },
+   {
+    "en": "A dog and a duck on the floor!",
+    "vi": "Chó và vịt ngồi trên sàn!"
+   },
+   {
+    "en": "The dog is by the desk,",
+    "vi": "Chó ở bên bàn học,"
+   },
+   {
+    "en": "The duck says quack once more!",
+    "vi": "Vịt kêu quác thêm lần nữa!"
+   }
+  ]
+ },
+ "l1-u05": {
+  "ipa": {
+   "chicken": "/ˈtʃɪkɪn/",
+   "chips": "/tʃɪps/",
+   "fish": "/fɪʃ/",
+   "milk": "/mɪlk/"
+  },
+  "phonics": {
+   "letter": "i",
+   "sound": "/ɪ/",
+   "tipVi": "Miệng hơi mỉm cười, đọc thật ngắn: i, i, i."
+  },
+  "chant": [
+   {
+    "en": "Chicken and chips,",
+    "vi": "Thịt gà và khoai tây chiên,"
+   },
+   {
+    "en": "Yum, yum, yum!",
+    "vi": "Ngon, ngon, ngon!"
+   },
+   {
+    "en": "Fish and milk,",
+    "vi": "Cá và sữa,"
+   },
+   {
+    "en": "In my little tum!",
+    "vi": "Vào cái bụng nhỏ!"
+   }
+  ]
+ },
+ "l1-u06": {
+  "ipa": {
+   "bell": "/bel/",
+   "pen": "/pen/",
+   "pencil": "/ˈpensəl/",
+   "red": "/red/"
+  },
+  "phonics": {
+   "letter": "e",
+   "sound": "/e/",
+   "tipVi": "Mở miệng vừa phải, đọc ngắn: e, e, e."
+  },
+  "chant": [
+   {
+    "en": "Ding, ding, ding, hear the bell!",
+    "vi": "Reng, reng, reng, nghe chuông kìa!"
+   },
+   {
+    "en": "A red, red pen, it writes so well.",
+    "vi": "Cây bút đỏ, viết thật đẹp."
+   },
+   {
+    "en": "A pencil for me, a pencil for you,",
+    "vi": "Bút chì cho mình, bút chì cho bạn,"
+   },
+   {
+    "en": "Ding, ding, ding, hear the bell!",
+    "vi": "Reng, reng, reng, nghe chuông kìa!"
+   }
+  ]
+ },
+ "l1-u07": {
+  "ipa": {
+   "garden": "/ˈɡɑːrdən/",
+   "gate": "/ɡeɪt/",
+   "girl": "/ɡɜːrl/",
+   "goat": "/ɡoʊt/"
+  },
+  "phonics": {
+   "letter": "g",
+   "sound": "/ɡ/",
+   "tipVi": "Âm bật ra từ cuống họng, cổ họng rung: g, g, g."
+  },
+  "chant": [
+   {
+    "en": "Open the gate, one, two, three!",
+    "vi": "Mở cổng ra, một, hai, ba!"
+   },
+   {
+    "en": "A goat in the garden looks at me!",
+    "vi": "Chú dê trong vườn nhìn mình!"
+   },
+   {
+    "en": "Hello, goat! says the girl.",
+    "vi": "Cô bé nói: Chào dê nhé!"
+   },
+   {
+    "en": "Go, goat, go! Run and be free!",
+    "vi": "Đi nào dê ơi! Chạy chơi thoải mái!"
+   }
+  ]
+ },
+ "l1-u08": {
+  "ipa": {
+   "hair": "/her/",
+   "hand": "/hænd/",
+   "head": "/hed/",
+   "horse": "/hɔːrs/"
+  },
+  "phonics": {
+   "letter": "h",
+   "sound": "/h/",
+   "tipVi": "Thở nhẹ ra như hà hơi vào gương: h, h, h."
+  },
+  "chant": [
+   {
+    "en": "Touch your head, touch your hair,",
+    "vi": "Chạm vào đầu, chạm vào tóc,"
+   },
+   {
+    "en": "Wave your hand in the air!",
+    "vi": "Vẫy tay lên cao nào!"
+   },
+   {
+    "en": "Ride a horse, clip, clop, clip,",
+    "vi": "Cưỡi ngựa, lộc cộc, lộc cộc,"
+   },
+   {
+    "en": "Ride it here and ride it there!",
+    "vi": "Cưỡi qua đây, cưỡi qua kia!"
+   }
+  ]
+ },
+ "l1-u09": {
+  "ipa": {
+   "clocks": "/klɑːks/",
+   "locks": "/lɑːks/",
+   "mops": "/mɑːps/",
+   "pots": "/pɑːts/"
+  },
+  "phonics": {
+   "letter": "o",
+   "sound": "/ɑː/",
+   "tipVi": "Há miệng tròn và to: o, o, o."
+  },
+  "chant": [
+   {
+    "en": "Tick, tock, tick, tock, clocks!",
+    "vi": "Tích tắc, tích tắc, đồng hồ!"
+   },
+   {
+    "en": "Click, clock, click, clock, locks!",
+    "vi": "Lách cách, lách cách, ổ khoá!"
+   },
+   {
+    "en": "Swish, swish, swish, mops!",
+    "vi": "Sột soạt, sột soạt, cây lau nhà!"
+   },
+   {
+    "en": "Clang, clang, clang, pots!",
+    "vi": "Leng keng, leng keng, những cái nồi!"
+   }
+  ]
+ },
+ "l1-u10": {
+  "ipa": {
+   "mango": "/ˈmæŋɡoʊ/",
+   "monkey": "/ˈmʌŋki/",
+   "mother": "/ˈmʌðər/",
+   "mouse": "/maʊs/"
+  },
+  "phonics": {
+   "letter": "m",
+   "sound": "/m/",
+   "tipVi": "Mím môi và ngân trong mũi: m, m, m."
+  },
+  "chant": [
+   {
+    "en": "Mmm, a mango, sweet for me!",
+    "vi": "Ưm, quả xoài, ngọt quá!"
+   },
+   {
+    "en": "A monkey sits up in the tree.",
+    "vi": "Chú khỉ ngồi trên cây."
+   },
+   {
+    "en": "A little mouse says peep, peep, peep,",
+    "vi": "Chuột nhỏ kêu chít, chít, chít,"
+   },
+   {
+    "en": "My mother smiles and looks at me.",
+    "vi": "Mẹ mỉm cười nhìn mình."
+   }
+  ]
+ },
+ "l1-u11": {
+  "ipa": {
+   "bus": "/bʌs/",
+   "run": "/rʌn/",
+   "sun": "/sʌn/",
+   "truck": "/trʌk/"
+  },
+  "phonics": {
+   "letter": "u",
+   "sound": "/ʌ/",
+   "tipVi": "Mở miệng nhẹ, đọc ngắn: u, u, u."
+  },
+  "chant": [
+   {
+    "en": "Run, run, run in the sun!",
+    "vi": "Chạy, chạy, chạy dưới nắng!"
+   },
+   {
+    "en": "Here comes a bus, oh, what fun!",
+    "vi": "Xe buýt đến rồi, vui quá!"
+   },
+   {
+    "en": "Here comes a truck, beep, beep, beep!",
+    "vi": "Xe tải đến rồi, bíp, bíp, bíp!"
+   },
+   {
+    "en": "Stop and look, everyone!",
+    "vi": "Dừng lại và nhìn nhé, các bạn!"
+   }
+  ]
+ },
+ "l1-u12": {
+  "ipa": {
+   "lake": "/leɪk/",
+   "leaf": "/liːf/",
+   "lemons": "/ˈlemənz/",
+   "lion": "/ˈlaɪən/"
+  },
+  "phonics": {
+   "letter": "l",
+   "sound": "/l/",
+   "tipVi": "Đầu lưỡi chạm sau răng trên và giữ: l, l, l."
+  },
+  "chant": [
+   {
+    "en": "Look, look, look at the lake!",
+    "vi": "Nhìn, nhìn, nhìn cái hồ kìa!"
+   },
+   {
+    "en": "A lion sleeps, now he's awake!",
+    "vi": "Sư tử đang ngủ, giờ thức rồi!"
+   },
+   {
+    "en": "A leaf falls down on his nose,",
+    "vi": "Chiếc lá rơi xuống mũi nó,"
+   },
+   {
+    "en": "Lemons for lemonade we make!",
+    "vi": "Mình lấy chanh pha nước uống!"
+   }
+  ]
+ },
+ "l1-u13": {
+  "ipa": {
+   "bananas": "/bəˈnænəz/",
+   "noodles": "/ˈnuːdəlz/",
+   "nuts": "/nʌts/",
+   "nose": "/noʊz/"
+  },
+  "phonics": {
+   "letter": "n",
+   "sound": "/n/",
+   "tipVi": "Đầu lưỡi chạm sau răng trên, ngân trong mũi: n, n, n."
+  },
+  "chant": [
+   {
+    "en": "Noodles, noodles, in my bowl,",
+    "vi": "Mì, mì, trong bát của mình,"
+   },
+   {
+    "en": "Bananas, bananas, yellow and long,",
+    "vi": "Chuối, chuối, vàng và dài,"
+   },
+   {
+    "en": "Nuts, nuts, crunch, crunch, crunch,",
+    "vi": "Hạt, hạt, rộp, rộp, rộp,"
+   },
+   {
+    "en": "My nose can smell my yummy lunch!",
+    "vi": "Mũi mình ngửi thấy bữa trưa ngon!"
+   }
+  ]
+ },
+ "l1-u14": {
+  "ipa": {
+   "teddy bear": "/ˈtedi ber/",
+   "tiger": "/ˈtaɪɡər/",
+   "top": "/tɑːp/",
+   "turtle": "/ˈtɜːrtəl/"
+  },
+  "phonics": {
+   "letter": "t",
+   "sound": "/t/",
+   "tipVi": "Đầu lưỡi chạm sau răng trên rồi bật hơi: t, t, t."
+  },
+  "chant": [
+   {
+    "en": "A turtle walks, step, step, step,",
+    "vi": "Rùa đi từng bước, từng bước,"
+   },
+   {
+    "en": "A tiger jumps, hop, hop, hop!",
+    "vi": "Hổ nhảy, hóp, hóp, hóp!"
+   },
+   {
+    "en": "A teddy bear sits on the mat,",
+    "vi": "Gấu bông ngồi trên tấm thảm,"
+   },
+   {
+    "en": "And looks at the spinning top!",
+    "vi": "Và nhìn con quay đang xoay!"
+   }
+  ]
+ },
+ "l1-u15": {
+  "ipa": {
+   "face": "/feɪs/",
+   "father": "/ˈfɑːðər/",
+   "foot": "/fʊt/",
+   "football": "/ˈfʊtbɔːl/"
+  },
+  "phonics": {
+   "letter": "f",
+   "sound": "/f/",
+   "tipVi": "Răng trên chạm môi dưới rồi thổi: f, f, f."
+  },
+  "chant": [
+   {
+    "en": "Football, football, kick, kick, kick!",
+    "vi": "Bóng đá, bóng đá, sút, sút, sút!"
+   },
+   {
+    "en": "My foot is fast, my foot is quick!",
+    "vi": "Chân mình nhanh, chân mình lẹ!"
+   },
+   {
+    "en": "My father has a happy face,",
+    "vi": "Bố có khuôn mặt thật vui,"
+   },
+   {
+    "en": "Come and play in this big place!",
+    "vi": "Đến đây chơi ở chỗ rộng này!"
+   }
+  ]
+ },
+ "l1-u16": {
+  "ipa": {
+   "wash": "/wɑːʃ/",
+   "water": "/ˈwɔːtər/",
+   "window": "/ˈwɪndoʊ/",
+   "watermelon": "/ˈwɔːtərmelən/"
+  },
+  "phonics": {
+   "letter": "w",
+   "sound": "/w/",
+   "tipVi": "Chu tròn môi rồi mở ra: w, w, w."
+  },
+  "chant": [
+   {
+    "en": "Wash, wash, wash your hands,",
+    "vi": "Rửa, rửa, rửa tay nào,"
+   },
+   {
+    "en": "Water, water, splash, splash, splash!",
+    "vi": "Nước, nước, bì bõm, bì bõm!"
+   },
+   {
+    "en": "Watermelon by the window,",
+    "vi": "Dưa hấu bên cửa sổ,"
+   },
+   {
+    "en": "Now we eat it, crunch and smash!",
+    "vi": "Giờ mình ăn thôi, rộp rộp!"
+   }
+  ]
+ },
+ "l1-u17": {
+  "ipa": {
+   "cap": "/kæp/",
+   "jacket": "/ˈdʒækɪt/",
+   "shoes": "/ʃuːz/",
+   "shorts": "/ʃɔːrts/",
+   "skirt": "/skɜːrt/",
+   "socks": "/sɑːks/",
+   "trousers": "/ˈtraʊzərz/",
+   "T-shirt": "/ˈtiː ʃɜːrt/"
+  },
+  "phonics": {
+   "letter": "s / sh",
+   "sound": "/s/ /ʃ/",
+   "tipVi": "s: hai răng khép, thổi như rắn. sh: chu môi như khi bảo im lặng."
+  },
+  "chant": [
+   {
+    "en": "Socks and shoes, one and two,",
+    "vi": "Tất và giày, một và hai,"
+   },
+   {
+    "en": "A T-shirt for me, a skirt for you!",
+    "vi": "Áo phông cho mình, chân váy cho bạn!"
+   },
+   {
+    "en": "A cap, a jacket, trousers, too,",
+    "vi": "Mũ, áo khoác, và quần dài nữa,"
+   },
+   {
+    "en": "Short, short shorts, and I'm ready for school!",
+    "vi": "Quần soóc ngắn, mình sẵn sàng đi học!"
+   }
+  ]
+ }
+}

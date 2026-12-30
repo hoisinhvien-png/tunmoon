@@ -1,0 +1,5048 @@
+{
+ "grade": 1,
+ "version": "1.0",
+ "units": [
+  {
+   "id": "l1-u01",
+   "grade": 1,
+   "order": 1,
+   "title": "Playtime at school",
+   "titleVi": "Giờ chơi ở trường",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 1",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "b",
+   "vocabulary": [
+    {
+     "id": "l1-u01-w01",
+     "word": "ball",
+     "meaningVi": "quả bóng",
+     "emoji": "⚽",
+     "example": "This ball is big.",
+     "exampleVi": "Quả bóng này to.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u01-w02",
+     "word": "bike",
+     "meaningVi": "xe đạp",
+     "emoji": "🚲",
+     "example": "My bike is new.",
+     "exampleVi": "Xe đạp của mình mới.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u01-w03",
+     "word": "book",
+     "meaningVi": "quyển sách",
+     "emoji": "📖",
+     "example": "Open the book.",
+     "exampleVi": "Mở quyển sách ra.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u01-w04",
+     "word": "boy",
+     "meaningVi": "cậu bé",
+     "emoji": "👦",
+     "example": "The boy is happy.",
+     "exampleVi": "Cậu bé vui vẻ.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "Hi, I'm ….",
+     "vi": "Chào bạn, mình là …."
+    },
+    {
+     "en": "Bye, ….",
+     "vi": "Tạm biệt, …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "An",
+     "en": "Hi, I'm An.",
+     "vi": "Chào bạn, mình là An.",
+     "audio": null
+    },
+    {
+     "speaker": "Kim",
+     "en": "Hi, An. I'm Kim.",
+     "vi": "Chào An. Mình là Kim.",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "Bye, Kim!",
+     "vi": "Tạm biệt Kim!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Đứng thành vòng tròn, chuyền bóng cho bạn và nói: Hi, I'm ….",
+   "valueOrFact": {
+    "en": "Say hi to a new friend.",
+    "vi": "Hãy chào một người bạn mới."
+   },
+   "exercises": [
+    {
+     "id": "l1-u01-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "ball",
+     "options": [
+      "ball",
+      "boy",
+      "bike"
+     ],
+     "answer": "ball",
+     "wordId": "l1-u01-w01"
+    },
+    {
+     "id": "l1-u01-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "bike",
+     "options": [
+      "boy",
+      "bike",
+      "ball"
+     ],
+     "answer": "bike",
+     "wordId": "l1-u01-w02"
+    },
+    {
+     "id": "l1-u01-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "book",
+     "options": [
+      "bike",
+      "book",
+      "ball"
+     ],
+     "answer": "book",
+     "wordId": "l1-u01-w03"
+    },
+    {
+     "id": "l1-u01-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "boy",
+     "options": [
+      "boy",
+      "book",
+      "bike"
+     ],
+     "answer": "boy",
+     "wordId": "l1-u01-w04"
+    },
+    {
+     "id": "l1-u01-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "ball",
+     "options": [
+      "cậu bé",
+      "quyển sách",
+      "quả bóng"
+     ],
+     "answer": "quả bóng",
+     "wordId": "l1-u01-w01"
+    },
+    {
+     "id": "l1-u01-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "bike",
+     "options": [
+      "quả bóng",
+      "xe đạp",
+      "quyển sách"
+     ],
+     "answer": "xe đạp",
+     "wordId": "l1-u01-w02"
+    },
+    {
+     "id": "l1-u01-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "book",
+     "options": [
+      "quyển sách",
+      "xe đạp",
+      "cậu bé"
+     ],
+     "answer": "quyển sách",
+     "wordId": "l1-u01-w03"
+    },
+    {
+     "id": "l1-u01-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "boy",
+     "options": [
+      "cậu bé",
+      "xe đạp",
+      "quyển sách"
+     ],
+     "answer": "cậu bé",
+     "wordId": "l1-u01-w04"
+    },
+    {
+     "id": "l1-u01-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "ball",
+       "right": "quả bóng"
+      },
+      {
+       "left": "bike",
+       "right": "xe đạp"
+      },
+      {
+       "left": "book",
+       "right": "quyển sách"
+      },
+      {
+       "left": "boy",
+       "right": "cậu bé"
+      }
+     ]
+    },
+    {
+     "id": "l1-u01-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "This _____ is big.",
+     "hintVi": "Quả bóng này to.",
+     "options": [
+      "bike",
+      "ball",
+      "book"
+     ],
+     "answer": "ball",
+     "wordId": "l1-u01-w01"
+    },
+    {
+     "id": "l1-u01-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is new.",
+     "hintVi": "Xe đạp của mình mới.",
+     "options": [
+      "bike",
+      "ball",
+      "book"
+     ],
+     "answer": "bike",
+     "wordId": "l1-u01-w02"
+    },
+    {
+     "id": "l1-u01-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Open the _____.",
+     "hintVi": "Mở quyển sách ra.",
+     "options": [
+      "bike",
+      "ball",
+      "book"
+     ],
+     "answer": "book",
+     "wordId": "l1-u01-w03"
+    },
+    {
+     "id": "l1-u01-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is happy.",
+     "hintVi": "Cậu bé vui vẻ.",
+     "options": [
+      "boy",
+      "bike",
+      "book"
+     ],
+     "answer": "boy",
+     "wordId": "l1-u01-w04"
+    },
+    {
+     "id": "l1-u01-e14",
+     "type": "choose_reply",
+     "skill": "speaking",
+     "promptVi": "Chọn câu trả lời phù hợp.",
+     "audioText": "Hi, I'm Tom.",
+     "text": "Hi, I'm Tom.",
+     "options": [
+      "It's a bike.",
+      "A blue ball.",
+      "Hi, Tom. I'm Vy."
+     ],
+     "answer": "Hi, Tom. I'm Vy."
+    }
+   ]
+  },
+  {
+   "id": "l1-u02",
+   "grade": 1,
+   "order": 2,
+   "title": "Snack time",
+   "titleVi": "Giờ ăn nhẹ",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 2",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "c",
+   "vocabulary": [
+    {
+     "id": "l1-u02-w01",
+     "word": "cake",
+     "meaningVi": "bánh ngọt",
+     "emoji": "🍰",
+     "example": "I have a small cake.",
+     "exampleVi": "Mình có một cái bánh ngọt nhỏ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u02-w02",
+     "word": "car",
+     "meaningVi": "ô tô",
+     "emoji": "🚗",
+     "example": "The car is red.",
+     "exampleVi": "Chiếc ô tô màu đỏ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u02-w03",
+     "word": "cat",
+     "meaningVi": "con mèo",
+     "emoji": "🐱",
+     "example": "My cat is white.",
+     "exampleVi": "Con mèo của mình màu trắng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u02-w04",
+     "word": "cup",
+     "meaningVi": "cái cốc",
+     "emoji": "☕",
+     "example": "This is my cup.",
+     "exampleVi": "Đây là cái cốc của mình.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "I have a ….",
+     "vi": "Mình có một …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tom",
+     "en": "I have a cat.",
+     "vi": "Mình có một con mèo.",
+     "audio": null
+    },
+    {
+     "speaker": "Vy",
+     "en": "I have a cat, too!",
+     "vi": "Mình cũng có một con mèo!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Giấu một thẻ hình sau lưng, bạn đoán xem con có gì: I have a ….",
+   "valueOrFact": {
+    "en": "Wash your hands before you eat.",
+    "vi": "Rửa tay trước khi ăn."
+   },
+   "exercises": [
+    {
+     "id": "l1-u02-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "cake",
+     "options": [
+      "cup",
+      "cake",
+      "cat"
+     ],
+     "answer": "cake",
+     "wordId": "l1-u02-w01"
+    },
+    {
+     "id": "l1-u02-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "car",
+     "options": [
+      "car",
+      "cup",
+      "cake"
+     ],
+     "answer": "car",
+     "wordId": "l1-u02-w02"
+    },
+    {
+     "id": "l1-u02-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "cat",
+     "options": [
+      "cake",
+      "car",
+      "cat"
+     ],
+     "answer": "cat",
+     "wordId": "l1-u02-w03"
+    },
+    {
+     "id": "l1-u02-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "cup",
+     "options": [
+      "cat",
+      "cup",
+      "car"
+     ],
+     "answer": "cup",
+     "wordId": "l1-u02-w04"
+    },
+    {
+     "id": "l1-u02-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "cake",
+     "options": [
+      "con mèo",
+      "bánh ngọt",
+      "ô tô"
+     ],
+     "answer": "bánh ngọt",
+     "wordId": "l1-u02-w01"
+    },
+    {
+     "id": "l1-u02-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "car",
+     "options": [
+      "con mèo",
+      "cái cốc",
+      "ô tô"
+     ],
+     "answer": "ô tô",
+     "wordId": "l1-u02-w02"
+    },
+    {
+     "id": "l1-u02-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "cat",
+     "options": [
+      "cái cốc",
+      "ô tô",
+      "con mèo"
+     ],
+     "answer": "con mèo",
+     "wordId": "l1-u02-w03"
+    },
+    {
+     "id": "l1-u02-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "cup",
+     "options": [
+      "con mèo",
+      "cái cốc",
+      "bánh ngọt"
+     ],
+     "answer": "cái cốc",
+     "wordId": "l1-u02-w04"
+    },
+    {
+     "id": "l1-u02-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "cake",
+       "right": "bánh ngọt"
+      },
+      {
+       "left": "car",
+       "right": "ô tô"
+      },
+      {
+       "left": "cat",
+       "right": "con mèo"
+      },
+      {
+       "left": "cup",
+       "right": "cái cốc"
+      }
+     ]
+    },
+    {
+     "id": "l1-u02-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I have a small _____.",
+     "hintVi": "Mình có một cái bánh ngọt nhỏ.",
+     "options": [
+      "car",
+      "cup",
+      "cake"
+     ],
+     "answer": "cake",
+     "wordId": "l1-u02-w01"
+    },
+    {
+     "id": "l1-u02-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is red.",
+     "hintVi": "Chiếc ô tô màu đỏ.",
+     "options": [
+      "cake",
+      "car",
+      "cat"
+     ],
+     "answer": "car",
+     "wordId": "l1-u02-w02"
+    },
+    {
+     "id": "l1-u02-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is white.",
+     "hintVi": "Con mèo của mình màu trắng.",
+     "options": [
+      "cup",
+      "cake",
+      "cat"
+     ],
+     "answer": "cat",
+     "wordId": "l1-u02-w03"
+    },
+    {
+     "id": "l1-u02-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "This is my _____.",
+     "hintVi": "Đây là cái cốc của mình.",
+     "options": [
+      "cake",
+      "cat",
+      "cup"
+     ],
+     "answer": "cup",
+     "wordId": "l1-u02-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u03",
+   "grade": 1,
+   "order": 3,
+   "title": "At the market",
+   "titleVi": "Ở chợ",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 3",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "a",
+   "vocabulary": [
+    {
+     "id": "l1-u03-w01",
+     "word": "apple",
+     "meaningVi": "quả táo",
+     "emoji": "🍎",
+     "example": "The apple is red.",
+     "exampleVi": "Quả táo màu đỏ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u03-w02",
+     "word": "bag",
+     "meaningVi": "cái túi",
+     "emoji": "👜",
+     "example": "My bag is blue.",
+     "exampleVi": "Cái túi của mình màu xanh dương.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u03-w03",
+     "word": "can",
+     "meaningVi": "cái lon",
+     "emoji": "🥫",
+     "example": "Put the can in the bin.",
+     "exampleVi": "Bỏ cái lon vào thùng rác.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u03-w04",
+     "word": "hat",
+     "meaningVi": "cái mũ",
+     "emoji": "🎩",
+     "example": "I like your hat.",
+     "exampleVi": "Mình thích cái mũ của bạn.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "This is my ….",
+     "vi": "Đây là … của mình."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Vy",
+     "en": "This is my hat.",
+     "vi": "Đây là mũ của mình.",
+     "audio": null
+    },
+    {
+     "speaker": "Tom",
+     "en": "It's a nice hat!",
+     "vi": "Cái mũ đẹp quá!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Bày đồ dùng lên bàn, chỉ vào đồ của mình và nói: This is my ….",
+   "valueOrFact": {
+    "en": "Take your own bag to the market.",
+    "vi": "Hãy mang túi của mình khi đi chợ."
+   },
+   "exercises": [
+    {
+     "id": "l1-u03-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "apple",
+     "options": [
+      "hat",
+      "apple",
+      "can"
+     ],
+     "answer": "apple",
+     "wordId": "l1-u03-w01"
+    },
+    {
+     "id": "l1-u03-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "bag",
+     "options": [
+      "hat",
+      "apple",
+      "bag"
+     ],
+     "answer": "bag",
+     "wordId": "l1-u03-w02"
+    },
+    {
+     "id": "l1-u03-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "can",
+     "options": [
+      "can",
+      "apple",
+      "bag"
+     ],
+     "answer": "can",
+     "wordId": "l1-u03-w03"
+    },
+    {
+     "id": "l1-u03-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "hat",
+     "options": [
+      "bag",
+      "hat",
+      "apple"
+     ],
+     "answer": "hat",
+     "wordId": "l1-u03-w04"
+    },
+    {
+     "id": "l1-u03-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "apple",
+     "options": [
+      "cái túi",
+      "cái mũ",
+      "quả táo"
+     ],
+     "answer": "quả táo",
+     "wordId": "l1-u03-w01"
+    },
+    {
+     "id": "l1-u03-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "bag",
+     "options": [
+      "cái túi",
+      "quả táo",
+      "cái mũ"
+     ],
+     "answer": "cái túi",
+     "wordId": "l1-u03-w02"
+    },
+    {
+     "id": "l1-u03-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "can",
+     "options": [
+      "cái mũ",
+      "quả táo",
+      "cái lon"
+     ],
+     "answer": "cái lon",
+     "wordId": "l1-u03-w03"
+    },
+    {
+     "id": "l1-u03-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "hat",
+     "options": [
+      "quả táo",
+      "cái túi",
+      "cái mũ"
+     ],
+     "answer": "cái mũ",
+     "wordId": "l1-u03-w04"
+    },
+    {
+     "id": "l1-u03-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "apple",
+       "right": "quả táo"
+      },
+      {
+       "left": "bag",
+       "right": "cái túi"
+      },
+      {
+       "left": "can",
+       "right": "cái lon"
+      },
+      {
+       "left": "hat",
+       "right": "cái mũ"
+      }
+     ]
+    },
+    {
+     "id": "l1-u03-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is red.",
+     "hintVi": "Quả táo màu đỏ.",
+     "options": [
+      "can",
+      "apple",
+      "hat"
+     ],
+     "answer": "apple",
+     "wordId": "l1-u03-w01"
+    },
+    {
+     "id": "l1-u03-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is blue.",
+     "hintVi": "Cái túi của mình màu xanh dương.",
+     "options": [
+      "apple",
+      "bag",
+      "can"
+     ],
+     "answer": "bag",
+     "wordId": "l1-u03-w02"
+    },
+    {
+     "id": "l1-u03-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Put the _____ in the bin.",
+     "hintVi": "Bỏ cái lon vào thùng rác.",
+     "options": [
+      "hat",
+      "apple",
+      "can"
+     ],
+     "answer": "can",
+     "wordId": "l1-u03-w03"
+    },
+    {
+     "id": "l1-u03-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I like your _____.",
+     "hintVi": "Mình thích cái mũ của bạn.",
+     "options": [
+      "bag",
+      "apple",
+      "hat"
+     ],
+     "answer": "hat",
+     "wordId": "l1-u03-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u04",
+   "grade": 1,
+   "order": 4,
+   "title": "My little room",
+   "titleVi": "Căn phòng nhỏ của em",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 4",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "d",
+   "vocabulary": [
+    {
+     "id": "l1-u04-w01",
+     "word": "desk",
+     "meaningVi": "bàn học",
+     "emoji": "🪑",
+     "example": "My desk is clean.",
+     "exampleVi": "Bàn học của mình sạch sẽ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u04-w02",
+     "word": "dog",
+     "meaningVi": "con chó",
+     "emoji": "🐶",
+     "example": "The dog is under the bed.",
+     "exampleVi": "Con chó ở dưới gầm giường.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u04-w03",
+     "word": "door",
+     "meaningVi": "cánh cửa",
+     "emoji": "🚪",
+     "example": "Close the door, please.",
+     "exampleVi": "Làm ơn đóng cửa lại.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u04-w04",
+     "word": "duck",
+     "meaningVi": "con vịt",
+     "emoji": "🦆",
+     "example": "The duck is yellow.",
+     "exampleVi": "Con vịt màu vàng.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "This is a ….",
+     "vi": "Đây là một …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "An",
+     "en": "This is a duck.",
+     "vi": "Đây là một con vịt.",
+     "audio": null
+    },
+    {
+     "speaker": "Kim",
+     "en": "Is it a toy?",
+     "vi": "Nó là đồ chơi à?",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "Yes, it is.",
+     "vi": "Đúng rồi.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Bịt mắt sờ đồ vật trong hộp và nói: This is a ….",
+   "valueOrFact": {
+    "en": "Keep your room tidy.",
+    "vi": "Hãy giữ phòng gọn gàng."
+   },
+   "exercises": [
+    {
+     "id": "l1-u04-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "desk",
+     "options": [
+      "door",
+      "desk",
+      "duck"
+     ],
+     "answer": "desk",
+     "wordId": "l1-u04-w01"
+    },
+    {
+     "id": "l1-u04-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "dog",
+     "options": [
+      "duck",
+      "door",
+      "dog"
+     ],
+     "answer": "dog",
+     "wordId": "l1-u04-w02"
+    },
+    {
+     "id": "l1-u04-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "door",
+     "options": [
+      "door",
+      "desk",
+      "duck"
+     ],
+     "answer": "door",
+     "wordId": "l1-u04-w03"
+    },
+    {
+     "id": "l1-u04-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "duck",
+     "options": [
+      "duck",
+      "door",
+      "dog"
+     ],
+     "answer": "duck",
+     "wordId": "l1-u04-w04"
+    },
+    {
+     "id": "l1-u04-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "desk",
+     "options": [
+      "con vịt",
+      "bàn học",
+      "cánh cửa"
+     ],
+     "answer": "bàn học",
+     "wordId": "l1-u04-w01"
+    },
+    {
+     "id": "l1-u04-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "dog",
+     "options": [
+      "con chó",
+      "bàn học",
+      "con vịt"
+     ],
+     "answer": "con chó",
+     "wordId": "l1-u04-w02"
+    },
+    {
+     "id": "l1-u04-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "door",
+     "options": [
+      "bàn học",
+      "con chó",
+      "cánh cửa"
+     ],
+     "answer": "cánh cửa",
+     "wordId": "l1-u04-w03"
+    },
+    {
+     "id": "l1-u04-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "duck",
+     "options": [
+      "con chó",
+      "bàn học",
+      "con vịt"
+     ],
+     "answer": "con vịt",
+     "wordId": "l1-u04-w04"
+    },
+    {
+     "id": "l1-u04-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "desk",
+       "right": "bàn học"
+      },
+      {
+       "left": "dog",
+       "right": "con chó"
+      },
+      {
+       "left": "door",
+       "right": "cánh cửa"
+      },
+      {
+       "left": "duck",
+       "right": "con vịt"
+      }
+     ]
+    },
+    {
+     "id": "l1-u04-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is clean.",
+     "hintVi": "Bàn học của mình sạch sẽ.",
+     "options": [
+      "dog",
+      "desk",
+      "door"
+     ],
+     "answer": "desk",
+     "wordId": "l1-u04-w01"
+    },
+    {
+     "id": "l1-u04-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is under the bed.",
+     "hintVi": "Con chó ở dưới gầm giường.",
+     "options": [
+      "dog",
+      "door",
+      "desk"
+     ],
+     "answer": "dog",
+     "wordId": "l1-u04-w02"
+    },
+    {
+     "id": "l1-u04-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Close the _____, please.",
+     "hintVi": "Làm ơn đóng cửa lại.",
+     "options": [
+      "desk",
+      "door",
+      "duck"
+     ],
+     "answer": "door",
+     "wordId": "l1-u04-w03"
+    },
+    {
+     "id": "l1-u04-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is yellow.",
+     "hintVi": "Con vịt màu vàng.",
+     "options": [
+      "dog",
+      "door",
+      "duck"
+     ],
+     "answer": "duck",
+     "wordId": "l1-u04-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u05",
+   "grade": 1,
+   "order": 5,
+   "title": "Food I like",
+   "titleVi": "Món em thích",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 5",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "i",
+   "vocabulary": [
+    {
+     "id": "l1-u05-w01",
+     "word": "chicken",
+     "meaningVi": "thịt gà",
+     "emoji": "🍗",
+     "example": "I like chicken.",
+     "exampleVi": "Mình thích thịt gà.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u05-w02",
+     "word": "chips",
+     "meaningVi": "khoai tây chiên",
+     "emoji": "🍟",
+     "example": "The chips are hot.",
+     "exampleVi": "Khoai tây chiên đang nóng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u05-w03",
+     "word": "fish",
+     "meaningVi": "cá",
+     "emoji": "🐟",
+     "example": "We have fish for lunch.",
+     "exampleVi": "Chúng mình ăn cá vào bữa trưa.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u05-w04",
+     "word": "milk",
+     "meaningVi": "sữa",
+     "emoji": "🥛",
+     "example": "I drink milk every day.",
+     "exampleVi": "Mình uống sữa mỗi ngày.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "I like ….",
+     "vi": "Mình thích …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tom",
+     "en": "I like fish.",
+     "vi": "Mình thích cá.",
+     "audio": null
+    },
+    {
+     "speaker": "Vy",
+     "en": "I like chicken.",
+     "vi": "Mình thích thịt gà.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Giơ ngón cái khi nghe tên món con thích và nói: I like ….",
+   "valueOrFact": {
+    "en": "Milk helps your bones grow.",
+    "vi": "Sữa giúp xương phát triển."
+   },
+   "exercises": [
+    {
+     "id": "l1-u05-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "chicken",
+     "options": [
+      "milk",
+      "chicken",
+      "fish"
+     ],
+     "answer": "chicken",
+     "wordId": "l1-u05-w01"
+    },
+    {
+     "id": "l1-u05-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "chips",
+     "options": [
+      "milk",
+      "chicken",
+      "chips"
+     ],
+     "answer": "chips",
+     "wordId": "l1-u05-w02"
+    },
+    {
+     "id": "l1-u05-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "fish",
+     "options": [
+      "chips",
+      "fish",
+      "milk"
+     ],
+     "answer": "fish",
+     "wordId": "l1-u05-w03"
+    },
+    {
+     "id": "l1-u05-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "milk",
+     "options": [
+      "chicken",
+      "milk",
+      "chips"
+     ],
+     "answer": "milk",
+     "wordId": "l1-u05-w04"
+    },
+    {
+     "id": "l1-u05-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "chicken",
+     "options": [
+      "thịt gà",
+      "sữa",
+      "khoai tây chiên"
+     ],
+     "answer": "thịt gà",
+     "wordId": "l1-u05-w01"
+    },
+    {
+     "id": "l1-u05-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "chips",
+     "options": [
+      "khoai tây chiên",
+      "cá",
+      "sữa"
+     ],
+     "answer": "khoai tây chiên",
+     "wordId": "l1-u05-w02"
+    },
+    {
+     "id": "l1-u05-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "fish",
+     "options": [
+      "thịt gà",
+      "sữa",
+      "cá"
+     ],
+     "answer": "cá",
+     "wordId": "l1-u05-w03"
+    },
+    {
+     "id": "l1-u05-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "milk",
+     "options": [
+      "khoai tây chiên",
+      "cá",
+      "sữa"
+     ],
+     "answer": "sữa",
+     "wordId": "l1-u05-w04"
+    },
+    {
+     "id": "l1-u05-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "chicken",
+       "right": "thịt gà"
+      },
+      {
+       "left": "chips",
+       "right": "khoai tây chiên"
+      },
+      {
+       "left": "fish",
+       "right": "cá"
+      },
+      {
+       "left": "milk",
+       "right": "sữa"
+      }
+     ]
+    },
+    {
+     "id": "l1-u05-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I like _____.",
+     "hintVi": "Mình thích thịt gà.",
+     "options": [
+      "milk",
+      "fish",
+      "chicken"
+     ],
+     "answer": "chicken",
+     "wordId": "l1-u05-w01"
+    },
+    {
+     "id": "l1-u05-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are hot.",
+     "hintVi": "Khoai tây chiên đang nóng.",
+     "options": [
+      "milk",
+      "chips",
+      "fish"
+     ],
+     "answer": "chips",
+     "wordId": "l1-u05-w02"
+    },
+    {
+     "id": "l1-u05-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "We have _____ for lunch.",
+     "hintVi": "Chúng mình ăn cá vào bữa trưa.",
+     "options": [
+      "milk",
+      "chips",
+      "fish"
+     ],
+     "answer": "fish",
+     "wordId": "l1-u05-w03"
+    },
+    {
+     "id": "l1-u05-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I drink _____ every day.",
+     "hintVi": "Mình uống sữa mỗi ngày.",
+     "options": [
+      "fish",
+      "milk",
+      "chips"
+     ],
+     "answer": "milk",
+     "wordId": "l1-u05-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u06",
+   "grade": 1,
+   "order": 6,
+   "title": "My classroom",
+   "titleVi": "Lớp học của em",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 6",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "e",
+   "vocabulary": [
+    {
+     "id": "l1-u06-w01",
+     "word": "bell",
+     "meaningVi": "cái chuông",
+     "emoji": "🔔",
+     "example": "I can hear the bell.",
+     "exampleVi": "Mình nghe thấy tiếng chuông.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u06-w02",
+     "word": "pen",
+     "meaningVi": "bút mực",
+     "emoji": "🖊️",
+     "example": "This pen is blue.",
+     "exampleVi": "Cái bút mực này màu xanh dương.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u06-w03",
+     "word": "pencil",
+     "meaningVi": "bút chì",
+     "emoji": "✏️",
+     "example": "Draw with a pencil.",
+     "exampleVi": "Hãy vẽ bằng bút chì.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u06-w04",
+     "word": "red",
+     "meaningVi": "màu đỏ",
+     "emoji": "🔴",
+     "example": "My ruler is red.",
+     "exampleVi": "Cái thước của mình màu đỏ.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "It's a red ….",
+     "vi": "Đó là một … màu đỏ."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Kim",
+     "en": "Look! It's a red pen.",
+     "vi": "Nhìn này! Một cái bút mực màu đỏ.",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "It's my pen. Thank you!",
+     "vi": "Bút của mình đấy. Cảm ơn bạn!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Tìm thật nhanh một đồ vật màu đỏ trong lớp rồi gọi tên.",
+   "valueOrFact": {
+    "en": "Share your pencils with friends.",
+    "vi": "Hãy chia sẻ bút chì với bạn bè."
+   },
+   "exercises": [
+    {
+     "id": "l1-u06-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "bell",
+     "options": [
+      "pencil",
+      "pen",
+      "bell"
+     ],
+     "answer": "bell",
+     "wordId": "l1-u06-w01"
+    },
+    {
+     "id": "l1-u06-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "pen",
+     "options": [
+      "bell",
+      "pen",
+      "pencil"
+     ],
+     "answer": "pen",
+     "wordId": "l1-u06-w02"
+    },
+    {
+     "id": "l1-u06-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "pencil",
+     "options": [
+      "bell",
+      "pen",
+      "pencil"
+     ],
+     "answer": "pencil",
+     "wordId": "l1-u06-w03"
+    },
+    {
+     "id": "l1-u06-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "red",
+     "options": [
+      "red",
+      "bell",
+      "pencil"
+     ],
+     "answer": "red",
+     "wordId": "l1-u06-w04"
+    },
+    {
+     "id": "l1-u06-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "bell",
+     "options": [
+      "bút chì",
+      "cái chuông",
+      "màu đỏ"
+     ],
+     "answer": "cái chuông",
+     "wordId": "l1-u06-w01"
+    },
+    {
+     "id": "l1-u06-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "pen",
+     "options": [
+      "bút mực",
+      "cái chuông",
+      "màu đỏ"
+     ],
+     "answer": "bút mực",
+     "wordId": "l1-u06-w02"
+    },
+    {
+     "id": "l1-u06-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "pencil",
+     "options": [
+      "bút chì",
+      "cái chuông",
+      "bút mực"
+     ],
+     "answer": "bút chì",
+     "wordId": "l1-u06-w03"
+    },
+    {
+     "id": "l1-u06-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "red",
+     "options": [
+      "bút mực",
+      "bút chì",
+      "màu đỏ"
+     ],
+     "answer": "màu đỏ",
+     "wordId": "l1-u06-w04"
+    },
+    {
+     "id": "l1-u06-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "bell",
+       "right": "cái chuông"
+      },
+      {
+       "left": "pen",
+       "right": "bút mực"
+      },
+      {
+       "left": "pencil",
+       "right": "bút chì"
+      },
+      {
+       "left": "red",
+       "right": "màu đỏ"
+      }
+     ]
+    },
+    {
+     "id": "l1-u06-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I can hear the _____.",
+     "hintVi": "Mình nghe thấy tiếng chuông.",
+     "options": [
+      "pencil",
+      "pen",
+      "bell"
+     ],
+     "answer": "bell",
+     "wordId": "l1-u06-w01"
+    },
+    {
+     "id": "l1-u06-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "This _____ is blue.",
+     "hintVi": "Cái bút mực này màu xanh dương.",
+     "options": [
+      "pencil",
+      "pen",
+      "red"
+     ],
+     "answer": "pen",
+     "wordId": "l1-u06-w02"
+    },
+    {
+     "id": "l1-u06-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Draw with a _____.",
+     "hintVi": "Hãy vẽ bằng bút chì.",
+     "options": [
+      "pencil",
+      "bell",
+      "pen"
+     ],
+     "answer": "pencil",
+     "wordId": "l1-u06-w03"
+    },
+    {
+     "id": "l1-u06-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My ruler is _____.",
+     "hintVi": "Cái thước của mình màu đỏ.",
+     "options": [
+      "bell",
+      "pencil",
+      "red"
+     ],
+     "answer": "red",
+     "wordId": "l1-u06-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u07",
+   "grade": 1,
+   "order": 7,
+   "title": "In the garden",
+   "titleVi": "Trong vườn",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 7",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "g",
+   "vocabulary": [
+    {
+     "id": "l1-u07-w01",
+     "word": "garden",
+     "meaningVi": "khu vườn",
+     "emoji": "🏡",
+     "example": "The garden is green.",
+     "exampleVi": "Khu vườn xanh mát.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u07-w02",
+     "word": "gate",
+     "meaningVi": "cái cổng",
+     "emoji": null,
+     "example": "Open the gate, please.",
+     "exampleVi": "Làm ơn mở cổng ra.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u07-w03",
+     "word": "girl",
+     "meaningVi": "cô bé",
+     "emoji": "👧",
+     "example": "The girl has a flower.",
+     "exampleVi": "Cô bé có một bông hoa.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u07-w04",
+     "word": "goat",
+     "meaningVi": "con dê",
+     "emoji": "🐐",
+     "example": "The goat eats grass.",
+     "exampleVi": "Con dê ăn cỏ.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "There's a ….",
+     "vi": "Có một …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Vy",
+     "en": "There's a goat!",
+     "vi": "Có một con dê!",
+     "audio": null
+    },
+    {
+     "speaker": "Tom",
+     "en": "It's in the garden.",
+     "vi": "Nó ở trong vườn.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Nhìn tranh khu vườn trong 10 giây, che lại và kể: There's a ….",
+   "valueOrFact": {
+    "en": "Water the plants in the garden.",
+    "vi": "Hãy tưới cây trong vườn."
+   },
+   "exercises": [
+    {
+     "id": "l1-u07-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "garden",
+     "options": [
+      "gate",
+      "garden",
+      "girl"
+     ],
+     "answer": "garden",
+     "wordId": "l1-u07-w01"
+    },
+    {
+     "id": "l1-u07-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "gate",
+     "options": [
+      "garden",
+      "gate",
+      "goat"
+     ],
+     "answer": "gate",
+     "wordId": "l1-u07-w02"
+    },
+    {
+     "id": "l1-u07-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "girl",
+     "options": [
+      "goat",
+      "girl",
+      "gate"
+     ],
+     "answer": "girl",
+     "wordId": "l1-u07-w03"
+    },
+    {
+     "id": "l1-u07-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "goat",
+     "options": [
+      "garden",
+      "girl",
+      "goat"
+     ],
+     "answer": "goat",
+     "wordId": "l1-u07-w04"
+    },
+    {
+     "id": "l1-u07-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "garden",
+     "options": [
+      "cô bé",
+      "khu vườn",
+      "cái cổng"
+     ],
+     "answer": "khu vườn",
+     "wordId": "l1-u07-w01"
+    },
+    {
+     "id": "l1-u07-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "gate",
+     "options": [
+      "cái cổng",
+      "con dê",
+      "khu vườn"
+     ],
+     "answer": "cái cổng",
+     "wordId": "l1-u07-w02"
+    },
+    {
+     "id": "l1-u07-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "girl",
+     "options": [
+      "con dê",
+      "cô bé",
+      "khu vườn"
+     ],
+     "answer": "cô bé",
+     "wordId": "l1-u07-w03"
+    },
+    {
+     "id": "l1-u07-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "goat",
+     "options": [
+      "cái cổng",
+      "con dê",
+      "khu vườn"
+     ],
+     "answer": "con dê",
+     "wordId": "l1-u07-w04"
+    },
+    {
+     "id": "l1-u07-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "garden",
+       "right": "khu vườn"
+      },
+      {
+       "left": "gate",
+       "right": "cái cổng"
+      },
+      {
+       "left": "girl",
+       "right": "cô bé"
+      },
+      {
+       "left": "goat",
+       "right": "con dê"
+      }
+     ]
+    },
+    {
+     "id": "l1-u07-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is green.",
+     "hintVi": "Khu vườn xanh mát.",
+     "options": [
+      "girl",
+      "goat",
+      "garden"
+     ],
+     "answer": "garden",
+     "wordId": "l1-u07-w01"
+    },
+    {
+     "id": "l1-u07-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Open the _____, please.",
+     "hintVi": "Làm ơn mở cổng ra.",
+     "options": [
+      "garden",
+      "gate",
+      "girl"
+     ],
+     "answer": "gate",
+     "wordId": "l1-u07-w02"
+    },
+    {
+     "id": "l1-u07-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ has a flower.",
+     "hintVi": "Cô bé có một bông hoa.",
+     "options": [
+      "goat",
+      "girl",
+      "gate"
+     ],
+     "answer": "girl",
+     "wordId": "l1-u07-w03"
+    },
+    {
+     "id": "l1-u07-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ eats grass.",
+     "hintVi": "Con dê ăn cỏ.",
+     "options": [
+      "gate",
+      "goat",
+      "girl"
+     ],
+     "answer": "goat",
+     "wordId": "l1-u07-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u08",
+   "grade": 1,
+   "order": 8,
+   "title": "Move your body",
+   "titleVi": "Vận động cơ thể",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 8",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "h",
+   "vocabulary": [
+    {
+     "id": "l1-u08-w01",
+     "word": "hair",
+     "meaningVi": "tóc",
+     "emoji": "💇",
+     "example": "My hair is short.",
+     "exampleVi": "Tóc của mình ngắn.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u08-w02",
+     "word": "hand",
+     "meaningVi": "bàn tay",
+     "emoji": "✋",
+     "example": "Show me your hand.",
+     "exampleVi": "Cho mình xem bàn tay của bạn.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u08-w03",
+     "word": "head",
+     "meaningVi": "cái đầu",
+     "emoji": "🙂",
+     "example": "Put the hat on your head.",
+     "exampleVi": "Đội mũ lên đầu.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u08-w04",
+     "word": "horse",
+     "meaningVi": "con ngựa",
+     "emoji": "🐴",
+     "example": "The horse is fast.",
+     "exampleVi": "Con ngựa chạy nhanh.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "Touch your ….",
+     "vi": "Chạm vào … của bạn."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Kim",
+     "en": "Touch your head!",
+     "vi": "Chạm vào đầu của bạn nào!",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "Now touch your hair!",
+     "vi": "Giờ thì chạm vào tóc nhé!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Làm theo lệnh Touch your …. Ai làm sai thì ra câu tiếp theo.",
+   "valueOrFact": {
+    "en": "Wear a helmet on your head.",
+    "vi": "Hãy đội mũ bảo hiểm."
+   },
+   "exercises": [
+    {
+     "id": "l1-u08-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "hair",
+     "options": [
+      "head",
+      "hair",
+      "horse"
+     ],
+     "answer": "hair",
+     "wordId": "l1-u08-w01"
+    },
+    {
+     "id": "l1-u08-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "hand",
+     "options": [
+      "hair",
+      "hand",
+      "horse"
+     ],
+     "answer": "hand",
+     "wordId": "l1-u08-w02"
+    },
+    {
+     "id": "l1-u08-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "head",
+     "options": [
+      "hand",
+      "head",
+      "hair"
+     ],
+     "answer": "head",
+     "wordId": "l1-u08-w03"
+    },
+    {
+     "id": "l1-u08-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "horse",
+     "options": [
+      "head",
+      "hand",
+      "horse"
+     ],
+     "answer": "horse",
+     "wordId": "l1-u08-w04"
+    },
+    {
+     "id": "l1-u08-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "hair",
+     "options": [
+      "cái đầu",
+      "tóc",
+      "bàn tay"
+     ],
+     "answer": "tóc",
+     "wordId": "l1-u08-w01"
+    },
+    {
+     "id": "l1-u08-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "hand",
+     "options": [
+      "bàn tay",
+      "cái đầu",
+      "tóc"
+     ],
+     "answer": "bàn tay",
+     "wordId": "l1-u08-w02"
+    },
+    {
+     "id": "l1-u08-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "head",
+     "options": [
+      "tóc",
+      "bàn tay",
+      "cái đầu"
+     ],
+     "answer": "cái đầu",
+     "wordId": "l1-u08-w03"
+    },
+    {
+     "id": "l1-u08-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "horse",
+     "options": [
+      "cái đầu",
+      "con ngựa",
+      "bàn tay"
+     ],
+     "answer": "con ngựa",
+     "wordId": "l1-u08-w04"
+    },
+    {
+     "id": "l1-u08-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "hair",
+       "right": "tóc"
+      },
+      {
+       "left": "hand",
+       "right": "bàn tay"
+      },
+      {
+       "left": "head",
+       "right": "cái đầu"
+      },
+      {
+       "left": "horse",
+       "right": "con ngựa"
+      }
+     ]
+    },
+    {
+     "id": "l1-u08-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is short.",
+     "hintVi": "Tóc của mình ngắn.",
+     "options": [
+      "head",
+      "horse",
+      "hair"
+     ],
+     "answer": "hair",
+     "wordId": "l1-u08-w01"
+    },
+    {
+     "id": "l1-u08-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Show me your _____.",
+     "hintVi": "Cho mình xem bàn tay của bạn.",
+     "options": [
+      "hand",
+      "hair",
+      "head"
+     ],
+     "answer": "hand",
+     "wordId": "l1-u08-w02"
+    },
+    {
+     "id": "l1-u08-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Put the hat on your _____.",
+     "hintVi": "Đội mũ lên đầu.",
+     "options": [
+      "head",
+      "horse",
+      "hair"
+     ],
+     "answer": "head",
+     "wordId": "l1-u08-w03"
+    },
+    {
+     "id": "l1-u08-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is fast.",
+     "hintVi": "Con ngựa chạy nhanh.",
+     "options": [
+      "hair",
+      "horse",
+      "head"
+     ],
+     "answer": "horse",
+     "wordId": "l1-u08-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u09",
+   "grade": 1,
+   "order": 9,
+   "title": "Counting in the shop",
+   "titleVi": "Đếm đồ trong cửa hàng",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 9",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "o",
+   "vocabulary": [
+    {
+     "id": "l1-u09-w01",
+     "word": "clocks",
+     "meaningVi": "những chiếc đồng hồ",
+     "emoji": "🕐",
+     "example": "I can see two clocks.",
+     "exampleVi": "Mình thấy hai chiếc đồng hồ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u09-w02",
+     "word": "locks",
+     "meaningVi": "những ổ khoá",
+     "emoji": "🔒",
+     "example": "The locks are small.",
+     "exampleVi": "Những ổ khoá nhỏ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u09-w03",
+     "word": "mops",
+     "meaningVi": "những cây lau nhà",
+     "emoji": "🧹",
+     "example": "Three mops are here.",
+     "exampleVi": "Ba cây lau nhà ở đây.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u09-w04",
+     "word": "pots",
+     "meaningVi": "những cái nồi",
+     "emoji": "🍲",
+     "example": "The pots are big.",
+     "exampleVi": "Những cái nồi to.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "How many …?",
+     "vi": "Có bao nhiêu …?"
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tom",
+     "en": "How many clocks?",
+     "vi": "Có bao nhiêu chiếc đồng hồ?",
+     "audio": null
+    },
+    {
+     "speaker": "Vy",
+     "en": "Four clocks.",
+     "vi": "Bốn chiếc đồng hồ.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Vỗ tay từ 1 đến 6 lần, bạn nghe và đếm to bằng tiếng Anh.",
+   "valueOrFact": {
+    "en": "Help your family clean the house.",
+    "vi": "Hãy giúp gia đình dọn nhà."
+   },
+   "exercises": [
+    {
+     "id": "l1-u09-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "clocks",
+     "options": [
+      "mops",
+      "clocks",
+      "locks"
+     ],
+     "answer": "clocks",
+     "wordId": "l1-u09-w01"
+    },
+    {
+     "id": "l1-u09-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "locks",
+     "options": [
+      "clocks",
+      "locks",
+      "mops"
+     ],
+     "answer": "locks",
+     "wordId": "l1-u09-w02"
+    },
+    {
+     "id": "l1-u09-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "mops",
+     "options": [
+      "clocks",
+      "mops",
+      "locks"
+     ],
+     "answer": "mops",
+     "wordId": "l1-u09-w03"
+    },
+    {
+     "id": "l1-u09-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "pots",
+     "options": [
+      "pots",
+      "locks",
+      "mops"
+     ],
+     "answer": "pots",
+     "wordId": "l1-u09-w04"
+    },
+    {
+     "id": "l1-u09-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "clocks",
+     "options": [
+      "những chiếc đồng hồ",
+      "những cái nồi",
+      "những ổ khoá"
+     ],
+     "answer": "những chiếc đồng hồ",
+     "wordId": "l1-u09-w01"
+    },
+    {
+     "id": "l1-u09-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "locks",
+     "options": [
+      "những cái nồi",
+      "những ổ khoá",
+      "những cây lau nhà"
+     ],
+     "answer": "những ổ khoá",
+     "wordId": "l1-u09-w02"
+    },
+    {
+     "id": "l1-u09-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "mops",
+     "options": [
+      "những chiếc đồng hồ",
+      "những cây lau nhà",
+      "những cái nồi"
+     ],
+     "answer": "những cây lau nhà",
+     "wordId": "l1-u09-w03"
+    },
+    {
+     "id": "l1-u09-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "pots",
+     "options": [
+      "những cái nồi",
+      "những ổ khoá",
+      "những chiếc đồng hồ"
+     ],
+     "answer": "những cái nồi",
+     "wordId": "l1-u09-w04"
+    },
+    {
+     "id": "l1-u09-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "clocks",
+       "right": "những chiếc đồng hồ"
+      },
+      {
+       "left": "locks",
+       "right": "những ổ khoá"
+      },
+      {
+       "left": "mops",
+       "right": "những cây lau nhà"
+      },
+      {
+       "left": "pots",
+       "right": "những cái nồi"
+      }
+     ]
+    },
+    {
+     "id": "l1-u09-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I can see two _____.",
+     "hintVi": "Mình thấy hai chiếc đồng hồ.",
+     "options": [
+      "mops",
+      "locks",
+      "clocks"
+     ],
+     "answer": "clocks",
+     "wordId": "l1-u09-w01"
+    },
+    {
+     "id": "l1-u09-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are small.",
+     "hintVi": "Những ổ khoá nhỏ.",
+     "options": [
+      "clocks",
+      "pots",
+      "locks"
+     ],
+     "answer": "locks",
+     "wordId": "l1-u09-w02"
+    },
+    {
+     "id": "l1-u09-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Three _____ are here.",
+     "hintVi": "Ba cây lau nhà ở đây.",
+     "options": [
+      "clocks",
+      "mops",
+      "pots"
+     ],
+     "answer": "mops",
+     "wordId": "l1-u09-w03"
+    },
+    {
+     "id": "l1-u09-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are big.",
+     "hintVi": "Những cái nồi to.",
+     "options": [
+      "clocks",
+      "locks",
+      "pots"
+     ],
+     "answer": "pots",
+     "wordId": "l1-u09-w04"
+    },
+    {
+     "id": "l1-u09-e14",
+     "type": "choose_reply",
+     "skill": "speaking",
+     "promptVi": "Chọn câu trả lời phù hợp.",
+     "audioText": "How many pots?",
+     "text": "How many pots?",
+     "options": [
+      "I'm Tom.",
+      "This is my hat.",
+      "Three pots."
+     ],
+     "answer": "Three pots."
+    }
+   ]
+  },
+  {
+   "id": "l1-u10",
+   "grade": 1,
+   "order": 10,
+   "title": "Zoo friends",
+   "titleVi": "Những người bạn ở vườn thú",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 10",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "m",
+   "vocabulary": [
+    {
+     "id": "l1-u10-w01",
+     "word": "mango",
+     "meaningVi": "quả xoài",
+     "emoji": "🥭",
+     "example": "The mango is sweet.",
+     "exampleVi": "Quả xoài ngọt.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u10-w02",
+     "word": "monkey",
+     "meaningVi": "con khỉ",
+     "emoji": "🐵",
+     "example": "A monkey is in the tree.",
+     "exampleVi": "Một con khỉ ở trên cây.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u10-w03",
+     "word": "mother",
+     "meaningVi": "mẹ",
+     "emoji": "👩",
+     "example": "My mother is kind.",
+     "exampleVi": "Mẹ của mình hiền.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u10-w04",
+     "word": "mouse",
+     "meaningVi": "con chuột",
+     "emoji": "🐭",
+     "example": "The mouse is very small.",
+     "exampleVi": "Con chuột rất nhỏ.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "That's a ….",
+     "vi": "Kia là một …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "An",
+     "en": "That's a monkey.",
+     "vi": "Kia là một con khỉ.",
+     "audio": null
+    },
+    {
+     "speaker": "Kim",
+     "en": "It has a mango!",
+     "vi": "Nó có một quả xoài!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Bắt chước một con vật, bạn đoán: That's a ….",
+   "valueOrFact": {
+    "en": "Do not feed animals at the zoo.",
+    "vi": "Đừng cho thú ăn ở vườn thú."
+   },
+   "exercises": [
+    {
+     "id": "l1-u10-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "mango",
+     "options": [
+      "mother",
+      "mango",
+      "monkey"
+     ],
+     "answer": "mango",
+     "wordId": "l1-u10-w01"
+    },
+    {
+     "id": "l1-u10-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "monkey",
+     "options": [
+      "monkey",
+      "mango",
+      "mouse"
+     ],
+     "answer": "monkey",
+     "wordId": "l1-u10-w02"
+    },
+    {
+     "id": "l1-u10-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "mother",
+     "options": [
+      "mother",
+      "monkey",
+      "mango"
+     ],
+     "answer": "mother",
+     "wordId": "l1-u10-w03"
+    },
+    {
+     "id": "l1-u10-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "mouse",
+     "options": [
+      "mouse",
+      "mango",
+      "mother"
+     ],
+     "answer": "mouse",
+     "wordId": "l1-u10-w04"
+    },
+    {
+     "id": "l1-u10-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "mango",
+     "options": [
+      "mẹ",
+      "quả xoài",
+      "con chuột"
+     ],
+     "answer": "quả xoài",
+     "wordId": "l1-u10-w01"
+    },
+    {
+     "id": "l1-u10-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "monkey",
+     "options": [
+      "mẹ",
+      "con khỉ",
+      "con chuột"
+     ],
+     "answer": "con khỉ",
+     "wordId": "l1-u10-w02"
+    },
+    {
+     "id": "l1-u10-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "mother",
+     "options": [
+      "mẹ",
+      "con chuột",
+      "con khỉ"
+     ],
+     "answer": "mẹ",
+     "wordId": "l1-u10-w03"
+    },
+    {
+     "id": "l1-u10-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "mouse",
+     "options": [
+      "con chuột",
+      "quả xoài",
+      "mẹ"
+     ],
+     "answer": "con chuột",
+     "wordId": "l1-u10-w04"
+    },
+    {
+     "id": "l1-u10-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "mango",
+       "right": "quả xoài"
+      },
+      {
+       "left": "monkey",
+       "right": "con khỉ"
+      },
+      {
+       "left": "mother",
+       "right": "mẹ"
+      },
+      {
+       "left": "mouse",
+       "right": "con chuột"
+      }
+     ]
+    },
+    {
+     "id": "l1-u10-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is sweet.",
+     "hintVi": "Quả xoài ngọt.",
+     "options": [
+      "mouse",
+      "mango",
+      "monkey"
+     ],
+     "answer": "mango",
+     "wordId": "l1-u10-w01"
+    },
+    {
+     "id": "l1-u10-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "A _____ is in the tree.",
+     "hintVi": "Một con khỉ ở trên cây.",
+     "options": [
+      "mouse",
+      "monkey",
+      "mango"
+     ],
+     "answer": "monkey",
+     "wordId": "l1-u10-w02"
+    },
+    {
+     "id": "l1-u10-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is kind.",
+     "hintVi": "Mẹ của mình hiền.",
+     "options": [
+      "mango",
+      "mouse",
+      "mother"
+     ],
+     "answer": "mother",
+     "wordId": "l1-u10-w03"
+    },
+    {
+     "id": "l1-u10-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is very small.",
+     "hintVi": "Con chuột rất nhỏ.",
+     "options": [
+      "mother",
+      "mouse",
+      "mango"
+     ],
+     "answer": "mouse",
+     "wordId": "l1-u10-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u11",
+   "grade": 1,
+   "order": 11,
+   "title": "At the bus stop",
+   "titleVi": "Ở bến xe buýt",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 11",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "u",
+   "vocabulary": [
+    {
+     "id": "l1-u11-w01",
+     "word": "bus",
+     "meaningVi": "xe buýt",
+     "emoji": "🚌",
+     "example": "The bus is here.",
+     "exampleVi": "Xe buýt đến rồi.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u11-w02",
+     "word": "run",
+     "meaningVi": "chạy",
+     "emoji": "🏃",
+     "example": "Do not run on the road.",
+     "exampleVi": "Đừng chạy trên đường.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u11-w03",
+     "word": "sun",
+     "meaningVi": "mặt trời",
+     "emoji": "☀️",
+     "example": "The sun is hot.",
+     "exampleVi": "Mặt trời nóng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u11-w04",
+     "word": "truck",
+     "meaningVi": "xe tải",
+     "emoji": "🚚",
+     "example": "The truck is long.",
+     "exampleVi": "Chiếc xe tải dài.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "He's running. / She's running.",
+     "vi": "Bạn ấy đang chạy."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Vy",
+     "en": "Look at Tom!",
+     "vi": "Nhìn Tom kìa!",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "He's running to the bus.",
+     "vi": "Bạn ấy đang chạy ra xe buýt.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Một bạn làm động tác, cả nhóm nói: He's …. hoặc She's ….",
+   "valueOrFact": {
+    "en": "Stand in line at the bus stop.",
+    "vi": "Hãy xếp hàng ở bến xe buýt."
+   },
+   "exercises": [
+    {
+     "id": "l1-u11-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "bus",
+     "options": [
+      "run",
+      "truck",
+      "bus"
+     ],
+     "answer": "bus",
+     "wordId": "l1-u11-w01"
+    },
+    {
+     "id": "l1-u11-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "run",
+     "options": [
+      "sun",
+      "bus",
+      "run"
+     ],
+     "answer": "run",
+     "wordId": "l1-u11-w02"
+    },
+    {
+     "id": "l1-u11-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "sun",
+     "options": [
+      "truck",
+      "sun",
+      "bus"
+     ],
+     "answer": "sun",
+     "wordId": "l1-u11-w03"
+    },
+    {
+     "id": "l1-u11-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "truck",
+     "options": [
+      "bus",
+      "truck",
+      "sun"
+     ],
+     "answer": "truck",
+     "wordId": "l1-u11-w04"
+    },
+    {
+     "id": "l1-u11-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "bus",
+     "options": [
+      "mặt trời",
+      "xe buýt",
+      "xe tải"
+     ],
+     "answer": "xe buýt",
+     "wordId": "l1-u11-w01"
+    },
+    {
+     "id": "l1-u11-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "run",
+     "options": [
+      "xe buýt",
+      "mặt trời",
+      "chạy"
+     ],
+     "answer": "chạy",
+     "wordId": "l1-u11-w02"
+    },
+    {
+     "id": "l1-u11-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "sun",
+     "options": [
+      "xe buýt",
+      "mặt trời",
+      "xe tải"
+     ],
+     "answer": "mặt trời",
+     "wordId": "l1-u11-w03"
+    },
+    {
+     "id": "l1-u11-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "truck",
+     "options": [
+      "xe buýt",
+      "chạy",
+      "xe tải"
+     ],
+     "answer": "xe tải",
+     "wordId": "l1-u11-w04"
+    },
+    {
+     "id": "l1-u11-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "bus",
+       "right": "xe buýt"
+      },
+      {
+       "left": "run",
+       "right": "chạy"
+      },
+      {
+       "left": "sun",
+       "right": "mặt trời"
+      },
+      {
+       "left": "truck",
+       "right": "xe tải"
+      }
+     ]
+    },
+    {
+     "id": "l1-u11-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is here.",
+     "hintVi": "Xe buýt đến rồi.",
+     "options": [
+      "bus",
+      "truck",
+      "sun"
+     ],
+     "answer": "bus",
+     "wordId": "l1-u11-w01"
+    },
+    {
+     "id": "l1-u11-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Do not _____ on the road.",
+     "hintVi": "Đừng chạy trên đường.",
+     "options": [
+      "bus",
+      "run",
+      "truck"
+     ],
+     "answer": "run",
+     "wordId": "l1-u11-w02"
+    },
+    {
+     "id": "l1-u11-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is hot.",
+     "hintVi": "Mặt trời nóng.",
+     "options": [
+      "sun",
+      "bus",
+      "run"
+     ],
+     "answer": "sun",
+     "wordId": "l1-u11-w03"
+    },
+    {
+     "id": "l1-u11-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is long.",
+     "hintVi": "Chiếc xe tải dài.",
+     "options": [
+      "bus",
+      "run",
+      "truck"
+     ],
+     "answer": "truck",
+     "wordId": "l1-u11-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u12",
+   "grade": 1,
+   "order": 12,
+   "title": "By the lake",
+   "titleVi": "Bên hồ nước",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 12",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "l",
+   "vocabulary": [
+    {
+     "id": "l1-u12-w01",
+     "word": "lake",
+     "meaningVi": "cái hồ",
+     "emoji": "🏞️",
+     "example": "The lake is blue.",
+     "exampleVi": "Cái hồ màu xanh dương.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u12-w02",
+     "word": "leaf",
+     "meaningVi": "chiếc lá",
+     "emoji": "🍃",
+     "example": "This leaf is green.",
+     "exampleVi": "Chiếc lá này màu xanh lá.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u12-w03",
+     "word": "lemons",
+     "meaningVi": "những quả chanh",
+     "emoji": "🍋",
+     "example": "The lemons are yellow.",
+     "exampleVi": "Những quả chanh màu vàng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u12-w04",
+     "word": "lion",
+     "meaningVi": "con sư tử",
+     "emoji": "🦁",
+     "example": "The lion is big.",
+     "exampleVi": "Con sư tử to lớn.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "Look at the ….",
+     "vi": "Hãy nhìn … kìa."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Kim",
+     "en": "Look at the lake!",
+     "vi": "Hãy nhìn cái hồ kìa!",
+     "audio": null
+    },
+    {
+     "speaker": "Tom",
+     "en": "It's so blue.",
+     "vi": "Nước xanh quá.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Đi dạo và chỉ cho bạn xem một thứ: Look at the ….",
+   "valueOrFact": {
+    "en": "Keep the lake clean.",
+    "vi": "Hãy giữ hồ nước sạch."
+   },
+   "exercises": [
+    {
+     "id": "l1-u12-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "lake",
+     "options": [
+      "leaf",
+      "lake",
+      "lion"
+     ],
+     "answer": "lake",
+     "wordId": "l1-u12-w01"
+    },
+    {
+     "id": "l1-u12-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "leaf",
+     "options": [
+      "lake",
+      "leaf",
+      "lion"
+     ],
+     "answer": "leaf",
+     "wordId": "l1-u12-w02"
+    },
+    {
+     "id": "l1-u12-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "lemons",
+     "options": [
+      "lake",
+      "leaf",
+      "lemons"
+     ],
+     "answer": "lemons",
+     "wordId": "l1-u12-w03"
+    },
+    {
+     "id": "l1-u12-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "lion",
+     "options": [
+      "lion",
+      "leaf",
+      "lake"
+     ],
+     "answer": "lion",
+     "wordId": "l1-u12-w04"
+    },
+    {
+     "id": "l1-u12-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "lake",
+     "options": [
+      "cái hồ",
+      "chiếc lá",
+      "những quả chanh"
+     ],
+     "answer": "cái hồ",
+     "wordId": "l1-u12-w01"
+    },
+    {
+     "id": "l1-u12-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "leaf",
+     "options": [
+      "chiếc lá",
+      "những quả chanh",
+      "con sư tử"
+     ],
+     "answer": "chiếc lá",
+     "wordId": "l1-u12-w02"
+    },
+    {
+     "id": "l1-u12-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "lemons",
+     "options": [
+      "những quả chanh",
+      "chiếc lá",
+      "cái hồ"
+     ],
+     "answer": "những quả chanh",
+     "wordId": "l1-u12-w03"
+    },
+    {
+     "id": "l1-u12-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "lion",
+     "options": [
+      "con sư tử",
+      "cái hồ",
+      "những quả chanh"
+     ],
+     "answer": "con sư tử",
+     "wordId": "l1-u12-w04"
+    },
+    {
+     "id": "l1-u12-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "lake",
+       "right": "cái hồ"
+      },
+      {
+       "left": "leaf",
+       "right": "chiếc lá"
+      },
+      {
+       "left": "lemons",
+       "right": "những quả chanh"
+      },
+      {
+       "left": "lion",
+       "right": "con sư tử"
+      }
+     ]
+    },
+    {
+     "id": "l1-u12-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is blue.",
+     "hintVi": "Cái hồ màu xanh dương.",
+     "options": [
+      "lake",
+      "lemons",
+      "leaf"
+     ],
+     "answer": "lake",
+     "wordId": "l1-u12-w01"
+    },
+    {
+     "id": "l1-u12-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "This _____ is green.",
+     "hintVi": "Chiếc lá này màu xanh lá.",
+     "options": [
+      "leaf",
+      "lion",
+      "lemons"
+     ],
+     "answer": "leaf",
+     "wordId": "l1-u12-w02"
+    },
+    {
+     "id": "l1-u12-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are yellow.",
+     "hintVi": "Những quả chanh màu vàng.",
+     "options": [
+      "leaf",
+      "lemons",
+      "lake"
+     ],
+     "answer": "lemons",
+     "wordId": "l1-u12-w03"
+    },
+    {
+     "id": "l1-u12-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is big.",
+     "hintVi": "Con sư tử to lớn.",
+     "options": [
+      "leaf",
+      "lion",
+      "lemons"
+     ],
+     "answer": "lion",
+     "wordId": "l1-u12-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u13",
+   "grade": 1,
+   "order": 13,
+   "title": "Lunch at school",
+   "titleVi": "Bữa trưa ở trường",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 13",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "n",
+   "vocabulary": [
+    {
+     "id": "l1-u13-w01",
+     "word": "bananas",
+     "meaningVi": "những quả chuối",
+     "emoji": "🍌",
+     "example": "Monkeys eat bananas.",
+     "exampleVi": "Khỉ ăn chuối.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u13-w02",
+     "word": "noodles",
+     "meaningVi": "mì",
+     "emoji": "🍜",
+     "example": "The noodles are hot.",
+     "exampleVi": "Mì đang nóng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u13-w03",
+     "word": "nuts",
+     "meaningVi": "các loại hạt",
+     "emoji": "🥜",
+     "example": "He's having nuts.",
+     "exampleVi": "Bạn ấy đang ăn hạt.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u13-w04",
+     "word": "nose",
+     "meaningVi": "cái mũi",
+     "emoji": "👃",
+     "example": "Touch your nose.",
+     "exampleVi": "Chạm vào mũi của bạn.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "She's having ….",
+     "vi": "Bạn ấy đang ăn …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "An",
+     "en": "Where's Vy?",
+     "vi": "Vy đâu rồi?",
+     "audio": null
+    },
+    {
+     "speaker": "Tom",
+     "en": "She's having noodles.",
+     "vi": "Bạn ấy đang ăn mì.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Làm động tác ăn một món, bạn đoán tên món.",
+   "valueOrFact": {
+    "en": "Some children cannot eat nuts.",
+    "vi": "Một số bạn không ăn được các loại hạt."
+   },
+   "exercises": [
+    {
+     "id": "l1-u13-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "bananas",
+     "options": [
+      "noodles",
+      "bananas",
+      "nuts"
+     ],
+     "answer": "bananas",
+     "wordId": "l1-u13-w01"
+    },
+    {
+     "id": "l1-u13-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "noodles",
+     "options": [
+      "noodles",
+      "bananas",
+      "nose"
+     ],
+     "answer": "noodles",
+     "wordId": "l1-u13-w02"
+    },
+    {
+     "id": "l1-u13-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "nuts",
+     "options": [
+      "bananas",
+      "nuts",
+      "nose"
+     ],
+     "answer": "nuts",
+     "wordId": "l1-u13-w03"
+    },
+    {
+     "id": "l1-u13-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "nose",
+     "options": [
+      "nose",
+      "nuts",
+      "noodles"
+     ],
+     "answer": "nose",
+     "wordId": "l1-u13-w04"
+    },
+    {
+     "id": "l1-u13-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "bananas",
+     "options": [
+      "những quả chuối",
+      "các loại hạt",
+      "cái mũi"
+     ],
+     "answer": "những quả chuối",
+     "wordId": "l1-u13-w01"
+    },
+    {
+     "id": "l1-u13-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "noodles",
+     "options": [
+      "các loại hạt",
+      "những quả chuối",
+      "mì"
+     ],
+     "answer": "mì",
+     "wordId": "l1-u13-w02"
+    },
+    {
+     "id": "l1-u13-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "nuts",
+     "options": [
+      "mì",
+      "các loại hạt",
+      "cái mũi"
+     ],
+     "answer": "các loại hạt",
+     "wordId": "l1-u13-w03"
+    },
+    {
+     "id": "l1-u13-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "nose",
+     "options": [
+      "các loại hạt",
+      "mì",
+      "cái mũi"
+     ],
+     "answer": "cái mũi",
+     "wordId": "l1-u13-w04"
+    },
+    {
+     "id": "l1-u13-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "bananas",
+       "right": "những quả chuối"
+      },
+      {
+       "left": "noodles",
+       "right": "mì"
+      },
+      {
+       "left": "nuts",
+       "right": "các loại hạt"
+      },
+      {
+       "left": "nose",
+       "right": "cái mũi"
+      }
+     ]
+    },
+    {
+     "id": "l1-u13-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Monkeys eat _____.",
+     "hintVi": "Khỉ ăn chuối.",
+     "options": [
+      "nose",
+      "nuts",
+      "bananas"
+     ],
+     "answer": "bananas",
+     "wordId": "l1-u13-w01"
+    },
+    {
+     "id": "l1-u13-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are hot.",
+     "hintVi": "Mì đang nóng.",
+     "options": [
+      "bananas",
+      "nuts",
+      "noodles"
+     ],
+     "answer": "noodles",
+     "wordId": "l1-u13-w02"
+    },
+    {
+     "id": "l1-u13-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "He's having _____.",
+     "hintVi": "Bạn ấy đang ăn hạt.",
+     "options": [
+      "bananas",
+      "noodles",
+      "nuts"
+     ],
+     "answer": "nuts",
+     "wordId": "l1-u13-w03"
+    },
+    {
+     "id": "l1-u13-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Touch your _____.",
+     "hintVi": "Chạm vào mũi của bạn.",
+     "options": [
+      "bananas",
+      "noodles",
+      "nose"
+     ],
+     "answer": "nose",
+     "wordId": "l1-u13-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u14",
+   "grade": 1,
+   "order": 14,
+   "title": "The toy shop",
+   "titleVi": "Cửa hàng đồ chơi",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 14",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "t",
+   "vocabulary": [
+    {
+     "id": "l1-u14-w01",
+     "word": "teddy bear",
+     "meaningVi": "gấu bông",
+     "emoji": "🧸",
+     "example": "The teddy bear is soft.",
+     "exampleVi": "Con gấu bông mềm mại.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u14-w02",
+     "word": "tiger",
+     "meaningVi": "con hổ",
+     "emoji": "🐯",
+     "example": "I can see a tiger.",
+     "exampleVi": "Mình nhìn thấy một con hổ.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u14-w03",
+     "word": "top",
+     "meaningVi": "con quay",
+     "emoji": null,
+     "example": "Spin the top fast.",
+     "exampleVi": "Hãy quay con quay thật nhanh.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u14-w04",
+     "word": "turtle",
+     "meaningVi": "con rùa",
+     "emoji": "🐢",
+     "example": "The turtle is slow.",
+     "exampleVi": "Con rùa chậm chạp.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "I can see a ….",
+     "vi": "Mình nhìn thấy một …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Vy",
+     "en": "I can see a turtle.",
+     "vi": "Mình thấy một con rùa.",
+     "audio": null
+    },
+    {
+     "speaker": "Kim",
+     "en": "I can see a tiger!",
+     "vi": "Mình thấy một con hổ!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Cuộn tay làm ống nhòm, nhìn quanh và nói: I can see a ….",
+   "valueOrFact": {
+    "en": "Give old toys to other children.",
+    "vi": "Hãy tặng đồ chơi cũ cho các bạn khác."
+   },
+   "exercises": [
+    {
+     "id": "l1-u14-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "teddy bear",
+     "options": [
+      "tiger",
+      "top",
+      "teddy bear"
+     ],
+     "answer": "teddy bear",
+     "wordId": "l1-u14-w01"
+    },
+    {
+     "id": "l1-u14-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "tiger",
+     "options": [
+      "teddy bear",
+      "top",
+      "tiger"
+     ],
+     "answer": "tiger",
+     "wordId": "l1-u14-w02"
+    },
+    {
+     "id": "l1-u14-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "top",
+     "options": [
+      "top",
+      "teddy bear",
+      "turtle"
+     ],
+     "answer": "top",
+     "wordId": "l1-u14-w03"
+    },
+    {
+     "id": "l1-u14-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "turtle",
+     "options": [
+      "teddy bear",
+      "turtle",
+      "tiger"
+     ],
+     "answer": "turtle",
+     "wordId": "l1-u14-w04"
+    },
+    {
+     "id": "l1-u14-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "teddy bear",
+     "options": [
+      "con rùa",
+      "gấu bông",
+      "con hổ"
+     ],
+     "answer": "gấu bông",
+     "wordId": "l1-u14-w01"
+    },
+    {
+     "id": "l1-u14-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "tiger",
+     "options": [
+      "con rùa",
+      "gấu bông",
+      "con hổ"
+     ],
+     "answer": "con hổ",
+     "wordId": "l1-u14-w02"
+    },
+    {
+     "id": "l1-u14-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "top",
+     "options": [
+      "gấu bông",
+      "con rùa",
+      "con quay"
+     ],
+     "answer": "con quay",
+     "wordId": "l1-u14-w03"
+    },
+    {
+     "id": "l1-u14-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "turtle",
+     "options": [
+      "con rùa",
+      "con hổ",
+      "gấu bông"
+     ],
+     "answer": "con rùa",
+     "wordId": "l1-u14-w04"
+    },
+    {
+     "id": "l1-u14-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "teddy bear",
+       "right": "gấu bông"
+      },
+      {
+       "left": "tiger",
+       "right": "con hổ"
+      },
+      {
+       "left": "top",
+       "right": "con quay"
+      },
+      {
+       "left": "turtle",
+       "right": "con rùa"
+      }
+     ]
+    },
+    {
+     "id": "l1-u14-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is soft.",
+     "hintVi": "Con gấu bông mềm mại.",
+     "options": [
+      "teddy bear",
+      "turtle",
+      "top"
+     ],
+     "answer": "teddy bear",
+     "wordId": "l1-u14-w01"
+    },
+    {
+     "id": "l1-u14-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I can see a _____.",
+     "hintVi": "Mình nhìn thấy một con hổ.",
+     "options": [
+      "turtle",
+      "teddy bear",
+      "tiger"
+     ],
+     "answer": "tiger",
+     "wordId": "l1-u14-w02"
+    },
+    {
+     "id": "l1-u14-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Spin the _____ fast.",
+     "hintVi": "Hãy quay con quay thật nhanh.",
+     "options": [
+      "top",
+      "teddy bear",
+      "turtle"
+     ],
+     "answer": "top",
+     "wordId": "l1-u14-w03"
+    },
+    {
+     "id": "l1-u14-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is slow.",
+     "hintVi": "Con rùa chậm chạp.",
+     "options": [
+      "turtle",
+      "tiger",
+      "top"
+     ],
+     "answer": "turtle",
+     "wordId": "l1-u14-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u15",
+   "grade": 1,
+   "order": 15,
+   "title": "Football day",
+   "titleVi": "Ngày hội bóng đá",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 15",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "f",
+   "vocabulary": [
+    {
+     "id": "l1-u15-w01",
+     "word": "face",
+     "meaningVi": "khuôn mặt",
+     "emoji": "😊",
+     "example": "Wash your face.",
+     "exampleVi": "Hãy rửa mặt.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u15-w02",
+     "word": "father",
+     "meaningVi": "bố",
+     "emoji": "👨",
+     "example": "My father is tall.",
+     "exampleVi": "Bố của mình cao.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u15-w03",
+     "word": "foot",
+     "meaningVi": "bàn chân",
+     "emoji": "🦶",
+     "example": "Point to your foot.",
+     "exampleVi": "Chỉ vào bàn chân của bạn.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u15-w04",
+     "word": "football",
+     "meaningVi": "bóng đá",
+     "emoji": "⚽",
+     "example": "We play football.",
+     "exampleVi": "Chúng mình chơi bóng đá.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "Point to your ….",
+     "vi": "Chỉ vào … của bạn."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Tom",
+     "en": "Point to your foot!",
+     "vi": "Chỉ vào bàn chân của bạn nào!",
+     "audio": null
+    },
+    {
+     "speaker": "An",
+     "en": "This is my foot.",
+     "vi": "Đây là bàn chân của mình.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Một bạn hô Point to your …, các bạn làm theo thật nhanh.",
+   "valueOrFact": {
+    "en": "Say \"Good game!\" after you play.",
+    "vi": "Hãy nói \"Chơi hay lắm!\" sau trận đấu."
+   },
+   "exercises": [
+    {
+     "id": "l1-u15-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "face",
+     "options": [
+      "father",
+      "football",
+      "face"
+     ],
+     "answer": "face",
+     "wordId": "l1-u15-w01"
+    },
+    {
+     "id": "l1-u15-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "father",
+     "options": [
+      "father",
+      "foot",
+      "face"
+     ],
+     "answer": "father",
+     "wordId": "l1-u15-w02"
+    },
+    {
+     "id": "l1-u15-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "foot",
+     "options": [
+      "face",
+      "father",
+      "foot"
+     ],
+     "answer": "foot",
+     "wordId": "l1-u15-w03"
+    },
+    {
+     "id": "l1-u15-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "football",
+     "options": [
+      "football",
+      "father",
+      "foot"
+     ],
+     "answer": "football",
+     "wordId": "l1-u15-w04"
+    },
+    {
+     "id": "l1-u15-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "face",
+     "options": [
+      "bóng đá",
+      "khuôn mặt",
+      "bố"
+     ],
+     "answer": "khuôn mặt",
+     "wordId": "l1-u15-w01"
+    },
+    {
+     "id": "l1-u15-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "father",
+     "options": [
+      "bố",
+      "bóng đá",
+      "bàn chân"
+     ],
+     "answer": "bố",
+     "wordId": "l1-u15-w02"
+    },
+    {
+     "id": "l1-u15-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "foot",
+     "options": [
+      "bàn chân",
+      "khuôn mặt",
+      "bóng đá"
+     ],
+     "answer": "bàn chân",
+     "wordId": "l1-u15-w03"
+    },
+    {
+     "id": "l1-u15-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "football",
+     "options": [
+      "bố",
+      "bóng đá",
+      "khuôn mặt"
+     ],
+     "answer": "bóng đá",
+     "wordId": "l1-u15-w04"
+    },
+    {
+     "id": "l1-u15-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "face",
+       "right": "khuôn mặt"
+      },
+      {
+       "left": "father",
+       "right": "bố"
+      },
+      {
+       "left": "foot",
+       "right": "bàn chân"
+      },
+      {
+       "left": "football",
+       "right": "bóng đá"
+      }
+     ]
+    },
+    {
+     "id": "l1-u15-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Wash your _____.",
+     "hintVi": "Hãy rửa mặt.",
+     "options": [
+      "father",
+      "face",
+      "foot"
+     ],
+     "answer": "face",
+     "wordId": "l1-u15-w01"
+    },
+    {
+     "id": "l1-u15-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is tall.",
+     "hintVi": "Bố của mình cao.",
+     "options": [
+      "father",
+      "football",
+      "face"
+     ],
+     "answer": "father",
+     "wordId": "l1-u15-w02"
+    },
+    {
+     "id": "l1-u15-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Point to your _____.",
+     "hintVi": "Chỉ vào bàn chân của bạn.",
+     "options": [
+      "foot",
+      "father",
+      "football"
+     ],
+     "answer": "foot",
+     "wordId": "l1-u15-w03"
+    },
+    {
+     "id": "l1-u15-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "We play _____.",
+     "hintVi": "Chúng mình chơi bóng đá.",
+     "options": [
+      "foot",
+      "football",
+      "father"
+     ],
+     "answer": "football",
+     "wordId": "l1-u15-w04"
+    }
+   ]
+  },
+  {
+   "id": "l1-u16",
+   "grade": 1,
+   "order": 16,
+   "title": "Home, sweet home",
+   "titleVi": "Ngôi nhà thân yêu",
+   "isExtra": false,
+   "reference": {
+    "globalSuccess": "Tiếng Anh 1, Unit 16",
+    "kidsBox": null
+   },
+   "pronunciationFocus": "w",
+   "vocabulary": [
+    {
+     "id": "l1-u16-w01",
+     "word": "wash",
+     "meaningVi": "rửa",
+     "emoji": "🧼",
+     "example": "Wash the cup, please.",
+     "exampleVi": "Làm ơn rửa cái cốc.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u16-w02",
+     "word": "water",
+     "meaningVi": "nước",
+     "emoji": "💧",
+     "example": "I want some water.",
+     "exampleVi": "Mình muốn uống nước.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u16-w03",
+     "word": "window",
+     "meaningVi": "cửa sổ",
+     "emoji": "🪟",
+     "example": "Open the window.",
+     "exampleVi": "Mở cửa sổ ra.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u16-w04",
+     "word": "watermelon",
+     "meaningVi": "quả dưa hấu",
+     "emoji": "🍉",
+     "example": "The watermelon is big.",
+     "exampleVi": "Quả dưa hấu to.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "How many … can you see?",
+     "vi": "Bạn thấy bao nhiêu …?"
+    },
+    {
+     "en": "I can see ….",
+     "vi": "Mình thấy …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "Kim",
+     "en": "How many windows can you see?",
+     "vi": "Bạn thấy bao nhiêu cửa sổ?",
+     "audio": null
+    },
+    {
+     "speaker": "Vy",
+     "en": "I can see five.",
+     "vi": "Mình thấy năm cái.",
+     "audio": null
+    }
+   ],
+   "activityVi": "Đếm cửa sổ, cửa ra vào, ghế trong nhà rồi nói số bằng tiếng Anh.",
+   "valueOrFact": {
+    "en": "Turn off the water after you wash.",
+    "vi": "Hãy tắt nước sau khi rửa."
+   },
+   "exercises": [
+    {
+     "id": "l1-u16-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "wash",
+     "options": [
+      "water",
+      "wash",
+      "window"
+     ],
+     "answer": "wash",
+     "wordId": "l1-u16-w01"
+    },
+    {
+     "id": "l1-u16-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "water",
+     "options": [
+      "watermelon",
+      "window",
+      "water"
+     ],
+     "answer": "water",
+     "wordId": "l1-u16-w02"
+    },
+    {
+     "id": "l1-u16-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "window",
+     "options": [
+      "water",
+      "wash",
+      "window"
+     ],
+     "answer": "window",
+     "wordId": "l1-u16-w03"
+    },
+    {
+     "id": "l1-u16-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "watermelon",
+     "options": [
+      "watermelon",
+      "wash",
+      "window"
+     ],
+     "answer": "watermelon",
+     "wordId": "l1-u16-w04"
+    },
+    {
+     "id": "l1-u16-e05",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "wash",
+     "options": [
+      "rửa",
+      "cửa sổ",
+      "nước"
+     ],
+     "answer": "rửa",
+     "wordId": "l1-u16-w01"
+    },
+    {
+     "id": "l1-u16-e06",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "water",
+     "options": [
+      "quả dưa hấu",
+      "cửa sổ",
+      "nước"
+     ],
+     "answer": "nước",
+     "wordId": "l1-u16-w02"
+    },
+    {
+     "id": "l1-u16-e07",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "window",
+     "options": [
+      "cửa sổ",
+      "nước",
+      "quả dưa hấu"
+     ],
+     "answer": "cửa sổ",
+     "wordId": "l1-u16-w03"
+    },
+    {
+     "id": "l1-u16-e08",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "watermelon",
+     "options": [
+      "quả dưa hấu",
+      "nước",
+      "cửa sổ"
+     ],
+     "answer": "quả dưa hấu",
+     "wordId": "l1-u16-w04"
+    },
+    {
+     "id": "l1-u16-e09",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "wash",
+       "right": "rửa"
+      },
+      {
+       "left": "water",
+       "right": "nước"
+      },
+      {
+       "left": "window",
+       "right": "cửa sổ"
+      },
+      {
+       "left": "watermelon",
+       "right": "quả dưa hấu"
+      }
+     ]
+    },
+    {
+     "id": "l1-u16-e10",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "_____ the cup, please.",
+     "hintVi": "Làm ơn rửa cái cốc.",
+     "options": [
+      "water",
+      "wash",
+      "watermelon"
+     ],
+     "answer": "wash",
+     "wordId": "l1-u16-w01"
+    },
+    {
+     "id": "l1-u16-e11",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I want some _____.",
+     "hintVi": "Mình muốn uống nước.",
+     "options": [
+      "watermelon",
+      "wash",
+      "water"
+     ],
+     "answer": "water",
+     "wordId": "l1-u16-w02"
+    },
+    {
+     "id": "l1-u16-e12",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Open the _____.",
+     "hintVi": "Mở cửa sổ ra.",
+     "options": [
+      "window",
+      "water",
+      "watermelon"
+     ],
+     "answer": "window",
+     "wordId": "l1-u16-w03"
+    },
+    {
+     "id": "l1-u16-e13",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ is big.",
+     "hintVi": "Quả dưa hấu to.",
+     "options": [
+      "wash",
+      "watermelon",
+      "water"
+     ],
+     "answer": "watermelon",
+     "wordId": "l1-u16-w04"
+    },
+    {
+     "id": "l1-u16-e14",
+     "type": "choose_reply",
+     "skill": "speaking",
+     "promptVi": "Chọn câu trả lời phù hợp.",
+     "audioText": "How many windows can you see?",
+     "text": "How many windows can you see?",
+     "options": [
+      "Touch your hair.",
+      "I like milk.",
+      "I can see six."
+     ],
+     "answer": "I can see six."
+    }
+   ]
+  },
+  {
+   "id": "l1-u17",
+   "grade": 1,
+   "order": 17,
+   "title": "My clothes",
+   "titleVi": "Quần áo của em",
+   "isExtra": true,
+   "reference": {
+    "globalSuccess": null,
+    "kidsBox": "Kid's Box NG cấp 1, Unit 8 (bài mẫu)"
+   },
+   "pronunciationFocus": "s / sh",
+   "vocabulary": [
+    {
+     "id": "l1-u17-w01",
+     "word": "cap",
+     "meaningVi": "mũ lưỡi trai",
+     "emoji": "🧢",
+     "example": "Your cap is on the chair.",
+     "exampleVi": "Mũ lưỡi trai của bạn ở trên ghế.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w02",
+     "word": "jacket",
+     "meaningVi": "áo khoác",
+     "emoji": "🧥",
+     "example": "My jacket is warm.",
+     "exampleVi": "Áo khoác của mình ấm.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w03",
+     "word": "shoes",
+     "meaningVi": "giày",
+     "emoji": "👟",
+     "example": "These shoes are new.",
+     "exampleVi": "Đôi giày này mới.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w04",
+     "word": "shorts",
+     "meaningVi": "quần soóc",
+     "emoji": "🩳",
+     "example": "He has green shorts.",
+     "exampleVi": "Bạn ấy có quần soóc màu xanh lá.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w05",
+     "word": "skirt",
+     "meaningVi": "chân váy",
+     "emoji": null,
+     "example": "Her skirt is yellow.",
+     "exampleVi": "Chân váy của bạn ấy màu vàng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w06",
+     "word": "socks",
+     "meaningVi": "tất",
+     "emoji": "🧦",
+     "example": "My socks are white.",
+     "exampleVi": "Đôi tất của mình màu trắng.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w07",
+     "word": "trousers",
+     "meaningVi": "quần dài",
+     "emoji": "👖",
+     "example": "The trousers are long.",
+     "exampleVi": "Cái quần dài.",
+     "image": null,
+     "audio": null
+    },
+    {
+     "id": "l1-u17-w08",
+     "word": "T-shirt",
+     "meaningVi": "áo phông",
+     "emoji": "👕",
+     "example": "I like this T-shirt.",
+     "exampleVi": "Mình thích cái áo phông này.",
+     "image": null,
+     "audio": null
+    }
+   ],
+   "patterns": [
+    {
+     "en": "I have ….",
+     "vi": "Mình có …."
+    },
+    {
+     "en": "They're ….",
+     "vi": "Chúng màu … / Chúng …."
+    }
+   ],
+   "dialogue": [
+    {
+     "speaker": "An",
+     "en": "Where are my socks?",
+     "vi": "Tất của mình đâu rồi?",
+     "audio": null
+    },
+    {
+     "speaker": "Vy",
+     "en": "They're in your shoes!",
+     "vi": "Ở trong giày của bạn đấy!",
+     "audio": null
+    }
+   ],
+   "activityVi": "Tả quần áo một bạn trong lớp để cả nhóm đoán: Red shorts, white socks….",
+   "valueOrFact": {
+    "en": "Fold your clothes every day.",
+    "vi": "Hãy gấp quần áo mỗi ngày."
+   },
+   "exercises": [
+    {
+     "id": "l1-u17-e01",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "cap",
+     "options": [
+      "T-shirt",
+      "shorts",
+      "cap"
+     ],
+     "answer": "cap",
+     "wordId": "l1-u17-w01"
+    },
+    {
+     "id": "l1-u17-e02",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "jacket",
+     "options": [
+      "shorts",
+      "jacket",
+      "skirt"
+     ],
+     "answer": "jacket",
+     "wordId": "l1-u17-w02"
+    },
+    {
+     "id": "l1-u17-e03",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "shoes",
+     "options": [
+      "trousers",
+      "shoes",
+      "skirt"
+     ],
+     "answer": "shoes",
+     "wordId": "l1-u17-w03"
+    },
+    {
+     "id": "l1-u17-e04",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "shorts",
+     "options": [
+      "shorts",
+      "shoes",
+      "skirt"
+     ],
+     "answer": "shorts",
+     "wordId": "l1-u17-w04"
+    },
+    {
+     "id": "l1-u17-e05",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "skirt",
+     "options": [
+      "skirt",
+      "shorts",
+      "T-shirt"
+     ],
+     "answer": "skirt",
+     "wordId": "l1-u17-w05"
+    },
+    {
+     "id": "l1-u17-e06",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "socks",
+     "options": [
+      "socks",
+      "cap",
+      "T-shirt"
+     ],
+     "answer": "socks",
+     "wordId": "l1-u17-w06"
+    },
+    {
+     "id": "l1-u17-e07",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "trousers",
+     "options": [
+      "trousers",
+      "T-shirt",
+      "skirt"
+     ],
+     "answer": "trousers",
+     "wordId": "l1-u17-w07"
+    },
+    {
+     "id": "l1-u17-e08",
+     "type": "listen_choose",
+     "skill": "listening",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audioText": "T-shirt",
+     "options": [
+      "shorts",
+      "shoes",
+      "T-shirt"
+     ],
+     "answer": "T-shirt",
+     "wordId": "l1-u17-w08"
+    },
+    {
+     "id": "l1-u17-e09",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "cap",
+     "options": [
+      "quần dài",
+      "mũ lưỡi trai",
+      "quần soóc"
+     ],
+     "answer": "mũ lưỡi trai",
+     "wordId": "l1-u17-w01"
+    },
+    {
+     "id": "l1-u17-e10",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "jacket",
+     "options": [
+      "áo phông",
+      "áo khoác",
+      "chân váy"
+     ],
+     "answer": "áo khoác",
+     "wordId": "l1-u17-w02"
+    },
+    {
+     "id": "l1-u17-e11",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "shoes",
+     "options": [
+      "quần dài",
+      "giày",
+      "tất"
+     ],
+     "answer": "giày",
+     "wordId": "l1-u17-w03"
+    },
+    {
+     "id": "l1-u17-e12",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "shorts",
+     "options": [
+      "áo khoác",
+      "mũ lưỡi trai",
+      "quần soóc"
+     ],
+     "answer": "quần soóc",
+     "wordId": "l1-u17-w04"
+    },
+    {
+     "id": "l1-u17-e13",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "skirt",
+     "options": [
+      "giày",
+      "chân váy",
+      "tất"
+     ],
+     "answer": "chân váy",
+     "wordId": "l1-u17-w05"
+    },
+    {
+     "id": "l1-u17-e14",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "socks",
+     "options": [
+      "quần soóc",
+      "chân váy",
+      "tất"
+     ],
+     "answer": "tất",
+     "wordId": "l1-u17-w06"
+    },
+    {
+     "id": "l1-u17-e15",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "trousers",
+     "options": [
+      "quần dài",
+      "quần soóc",
+      "giày"
+     ],
+     "answer": "quần dài",
+     "wordId": "l1-u17-w07"
+    },
+    {
+     "id": "l1-u17-e16",
+     "type": "choose_meaning",
+     "skill": "vocabulary",
+     "promptVi": "Từ này nghĩa là gì?",
+     "text": "T-shirt",
+     "options": [
+      "giày",
+      "chân váy",
+      "áo phông"
+     ],
+     "answer": "áo phông",
+     "wordId": "l1-u17-w08"
+    },
+    {
+     "id": "l1-u17-e17",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "cap",
+       "right": "mũ lưỡi trai"
+      },
+      {
+       "left": "jacket",
+       "right": "áo khoác"
+      },
+      {
+       "left": "shoes",
+       "right": "giày"
+      },
+      {
+       "left": "shorts",
+       "right": "quần soóc"
+      }
+     ]
+    },
+    {
+     "id": "l1-u17-e18",
+     "type": "match",
+     "skill": "vocabulary",
+     "promptVi": "Nối từ với nghĩa.",
+     "pairs": [
+      {
+       "left": "skirt",
+       "right": "chân váy"
+      },
+      {
+       "left": "socks",
+       "right": "tất"
+      },
+      {
+       "left": "trousers",
+       "right": "quần dài"
+      },
+      {
+       "left": "T-shirt",
+       "right": "áo phông"
+      }
+     ]
+    },
+    {
+     "id": "l1-u17-e19",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Your _____ is on the chair.",
+     "hintVi": "Mũ lưỡi trai của bạn ở trên ghế.",
+     "options": [
+      "cap",
+      "skirt",
+      "T-shirt"
+     ],
+     "answer": "cap",
+     "wordId": "l1-u17-w01"
+    },
+    {
+     "id": "l1-u17-e20",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ is warm.",
+     "hintVi": "Áo khoác của mình ấm.",
+     "options": [
+      "shoes",
+      "jacket",
+      "shorts"
+     ],
+     "answer": "jacket",
+     "wordId": "l1-u17-w02"
+    },
+    {
+     "id": "l1-u17-e21",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "These _____ are new.",
+     "hintVi": "Đôi giày này mới.",
+     "options": [
+      "shoes",
+      "T-shirt",
+      "jacket"
+     ],
+     "answer": "shoes",
+     "wordId": "l1-u17-w03"
+    },
+    {
+     "id": "l1-u17-e22",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "He has green _____.",
+     "hintVi": "Bạn ấy có quần soóc màu xanh lá.",
+     "options": [
+      "shoes",
+      "socks",
+      "shorts"
+     ],
+     "answer": "shorts",
+     "wordId": "l1-u17-w04"
+    },
+    {
+     "id": "l1-u17-e23",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "Her _____ is yellow.",
+     "hintVi": "Chân váy của bạn ấy màu vàng.",
+     "options": [
+      "skirt",
+      "jacket",
+      "shorts"
+     ],
+     "answer": "skirt",
+     "wordId": "l1-u17-w05"
+    },
+    {
+     "id": "l1-u17-e24",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "My _____ are white.",
+     "hintVi": "Đôi tất của mình màu trắng.",
+     "options": [
+      "skirt",
+      "trousers",
+      "socks"
+     ],
+     "answer": "socks",
+     "wordId": "l1-u17-w06"
+    },
+    {
+     "id": "l1-u17-e25",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "The _____ are long.",
+     "hintVi": "Cái quần dài.",
+     "options": [
+      "trousers",
+      "shorts",
+      "jacket"
+     ],
+     "answer": "trousers",
+     "wordId": "l1-u17-w07"
+    },
+    {
+     "id": "l1-u17-e26",
+     "type": "fill_blank",
+     "skill": "reading",
+     "promptVi": "Chọn từ đúng để điền vào chỗ trống.",
+     "text": "I like this _____.",
+     "hintVi": "Mình thích cái áo phông này.",
+     "options": [
+      "cap",
+      "T-shirt",
+      "shoes"
+     ],
+     "answer": "T-shirt",
+     "wordId": "l1-u17-w08"
+    },
+    {
+     "id": "l1-u17-e27",
+     "type": "choose_reply",
+     "skill": "speaking",
+     "promptVi": "Chọn câu trả lời phù hợp.",
+     "audioText": "Where are my shoes?",
+     "text": "Where are my shoes?",
+     "options": [
+      "They're under the bed.",
+      "I'm six.",
+      "It's a cat."
+     ],
+     "answer": "They're under the bed."
+    }
+   ]
+  }
+ ]
+}

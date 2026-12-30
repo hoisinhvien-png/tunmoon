@@ -1,0 +1,31 @@
+# TunMoon English
+
+Web app học tiếng Anh miễn phí cho học sinh lớp 1, học và luyện tập ở nhà. Next.js, React, Tailwind CSS, PostgreSQL.
+
+## Chạy trên máy
+
+```
+npm ci
+npm run cau-hinh
+npm run db:cai
+npm run dev
+```
+
+## Đưa lên Vercel
+
+`vercel.json` đã chọn Next.js và máy chủ Singapore. Đặt biến trong *Settings > Environment Variables*:
+
+| Biến | Việc |
+|---|---|
+| `DATABASE_URL` | Địa chỉ PostgreSQL. Bắt buộc. Máy chủ phải nhận kết nối từ Internet, vì IP của Vercel thay đổi |
+| `MA_XEM_THU` | Mã xem thử. Khi có biến này, trang hỏi mã trước khi vào (ô tên để gì cũng được). Bỏ biến và deploy lại để mở cho mọi người |
+
+Mỗi lần Vercel dựng bản chính thức (nhánh `main`), app tự tạo bảng nếu chưa có và nạp bài học nếu nội dung đổi; không xóa bảng, gặp bảng trùng tên thì dừng. Nếu không nối được cơ sở dữ liệu, app vẫn được dựng; xem lý do trong *Build Logs*. Mở `/api/suc-khoe` để xem app đã nối được cơ sở dữ liệu chưa.
+
+## Bảo mật
+
+Không đưa tệp `.env`, mật khẩu hay token lên GitHub. `.gitignore` đã chặn `.env` khi dùng Git, nhưng **không chặn khi kéo thả tệp trên trang GitHub**.
+
+## Nội dung
+
+Câu ví dụ, hội thoại, vần điệu và bài tập là tự soạn. Đây là sản phẩm độc lập, không phải của Nhà xuất bản Giáo dục Việt Nam hay Macmillan. Giấy phép hình, giọng đọc và phông chữ: `GIAY-PHEP-BEN-THU-BA.md`.
