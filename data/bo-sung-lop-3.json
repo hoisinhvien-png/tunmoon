@@ -1,0 +1,959 @@
+{
+ "l3-u01": {
+  "ipa": {
+   "hello": "/həˈloʊ/",
+   "hi": "/haɪ/",
+   "goodbye": "/ˌɡʊdˈbaɪ/",
+   "bye": "/baɪ/",
+   "fine": "/faɪn/",
+   "thank you": "/θæŋk juː/"
+  },
+  "images": {
+   "hello": "/hinh-3.svg#hello",
+   "hi": "/hinh-3.svg#hi",
+   "goodbye": "/hinh-3.svg#goodbye",
+   "bye": "/hinh-3.svg#bye",
+   "fine": "/hinh-3.svg#fine",
+   "thank you": "/hinh-3.svg#thank_you"
+  },
+  "phonics": {
+   "letter": "h / b",
+   "sound": "/h/ – /b/",
+   "tipVi": "Âm h: thở nhẹ ra. Âm b: mím môi rồi bật ra.",
+   "words": [
+    "hello",
+    "hi",
+    "bye"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Hello, hello, how are you?",
+    "vi": "Xin chào, xin chào, bạn khoẻ không?"
+   },
+   {
+    "en": "I'm fine, I'm fine, thank you!",
+    "vi": "Mình khoẻ, mình khoẻ, cảm ơn bạn!"
+   },
+   {
+    "en": "Hi, hi, hi, let's play and run,",
+    "vi": "Chào, chào, chào, mình chơi và chạy nào,"
+   },
+   {
+    "en": "Bye, bye, bye, it was so much fun!",
+    "vi": "Tạm biệt, tạm biệt, vui thật là vui!"
+   }
+  ]
+ },
+ "l3-u02": {
+  "ipa": {
+   "name": "/neɪm/",
+   "what": "/wʌt/",
+   "old": "/oʊld/",
+   "year": "/jɪr/",
+   "your": "/jɔːr/",
+   "my": "/maɪ/"
+  },
+  "images": {
+   "name": "/hinh-3.svg#name",
+   "what": "/hinh-3.svg#what",
+   "old": "/hinh-3.svg#old_tuoi",
+   "year": "/hinh-3.svg#year",
+   "your": "/hinh-3.svg#your",
+   "my": "/hinh-3.svg#my"
+  },
+  "phonics": {
+   "letter": "m / n",
+   "sound": "/m/ – /n/",
+   "tipVi": "Âm m: mím môi. Âm n: đầu lưỡi chạm sau răng trên. Hơi đều ra mũi."
+  },
+  "chant": [
+   {
+    "en": "What's your name? What's your name?",
+    "vi": "Tên bạn là gì? Tên bạn là gì?"
+   },
+   {
+    "en": "My name's Nam. Let's play a game!",
+    "vi": "Mình tên là Nam. Mình chơi trò chơi nhé!"
+   },
+   {
+    "en": "How old are you? Tell me, please.",
+    "vi": "Bạn bao nhiêu tuổi? Nói mình nghe nào."
+   },
+   {
+    "en": "I'm nine years old, and I like trees!",
+    "vi": "Mình chín tuổi, và mình thích cây xanh!"
+   }
+  ]
+ },
+ "l3-u03": {
+  "ipa": {
+   "friend": "/frend/",
+   "teacher": "/ˈtiːtʃər/",
+   "this": "/ðɪs/",
+   "that": "/ðæt/",
+   "yes": "/jes/",
+   "no": "/noʊ/"
+  },
+  "images": {
+   "friend": "/hinh-3.svg#friend",
+   "teacher": "/hinh-3.svg#teacher",
+   "this": "/hinh-3.svg#this",
+   "that": "/hinh-3.svg#that",
+   "yes": "/hinh-3.svg#yes",
+   "no": "/hinh-3.svg#no"
+  },
+  "phonics": {
+   "letter": "th",
+   "sound": "/ð/",
+   "tipVi": "Đặt đầu lưỡi giữa hai hàm răng, cổ họng rung: this, that."
+  },
+  "chant": [
+   {
+    "en": "This is my friend and that is, too,",
+    "vi": "Đây là bạn mình, kia cũng là bạn mình,"
+   },
+   {
+    "en": "Yes, yes, yes, I like you!",
+    "vi": "Vâng, vâng, vâng, mình quý bạn!"
+   },
+   {
+    "en": "Is that a teacher? No, no, no,",
+    "vi": "Kia là cô giáo à? Không, không, không,"
+   },
+   {
+    "en": "That is a tree, and down we go!",
+    "vi": "Kia là cái cây, mình ngồi xuống nào!"
+   }
+  ]
+ },
+ "l3-u04": {
+  "ipa": {
+   "ear": "/ɪr/",
+   "eye": "/aɪ/",
+   "face": "/feɪs/",
+   "hair": "/her/",
+   "hand": "/hænd/",
+   "mouth": "/maʊθ/",
+   "nose": "/noʊz/",
+   "touch": "/tʌtʃ/"
+  },
+  "images": {
+   "ear": "/hinh-3.svg#ear",
+   "eye": "/hinh-3.svg#eye",
+   "face": "/hinh-3.svg#face",
+   "hair": "/hinh-3.svg#hair",
+   "hand": "/hinh-3.svg#hand",
+   "mouth": "/hinh-3.svg#mouth",
+   "nose": "/hinh-3.svg#nose",
+   "touch": "/hinh-3.svg#touch"
+  },
+  "phonics": {
+   "letter": "ea / ai",
+   "sound": "/ɪr/ – /er/",
+   "tipVi": "So sánh hai vần: ear (tai) và hair (tóc), cuối vần cong nhẹ lưỡi."
+  },
+  "chant": [
+   {
+    "en": "Touch your ear, touch your hair,",
+    "vi": "Chạm vào tai, chạm vào tóc,"
+   },
+   {
+    "en": "Wave your hand up in the air!",
+    "vi": "Vẫy tay lên trên cao!"
+   },
+   {
+    "en": "Close your eyes, open them wide,",
+    "vi": "Nhắm mắt lại, rồi mở to ra,"
+   },
+   {
+    "en": "Touch your nose and jump to the side!",
+    "vi": "Chạm vào mũi rồi nhảy sang bên!"
+   }
+  ]
+ },
+ "l3-u05": {
+  "ipa": {
+   "cooking": "/ˈkʊkɪŋ/",
+   "dancing": "/ˈdænsɪŋ/",
+   "drawing": "/ˈdrɔːɪŋ/",
+   "painting": "/ˈpeɪntɪŋ/",
+   "running": "/ˈrʌnɪŋ/",
+   "singing": "/ˈsɪŋɪŋ/",
+   "swimming": "/ˈswɪmɪŋ/",
+   "walking": "/ˈwɔːkɪŋ/"
+  },
+  "images": {
+   "cooking": "/hinh-3.svg#cooking",
+   "dancing": "/hinh-3.svg#dancing",
+   "drawing": "/hinh-3.svg#drawing",
+   "painting": "/hinh-3.svg#painting",
+   "running": "/hinh-3.svg#running",
+   "singing": "/hinh-3.svg#singing",
+   "swimming": "/hinh-3.svg#swimming",
+   "walking": "/hinh-3.svg#walking"
+  },
+  "phonics": {
+   "letter": "ing",
+   "sound": "/ɪŋ/",
+   "tipVi": "Cuối lưỡi nâng lên, hơi thoát ra mũi, không bật âm g: ing, ing, ing."
+  },
+  "chant": [
+   {
+    "en": "Singing, dancing, one, two, three,",
+    "vi": "Hát ca, nhảy múa, một, hai, ba,"
+   },
+   {
+    "en": "Running, walking, come with me!",
+    "vi": "Chạy bộ, đi bộ, đi cùng mình nhé!"
+   },
+   {
+    "en": "Drawing, painting, cooking, too,",
+    "vi": "Vẽ tranh, tô màu, nấu ăn nữa,"
+   },
+   {
+    "en": "Swimming is fun for me and you!",
+    "vi": "Bơi lội thật vui cho mình và bạn!"
+   }
+  ]
+ },
+ "l3-u06": {
+  "ipa": {
+   "school": "/skuːl/",
+   "classroom": "/ˈklæsruːm/",
+   "library": "/ˈlaɪbreri/",
+   "computer room": "/kəmˈpjuːtər ruːm/",
+   "art room": "/ɑːrt ruːm/",
+   "music room": "/ˈmjuːzɪk ruːm/",
+   "gym": "/dʒɪm/",
+   "playground": "/ˈpleɪɡraʊnd/"
+  },
+  "images": {
+   "school": "/hinh-3.svg#school",
+   "classroom": "/hinh-3.svg#classroom",
+   "library": "/hinh-3.svg#library",
+   "computer room": "/hinh-3.svg#computer_room",
+   "art room": "/hinh-3.svg#art_room",
+   "music room": "/hinh-3.svg#music_room",
+   "gym": "/hinh-3.svg#gym",
+   "playground": "/hinh-3.svg#playground"
+  },
+  "phonics": {
+   "letter": "pl / cl",
+   "sound": "/pl/ – /kl/",
+   "tipVi": "Đọc hai âm liền nhau thật nhanh, đừng thêm \"ơ\" ở giữa: play, class."
+  },
+  "chant": [
+   {
+    "en": "Let's go, let's go, to the classroom door,",
+    "vi": "Đi nào, đi nào, đến cửa phòng học,"
+   },
+   {
+    "en": "Then to the gym with the shiny floor!",
+    "vi": "Rồi đến phòng thể dục có sàn bóng loáng!"
+   },
+   {
+    "en": "Shh! Be quiet in the library, please,",
+    "vi": "Suỵt! Trong thư viện hãy giữ yên lặng,"
+   },
+   {
+    "en": "Then play in the playground under the trees!",
+    "vi": "Rồi ra sân chơi dưới những tán cây!"
+   }
+  ]
+ },
+ "l3-u07": {
+  "ipa": {
+   "stand up": "/stænd ʌp/",
+   "sit down": "/sɪt daʊn/",
+   "come in": "/kʌm ɪn/",
+   "go out": "/ɡoʊ aʊt/",
+   "open": "/ˈoʊpən/",
+   "close": "/kloʊz/",
+   "speak": "/spiːk/"
+  },
+  "images": {
+   "stand up": "/hinh-3.svg#stand_up",
+   "sit down": "/hinh-3.svg#sit_down",
+   "come in": "/hinh-3.svg#come_in",
+   "go out": "/hinh-3.svg#go_out",
+   "open": "/hinh-3.svg#open",
+   "close": "/hinh-3.svg#close",
+   "speak": "/hinh-3.svg#speak"
+  },
+  "phonics": {
+   "letter": "sp / st",
+   "sound": "/sp/ – /st/",
+   "tipVi": "Đọc s rồi nối ngay sang p hoặc t: speak, stand."
+  },
+  "chant": [
+   {
+    "en": "Stand up, stand up, clap, clap, clap!",
+    "vi": "Đứng lên, đứng lên, vỗ tay nào!"
+   },
+   {
+    "en": "Sit down, sit down, tap, tap, tap!",
+    "vi": "Ngồi xuống, ngồi xuống, gõ nhịp nào!"
+   },
+   {
+    "en": "Open your book, close it, too,",
+    "vi": "Mở sách ra, rồi đóng sách lại,"
+   },
+   {
+    "en": "Speak in English, me and you!",
+    "vi": "Nói tiếng Anh nào, mình và bạn!"
+   }
+  ]
+ },
+ "l3-u08": {
+  "ipa": {
+   "book": "/bʊk/",
+   "notebook": "/ˈnoʊtbʊk/",
+   "pen": "/pen/",
+   "pencil": "/ˈpensəl/",
+   "pencil case": "/ˈpensəl keɪs/",
+   "eraser": "/ɪˈreɪsər/",
+   "ruler": "/ˈruːlər/",
+   "school bag": "/skuːl bæɡ/"
+  },
+  "images": {
+   "book": "/hinh-3.svg#book",
+   "notebook": "/hinh-3.svg#notebook",
+   "pen": "/hinh-3.svg#pen",
+   "pencil": "/hinh-3.svg#pencil",
+   "pencil case": "/hinh-3.svg#pencil_case",
+   "eraser": "/hinh-3.svg#eraser",
+   "ruler": "/hinh-3.svg#ruler",
+   "school bag": "/hinh-3.svg#school_bag"
+  },
+  "phonics": {
+   "letter": "oo / er",
+   "sound": "/ʊ/ – /ər/",
+   "tipVi": "Âm oo trong book đọc ngắn. Âm er ở cuối từ đọc nhẹ: ruler, eraser.",
+   "words": [
+    "book",
+    "notebook",
+    "eraser",
+    "ruler"
+   ]
+  },
+  "chant": [
+   {
+    "en": "A book, a pen, a ruler, too,",
+    "vi": "Một quyển sách, một cây bút, cả thước kẻ,"
+   },
+   {
+    "en": "I have a school bag, big and blue!",
+    "vi": "Mình có cặp sách, to và xanh dương!"
+   },
+   {
+    "en": "A pencil case, let's look inside,",
+    "vi": "Một cái hộp bút, mình cùng xem bên trong,"
+   },
+   {
+    "en": "An eraser is trying to hide!",
+    "vi": "Cục tẩy đang tìm chỗ trốn kìa!"
+   }
+  ]
+ },
+ "l3-u09": {
+  "ipa": {
+   "black": "/blæk/",
+   "blue": "/bluː/",
+   "brown": "/braʊn/",
+   "green": "/ɡriːn/",
+   "orange": "/ˈɔːrɪndʒ/",
+   "red": "/red/",
+   "white": "/waɪt/",
+   "yellow": "/ˈjeloʊ/"
+  },
+  "images": {
+   "black": "/hinh-3.svg#black",
+   "blue": "/hinh-3.svg#blue",
+   "brown": "/hinh-3.svg#brown",
+   "green": "/hinh-3.svg#green",
+   "orange": "/hinh-3.svg#orange",
+   "red": "/hinh-3.svg#red",
+   "white": "/hinh-3.svg#white",
+   "yellow": "/hinh-3.svg#yellow"
+  },
+  "phonics": {
+   "letter": "bl / br",
+   "sound": "/bl/ – /br/",
+   "tipVi": "Đọc b rồi nối ngay sang l hoặc r: blue, brown."
+  },
+  "chant": [
+   {
+    "en": "Blue, blue, blue is the sky,",
+    "vi": "Xanh, xanh, xanh là bầu trời,"
+   },
+   {
+    "en": "White, white clouds are passing by!",
+    "vi": "Trắng, trắng, những đám mây trôi qua!"
+   },
+   {
+    "en": "Red and yellow, orange and green,",
+    "vi": "Đỏ và vàng, cam và xanh lá,"
+   },
+   {
+    "en": "The prettiest colours I have seen!",
+    "vi": "Những sắc màu đẹp nhất mình từng thấy!"
+   }
+  ]
+ },
+ "l3-u10": {
+  "ipa": {
+   "football": "/ˈfʊtbɔːl/",
+   "basketball": "/ˈbæskɪtbɔːl/",
+   "volleyball": "/ˈvɑːlibɔːl/",
+   "table tennis": "/ˈteɪbəl ˌtenɪs/",
+   "badminton": "/ˈbædmɪntən/",
+   "chess": "/tʃes/",
+   "chat": "/tʃæt/",
+   "word puzzle": "/wɜːrd ˈpʌzəl/"
+  },
+  "images": {
+   "football": "/hinh-3.svg#football",
+   "basketball": "/hinh-3.svg#basketball",
+   "volleyball": "/hinh-3.svg#volleyball",
+   "table tennis": "/hinh-3.svg#table_tennis",
+   "badminton": "/hinh-3.svg#badminton",
+   "chess": "/hinh-3.svg#chess",
+   "chat": "/hinh-3.svg#chat",
+   "word puzzle": "/hinh-3.svg#word_puzzle"
+  },
+  "phonics": {
+   "letter": "f / v",
+   "sound": "/f/ – /v/",
+   "tipVi": "Răng trên chạm môi dưới. Âm f chỉ thổi hơi, âm v thì cổ họng rung."
+  },
+  "chant": [
+   {
+    "en": "Break time, break time, let's go play,",
+    "vi": "Ra chơi, ra chơi, mình đi chơi thôi,"
+   },
+   {
+    "en": "Football and volleyball every day!",
+    "vi": "Bóng đá và bóng chuyền mỗi ngày!"
+   },
+   {
+    "en": "Chess for Vy and a puzzle for Ben,",
+    "vi": "Cờ vua cho Vy, ô chữ cho Ben,"
+   },
+   {
+    "en": "Ring, ring, ring! It's class again!",
+    "vi": "Reng, reng, reng! Lại vào lớp rồi!"
+   }
+  ]
+ },
+ "l3-u11": {
+  "ipa": {
+   "father": "/ˈfɑːðər/",
+   "mother": "/ˈmʌðər/",
+   "brother": "/ˈbrʌðər/",
+   "sister": "/ˈsɪstər/",
+   "eleven": "/ɪˈlevən/",
+   "twelve": "/twelv/",
+   "fifteen": "/ˌfɪfˈtiːn/",
+   "twenty": "/ˈtwenti/"
+  },
+  "images": {
+   "father": "/hinh-3.svg#father",
+   "mother": "/hinh-3.svg#mother",
+   "brother": "/hinh-3.svg#brother",
+   "sister": "/hinh-3.svg#sister",
+   "eleven": "/hinh-3.svg#eleven",
+   "twelve": "/hinh-3.svg#twelve",
+   "fifteen": "/hinh-3.svg#fifteen",
+   "twenty": "/hinh-3.svg#twenty"
+  },
+  "phonics": {
+   "letter": "o",
+   "sound": "/ʌ/",
+   "tipVi": "Chữ o trong mother, brother đọc ngắn, miệng mở vừa: ắ, ắ, ắ.",
+   "words": [
+    "mother",
+    "brother"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Mother, father, here we are,",
+    "vi": "Mẹ ơi, bố ơi, chúng con đây,"
+   },
+   {
+    "en": "Brother and sister in the car!",
+    "vi": "Anh trai và chị gái ngồi trong xe!"
+   },
+   {
+    "en": "Eleven, twelve, how old are you?",
+    "vi": "Mười một, mười hai, bạn bao nhiêu tuổi?"
+   },
+   {
+    "en": "My sister is fifteen, my brother is two!",
+    "vi": "Chị mình mười lăm, em trai mình lên hai!"
+   }
+  ]
+ },
+ "l3-u12": {
+  "ipa": {
+   "cook": "/kʊk/",
+   "doctor": "/ˈdɑːktər/",
+   "driver": "/ˈdraɪvər/",
+   "farmer": "/ˈfɑːrmər/",
+   "nurse": "/nɜːrs/",
+   "singer": "/ˈsɪŋər/",
+   "teacher": "/ˈtiːtʃər/",
+   "worker": "/ˈwɜːrkər/"
+  },
+  "images": {
+   "cook": "/hinh-3.svg#cook",
+   "doctor": "/hinh-3.svg#doctor",
+   "driver": "/hinh-3.svg#driver",
+   "farmer": "/hinh-3.svg#farmer",
+   "nurse": "/hinh-3.svg#nurse",
+   "singer": "/hinh-3.svg#singer",
+   "teacher": "/hinh-3.svg#teacher",
+   "worker": "/hinh-3.svg#worker"
+  },
+  "phonics": {
+   "letter": "er / or",
+   "sound": "/ər/",
+   "tipVi": "Cuối các từ chỉ nghề, đọc nhẹ và cong lưỡi: teacher, doctor."
+  },
+  "chant": [
+   {
+    "en": "Doctor, doctor, helps me and you,",
+    "vi": "Bác sĩ, bác sĩ, giúp mình và bạn,"
+   },
+   {
+    "en": "Farmer, driver, worker, too!",
+    "vi": "Nông dân, tài xế, công nhân nữa!"
+   },
+   {
+    "en": "A singer sings and a cook makes pies,",
+    "vi": "Ca sĩ thì hát, đầu bếp làm bánh,"
+   },
+   {
+    "en": "A teacher helps us to be wise!",
+    "vi": "Cô giáo giúp chúng mình thông thái!"
+   }
+  ]
+ },
+ "l3-u13": {
+  "ipa": {
+   "house": "/haʊs/",
+   "living room": "/ˈlɪvɪŋ ruːm/",
+   "bedroom": "/ˈbedruːm/",
+   "bathroom": "/ˈbæθruːm/",
+   "kitchen": "/ˈkɪtʃən/",
+   "chair": "/tʃer/",
+   "lamp": "/læmp/",
+   "table": "/ˈteɪbəl/"
+  },
+  "images": {
+   "house": "/hinh-3.svg#house",
+   "living room": "/hinh-3.svg#living_room",
+   "bedroom": "/hinh-3.svg#bedroom",
+   "bathroom": "/hinh-3.svg#bathroom",
+   "kitchen": "/hinh-3.svg#kitchen",
+   "chair": "/hinh-3.svg#chair",
+   "lamp": "/hinh-3.svg#lamp",
+   "table": "/hinh-3.svg#table"
+  },
+  "phonics": {
+   "letter": "ou",
+   "sound": "/aʊ/",
+   "tipVi": "Mở miệng rộng rồi chu môi dần: ao, ao, ao."
+  },
+  "chant": [
+   {
+    "en": "Look around, look around my house,",
+    "vi": "Nhìn quanh, nhìn quanh nhà mình,"
+   },
+   {
+    "en": "In the kitchen there's a mouse!",
+    "vi": "Trong bếp có một chú chuột!"
+   },
+   {
+    "en": "Not on the table, not on the chair,",
+    "vi": "Không ở trên bàn, không ở trên ghế,"
+   },
+   {
+    "en": "Behind the lamp! It's hiding there!",
+    "vi": "Sau cái đèn! Nó đang trốn ở đó!"
+   }
+  ]
+ },
+ "l3-u14": {
+  "ipa": {
+   "bed": "/bed/",
+   "desk": "/desk/",
+   "door": "/dɔːr/",
+   "window": "/ˈwɪndoʊ/",
+   "big": "/bɪɡ/",
+   "small": "/smɔːl/",
+   "new": "/nuː/",
+   "old": "/oʊld/"
+  },
+  "images": {
+   "bed": "/hinh-3.svg#bed",
+   "desk": "/hinh-3.svg#desk",
+   "door": "/hinh-3.svg#door",
+   "window": "/hinh-3.svg#window",
+   "big": "/hinh-3.svg#big",
+   "small": "/hinh-3.svg#small",
+   "new": "/hinh-3.svg#new",
+   "old": "/hinh-3.svg#old"
+  },
+  "phonics": {
+   "letter": "oo",
+   "sound": "/uː/ – /ʊ/",
+   "tipVi": "Chữ oo đọc dài trong room, đọc ngắn trong book.",
+   "words": []
+  },
+  "chant": [
+   {
+    "en": "My bed is big, my desk is small,",
+    "vi": "Giường mình to, bàn học mình nhỏ,"
+   },
+   {
+    "en": "There's a window in the wall!",
+    "vi": "Có một cửa sổ trên tường!"
+   },
+   {
+    "en": "An old, old clock says good night, good night,",
+    "vi": "Chiếc đồng hồ cũ nói chúc ngủ ngon,"
+   },
+   {
+    "en": "Close the door and turn off the light!",
+    "vi": "Đóng cửa lại và tắt đèn đi nào!"
+   }
+  ]
+ },
+ "l3-u15": {
+  "ipa": {
+   "beans": "/biːnz/",
+   "bread": "/bred/",
+   "chicken": "/ˈtʃɪkɪn/",
+   "egg": "/eɡ/",
+   "meat": "/miːt/",
+   "rice": "/raɪs/",
+   "juice": "/dʒuːs/",
+   "milk": "/mɪlk/",
+   "water": "/ˈwɔːtər/"
+  },
+  "images": {
+   "beans": "/hinh-3.svg#beans",
+   "bread": "/hinh-3.svg#bread",
+   "chicken": "/hinh-3.svg#chicken",
+   "egg": "/hinh-3.svg#egg",
+   "meat": "/hinh-3.svg#meat",
+   "rice": "/hinh-3.svg#rice",
+   "juice": "/hinh-3.svg#juice",
+   "milk": "/hinh-3.svg#milk",
+   "water": "/hinh-3.svg#water"
+  },
+  "phonics": {
+   "letter": "ea",
+   "sound": "/iː/",
+   "tipVi": "Mỉm cười và kéo dài: i, i, i. Riêng từ bread thì đọc ngắn /e/."
+  },
+  "chant": [
+   {
+    "en": "Rice and chicken, meat and beans,",
+    "vi": "Cơm và thịt gà, thịt và đậu,"
+   },
+   {
+    "en": "Lots of yummy, healthy greens!",
+    "vi": "Thật nhiều rau xanh ngon và tốt!"
+   },
+   {
+    "en": "Would you like some juice or tea?",
+    "vi": "Bạn muốn uống nước ép hay trà?"
+   },
+   {
+    "en": "Milk and water, please, for me!",
+    "vi": "Cho mình sữa và nước nhé!"
+   }
+  ]
+ },
+ "l3-u16": {
+  "ipa": {
+   "bird": "/bɜːrd/",
+   "cat": "/kæt/",
+   "dog": "/dɔːɡ/",
+   "goldfish": "/ˈɡoʊldfɪʃ/",
+   "parrot": "/ˈperət/",
+   "rabbit": "/ˈræbɪt/"
+  },
+  "images": {
+   "bird": "/hinh-3.svg#bird",
+   "cat": "/hinh-3.svg#cat",
+   "dog": "/hinh-3.svg#dog",
+   "goldfish": "/hinh-3.svg#goldfish",
+   "parrot": "/hinh-3.svg#parrot",
+   "rabbit": "/hinh-3.svg#rabbit"
+  },
+  "phonics": {
+   "letter": "o",
+   "sound": "/ɔː/",
+   "tipVi": "Mở miệng tròn, đọc dài như trong dog.",
+   "words": [
+    "dog"
+   ]
+  },
+  "chant": [
+   {
+    "en": "My dog can run, my cat can nap,",
+    "vi": "Chó của mình biết chạy, mèo biết ngủ,"
+   },
+   {
+    "en": "My parrot sits on Grandpa's lap!",
+    "vi": "Con vẹt ngồi trong lòng ông!"
+   },
+   {
+    "en": "Goldfish swim and rabbits hop,",
+    "vi": "Cá vàng thì bơi, thỏ thì nhảy,"
+   },
+   {
+    "en": "A bird is singing at the top!",
+    "vi": "Một chú chim đang hót trên cao!"
+   }
+  ]
+ },
+ "l3-u17": {
+  "ipa": {
+   "bus": "/bʌs/",
+   "car": "/kɑːr/",
+   "kite": "/kaɪt/",
+   "plane": "/pleɪn/",
+   "ship": "/ʃɪp/",
+   "teddy bear": "/ˈtedi ber/",
+   "train": "/treɪn/",
+   "truck": "/trʌk/"
+  },
+  "images": {
+   "bus": "/hinh-3.svg#bus",
+   "car": "/hinh-3.svg#car",
+   "kite": "/hinh-3.svg#kite",
+   "plane": "/hinh-3.svg#plane",
+   "ship": "/hinh-3.svg#ship",
+   "teddy bear": "/hinh-3.svg#teddy_bear",
+   "train": "/hinh-3.svg#train",
+   "truck": "/hinh-3.svg#truck"
+  },
+  "phonics": {
+   "letter": "ai",
+   "sound": "/eɪ/",
+   "tipVi": "Miệng mở vừa rồi mỉm cười dần: train, plane đều có âm này."
+  },
+  "chant": [
+   {
+    "en": "Choo, choo, choo, here comes the train!",
+    "vi": "Tu, tu, tu, tàu hoả đến rồi!"
+   },
+   {
+    "en": "Zoom, zoom, zoom, here comes the plane!",
+    "vi": "Vù, vù, vù, máy bay đến rồi!"
+   },
+   {
+    "en": "A bus, a truck, a ship at sea,",
+    "vi": "Xe buýt, xe tải, tàu trên biển,"
+   },
+   {
+    "en": "Share your toys and play with me!",
+    "vi": "Chia sẻ đồ chơi và chơi cùng mình nhé!"
+   }
+  ]
+ },
+ "l3-u18": {
+  "ipa": {
+   "dancing": "/ˈdænsɪŋ/",
+   "drawing a picture": "/ˈdrɔːɪŋ ə ˈpɪktʃər/",
+   "listening to music": "/ˈlɪsənɪŋ tə ˈmjuːzɪk/",
+   "playing basketball": "/ˈpleɪɪŋ ˈbæskɪtbɔːl/",
+   "reading": "/ˈriːdɪŋ/",
+   "singing": "/ˈsɪŋɪŋ/",
+   "watching TV": "/ˈwɑːtʃɪŋ ˌtiːˈviː/",
+   "writing": "/ˈraɪtɪŋ/"
+  },
+  "images": {
+   "dancing": "/hinh-3.svg#dancing",
+   "drawing a picture": "/hinh-3.svg#drawing_a_picture",
+   "listening to music": "/hinh-3.svg#listening_to_music",
+   "playing basketball": "/hinh-3.svg#playing_basketball",
+   "reading": "/hinh-3.svg#reading",
+   "singing": "/hinh-3.svg#singing",
+   "watching TV": "/hinh-3.svg#watching_TV",
+   "writing": "/hinh-3.svg#writing"
+  },
+  "phonics": {
+   "letter": "ng",
+   "sound": "/ŋ/",
+   "tipVi": "Cuối lưỡi nâng lên, hơi thoát ra mũi, không bật âm g: ng, ng, ng."
+  },
+  "chant": [
+   {
+    "en": "What are you doing? Can I see?",
+    "vi": "Bạn đang làm gì? Cho mình xem với?"
+   },
+   {
+    "en": "I'm reading a book under a tree!",
+    "vi": "Mình đang đọc sách dưới gốc cây!"
+   },
+   {
+    "en": "What are you doing? Tell me, do!",
+    "vi": "Bạn đang làm gì? Nói mình nghe đi!"
+   },
+   {
+    "en": "I'm singing and dancing, just like you!",
+    "vi": "Mình đang hát và nhảy, giống như bạn!"
+   }
+  ]
+ },
+ "l3-u19": {
+  "ipa": {
+   "cycling": "/ˈsaɪklɪŋ/",
+   "flying a kite": "/ˈflaɪɪŋ ə kaɪt/",
+   "painting": "/ˈpeɪntɪŋ/",
+   "playing badminton": "/ˈpleɪɪŋ ˈbædmɪntən/",
+   "running": "/ˈrʌnɪŋ/",
+   "skating": "/ˈskeɪtɪŋ/",
+   "skipping": "/ˈskɪpɪŋ/",
+   "walking": "/ˈwɔːkɪŋ/"
+  },
+  "images": {
+   "cycling": "/hinh-3.svg#cycling",
+   "flying a kite": "/hinh-3.svg#flying_a_kite",
+   "painting": "/hinh-3.svg#painting",
+   "playing badminton": "/hinh-3.svg#playing_badminton",
+   "running": "/hinh-3.svg#running",
+   "skating": "/hinh-3.svg#skating",
+   "skipping": "/hinh-3.svg#skipping",
+   "walking": "/hinh-3.svg#walking"
+  },
+  "phonics": {
+   "letter": "pl / fl",
+   "sound": "/pl/ – /fl/",
+   "tipVi": "Đọc hai âm liền nhau thật nhanh: play, fly."
+  },
+  "chant": [
+   {
+    "en": "Flying a kite up in the blue,",
+    "vi": "Thả diều bay lên trời xanh,"
+   },
+   {
+    "en": "Playing outside is good for you!",
+    "vi": "Chơi ngoài trời tốt cho bạn!"
+   },
+   {
+    "en": "Skating, skipping, one, two, three,",
+    "vi": "Trượt pa-tanh, nhảy dây, một, hai, ba,"
+   },
+   {
+    "en": "Cycling in the park with me!",
+    "vi": "Đạp xe trong công viên cùng mình!"
+   }
+  ]
+ },
+ "l3-u20": {
+  "ipa": {
+   "elephant": "/ˈeləfənt/",
+   "horse": "/hɔːrs/",
+   "monkey": "/ˈmʌŋki/",
+   "peacock": "/ˈpiːkɑːk/",
+   "tiger": "/ˈtaɪɡər/",
+   "climbing": "/ˈklaɪmɪŋ/",
+   "counting": "/ˈkaʊntɪŋ/",
+   "swinging": "/ˈswɪŋɪŋ/"
+  },
+  "images": {
+   "elephant": "/hinh-3.svg#elephant",
+   "horse": "/hinh-3.svg#horse",
+   "monkey": "/hinh-3.svg#monkey",
+   "peacock": "/hinh-3.svg#peacock",
+   "tiger": "/hinh-3.svg#tiger",
+   "climbing": "/hinh-3.svg#climbing",
+   "counting": "/hinh-3.svg#counting",
+   "swinging": "/hinh-3.svg#swinging"
+  },
+  "phonics": {
+   "letter": "o",
+   "sound": "/ʌ/ – /ɔːr/",
+   "tipVi": "Cùng chữ o nhưng đọc khác nhau: monkey và horse.",
+   "words": [
+    "horse",
+    "monkey"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Swinging, swinging, monkeys play,",
+    "vi": "Đu đưa, đu đưa, bầy khỉ chơi đùa,"
+   },
+   {
+    "en": "Climbing, climbing, all the day!",
+    "vi": "Leo trèo, leo trèo, suốt cả ngày!"
+   },
+   {
+    "en": "A peacock dances in the sun,",
+    "vi": "Chú công múa dưới ánh nắng,"
+   },
+   {
+    "en": "Counting tigers, look, there's one!",
+    "vi": "Đếm hổ nào, nhìn kìa, có một con!"
+   }
+  ]
+ },
+ "l3-u21": {
+  "ipa": {
+   "field": "/fiːld/",
+   "forest": "/ˈfɔːrɪst/",
+   "grass": "/ɡræs/",
+   "lake": "/leɪk/",
+   "leaf": "/liːf/",
+   "picnic": "/ˈpɪknɪk/",
+   "rock": "/rɑːk/",
+   "waterfall": "/ˈwɔːtərfɔːl/"
+  },
+  "images": {
+   "field": "/hinh-3.svg#field",
+   "forest": "/hinh-3.svg#forest",
+   "grass": "/hinh-3.svg#grass",
+   "lake": "/hinh-3.svg#lake",
+   "leaf": "/hinh-3.svg#leaf",
+   "picnic": "/hinh-3.svg#picnic",
+   "rock": "/hinh-3.svg#rock",
+   "waterfall": "/hinh-3.svg#waterfall"
+  },
+  "phonics": {
+   "letter": "r",
+   "sound": "/r/",
+   "tipVi": "Chu môi, cong lưỡi lên nhưng không chạm vòm miệng: r, r, r.",
+   "words": [
+    "forest",
+    "grass",
+    "rock"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Over the field and through the grass,",
+    "vi": "Băng qua cánh đồng và qua bãi cỏ,"
+   },
+   {
+    "en": "Look at the lake, it shines like glass!",
+    "vi": "Hãy nhìn mặt hồ, sáng như gương!"
+   },
+   {
+    "en": "Rocks and leaves and a tall, tall tree,",
+    "vi": "Tảng đá, lá cây và cây cao thật cao,"
+   },
+   {
+    "en": "Have a picnic in the forest with me!",
+    "vi": "Đi dã ngoại trong rừng với mình nhé!"
+   }
+  ]
+ }
+}

@@ -21,7 +21,7 @@ try {
   if (onVercel && (await db.query("SELECT 1 FROM tunmoon_migrations WHERE name = $1", [mark])).rowCount) {
     console.log("Nội dung học không đổi, không nạp lại.");
   } else {
-    console.log("Đang nạp nội dung học, có thể mất vài phút nếu máy chủ ở xa...");
+    console.log("Đang nạp nội dung học...");
     await seed();
     await db.query("INSERT INTO tunmoon_migrations (name) VALUES ($1) ON CONFLICT (name) DO UPDATE SET applied_at = now()", [mark]);
   }
@@ -75,48 +75,50 @@ async function seed() {
     if (!fs.existsSync(path.join(root, "data", `lop-${g}.json`))) continue;
     const extraFile = `bo-sung-lop-${g}.json`;
     const extra = fs.existsSync(path.join(root, "data", extraFile)) ? read(extraFile) : {};
-    let n = 0;
-    for (const u of read(`lop-${g}.json`).units) {
-      const ex = extra[u.id] ?? {};
-      // Bài đã được giáo viên duyệt thì không bị tệp dữ liệu ghi đè.
-      const old = await db.query("SELECT reviewed_at FROM units WHERE ext_id = $1", [u.id]);
-      if (old.rows[0]?.reviewed_at) continue;
-      // Lớp 1 mở sẵn để học thử; lớp 2 đến 5 nạp ở dạng bản nháp.
-      const { rows: [{ id: unitId }] } = await db.query(
-        `INSERT INTO units (ext_id, grade_id, unit_number, title, title_vi, is_extra, book_ref, pronunciation_focus, activity_vi, value_en, value_vi, extra_content, status)
-         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)
-         ON CONFLICT (ext_id) DO UPDATE SET title = EXCLUDED.title, title_vi = EXCLUDED.title_vi, book_ref = EXCLUDED.book_ref,
-           pronunciation_focus = EXCLUDED.pronunciation_focus, activity_vi = EXCLUDED.activity_vi, value_en = EXCLUDED.value_en,
-           value_vi = EXCLUDED.value_vi, extra_content = EXCLUDED.extra_content
-         RETURNING id`,
-        [u.id, g, u.order, u.title, u.titleVi, u.isExtra, u.reference.globalSuccess, u.pronunciationFocus, u.activityVi, u.valueOrFact.en, u.valueOrFact.vi,
-          JSON.stringify({ phonics: ex.phonics, chant: ex.chant }), g === 1 ? "published" : "draft"]);
-      const vocabId = {};
-      for (const [i, w] of u.vocabulary.entries()) {
-        const r = await db.query(
-          `INSERT INTO vocabularies (ext_id, unit_id, order_index, word, ipa, meaning_vi, example_en, example_vi, emoji, image_url)
-           VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)
-           ON CONFLICT (ext_id) DO UPDATE SET word = EXCLUDED.word, ipa = EXCLUDED.ipa, meaning_vi = EXCLUDED.meaning_vi,
-             example_en = EXCLUDED.example_en, example_vi = EXCLUDED.example_vi, emoji = EXCLUDED.emoji, image_url = EXCLUDED.image_url
-           RETURNING id`,
-          [w.id, unitId, i + 1, w.word, ex.ipa?.[w.word] ?? null, w.meaningVi, w.example, w.exampleVi, w.emoji, g === 1 ? `/hinh.svg#${w.word.replace(/ /g, "_")}` : null]);
-        vocabId[w.id] = r.rows[0].id;
-      }
-      for (const [i, p] of u.patterns.entries())
-        await db.query(`INSERT INTO sentence_patterns (unit_id, order_index, pattern_en, pattern_vi) VALUES ($1,$2,$3,$4)
-          ON CONFLICT (unit_id, order_index) DO UPDATE SET pattern_en = EXCLUDED.pattern_en, pattern_vi = EXCLUDED.pattern_vi`, [unitId, i + 1, p.en, p.vi]);
-      for (const [i, d] of u.dialogue.entries())
-        await db.query(`INSERT INTO dialogue_lines (unit_id, order_index, speaker_name, content_en, content_vi) VALUES ($1,$2,$3,$4,$5)
-          ON CONFLICT (unit_id, dialogue_no, order_index) DO UPDATE SET speaker_name = EXCLUDED.speaker_name, content_en = EXCLUDED.content_en, content_vi = EXCLUDED.content_vi`,
-          [unitId, i + 1, d.speaker, d.en, d.vi]);
-      for (const [i, e] of u.exercises.entries()) {
-        const { id, type, skill, promptVi, wordId, ...payload } = e;
-        await db.query(`INSERT INTO exercises (ext_id, unit_id, vocab_id, order_index, type, skill, prompt_vi, payload) VALUES ($1,$2,$3,$4,$5,$6,$7,$8)
-          ON CONFLICT (ext_id) DO UPDATE SET vocab_id = EXCLUDED.vocab_id, type = EXCLUDED.type, skill = EXCLUDED.skill, prompt_vi = EXCLUDED.prompt_vi, payload = EXCLUDED.payload`,
-          [id, unitId, wordId ? vocabId[wordId] : null, i + 1, type, skill, promptVi, JSON.stringify(payload)]);
-      }
-      n++;
-    }
-    console.log(`Lớp ${g}: nạp ${n} bài${g === 1 ? " (mở để học thử)" : " (bản nháp, bé chưa thấy)"}`);
+    const all = read(`lop-${g}.json`).units;
+    // Bài đã được giáo viên duyệt thì không bị tệp dữ liệu ghi đè.
+    const { rows: kept } = await db.query("SELECT ext_id FROM units WHERE reviewed_at IS NOT NULL AND ext_id = ANY($1)", [all.map((u) => u.id)]);
+    const units = all.filter((u) => !kept.some((k) => k.ext_id === u.id));
+    // Gửi cả lớp trong vài câu lệnh, vì máy chủ ở xa thì mỗi câu lệnh mất một lượt đi về.
+    const image = (u, w) => extra[u.id]?.images?.[w] ?? (g === 1 ? `/hinh.svg#${w.replace(/ /g, "_")}` : null);
+    const rows = (f) => JSON.stringify(units.flatMap(f));
+    await db.query(
+      `INSERT INTO units (ext_id, grade_id, unit_number, title, title_vi, is_extra, book_ref, pronunciation_focus, activity_vi, value_en, value_vi, extra_content, status)
+       SELECT ext_id, $2, unit_number, title, title_vi, is_extra, book_ref, pronunciation_focus, activity_vi, value_en, value_vi, extra_content, 'published'
+       FROM jsonb_to_recordset($1::jsonb) AS x(ext_id text, unit_number int, title text, title_vi text, is_extra boolean, book_ref text, pronunciation_focus text,
+         activity_vi text, value_en text, value_vi text, extra_content jsonb)
+       ON CONFLICT (ext_id) DO UPDATE SET title = EXCLUDED.title, title_vi = EXCLUDED.title_vi, book_ref = EXCLUDED.book_ref,
+         pronunciation_focus = EXCLUDED.pronunciation_focus, activity_vi = EXCLUDED.activity_vi, value_en = EXCLUDED.value_en,
+         value_vi = EXCLUDED.value_vi, extra_content = EXCLUDED.extra_content`,
+      [rows((u) => ({ ext_id: u.id, unit_number: u.order, title: u.title, title_vi: u.titleVi, is_extra: u.isExtra, book_ref: u.reference.globalSuccess,
+        pronunciation_focus: u.pronunciationFocus, activity_vi: u.activityVi, value_en: u.valueOrFact.en, value_vi: u.valueOrFact.vi,
+        extra_content: { phonics: extra[u.id]?.phonics, chant: extra[u.id]?.chant } })), g]);
+    await db.query(
+      `INSERT INTO vocabularies (ext_id, unit_id, order_index, word, ipa, meaning_vi, example_en, example_vi, emoji, image_url)
+       SELECT x.ext_id, u.id, x.n, x.word, x.ipa, x.meaning, x.en, x.vi, x.emoji, x.image
+       FROM jsonb_to_recordset($1::jsonb) AS x(ext_id text, unit text, n int, word text, ipa text, meaning text, en text, vi text, emoji text, image text)
+       JOIN units u ON u.ext_id = x.unit ORDER BY u.id, x.n
+       ON CONFLICT (ext_id) DO UPDATE SET word = EXCLUDED.word, ipa = EXCLUDED.ipa, meaning_vi = EXCLUDED.meaning_vi,
+         example_en = EXCLUDED.example_en, example_vi = EXCLUDED.example_vi, emoji = EXCLUDED.emoji, image_url = EXCLUDED.image_url`,
+      [rows((u) => u.vocabulary.map((w, i) => ({ ext_id: w.id, unit: u.id, n: i + 1, word: w.word, ipa: extra[u.id]?.ipa?.[w.word] ?? null, meaning: w.meaningVi,
+        en: w.example, vi: w.exampleVi, emoji: w.emoji, image: image(u, w.word) })))]);
+    await db.query(
+      `INSERT INTO sentence_patterns (unit_id, order_index, pattern_en, pattern_vi)
+       SELECT u.id, x.n, x.en, x.vi FROM jsonb_to_recordset($1::jsonb) AS x(unit text, n int, en text, vi text) JOIN units u ON u.ext_id = x.unit
+       ON CONFLICT (unit_id, order_index) DO UPDATE SET pattern_en = EXCLUDED.pattern_en, pattern_vi = EXCLUDED.pattern_vi`,
+      [rows((u) => u.patterns.map((p, i) => ({ unit: u.id, n: i + 1, en: p.en, vi: p.vi })))]);
+    await db.query(
+      `INSERT INTO dialogue_lines (unit_id, order_index, speaker_name, content_en, content_vi)
+       SELECT u.id, x.n, x.who, x.en, x.vi FROM jsonb_to_recordset($1::jsonb) AS x(unit text, n int, who text, en text, vi text) JOIN units u ON u.ext_id = x.unit
+       ON CONFLICT (unit_id, dialogue_no, order_index) DO UPDATE SET speaker_name = EXCLUDED.speaker_name, content_en = EXCLUDED.content_en, content_vi = EXCLUDED.content_vi`,
+      [rows((u) => u.dialogue.map((d, i) => ({ unit: u.id, n: i + 1, who: d.speaker, en: d.en, vi: d.vi })))]);
+    await db.query(
+      `INSERT INTO exercises (ext_id, unit_id, vocab_id, order_index, type, skill, prompt_vi, payload)
+       SELECT x.ext_id, u.id, v.id, x.n, x.type, x.skill, x.prompt, x.payload
+       FROM jsonb_to_recordset($1::jsonb) AS x(ext_id text, unit text, word_id text, n int, type text, skill text, prompt text, payload jsonb)
+       JOIN units u ON u.ext_id = x.unit LEFT JOIN vocabularies v ON v.ext_id = x.word_id ORDER BY u.id, x.n
+       ON CONFLICT (ext_id) DO UPDATE SET vocab_id = EXCLUDED.vocab_id, type = EXCLUDED.type, skill = EXCLUDED.skill, prompt_vi = EXCLUDED.prompt_vi, payload = EXCLUDED.payload`,
+      [rows((u) => u.exercises.map(({ id, type, skill, promptVi, wordId, ...payload }, i) => ({ ext_id: id, unit: u.id, word_id: wordId ?? null, n: i + 1, type, skill, prompt: promptVi, payload })))]);
+    console.log(`Lớp ${g}: nạp ${units.length} bài${kept.length ? `, giữ nguyên ${kept.length} bài đã duyệt` : ""}`);
   }
 }

@@ -71,11 +71,12 @@ export function Chant({ unit, back, onDone }: P) {
     return (
       <Frame back={back} step={0} total={2} guide="Cùng tập âm mới nào!">
         <div className="card space-y-5 text-center">
-          <p lang="en" className="text-8xl font-black text-brand-primary">{ph.letter}</p>
+          <p lang="en" className={`font-black text-balance text-brand-primary ${ph.letter.length > 5 ? "text-5xl sm:text-6xl" : "text-7xl sm:text-8xl"}`}>{ph.letter}</p>
+          <p className="text-lg font-semibold text-slate-600">{ph.sound}</p>
           <p className="text-lg font-bold text-slate-700">{ph.tipVi}</p>
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {unit.vocab.slice(0, 8).map((v) => (
-              <li key={v.id}><button onClick={() => void speak(v.word, { unit: unit.id })} className="flex w-full flex-col items-center gap-2 rounded-2xl border-2 border-sky-100 bg-sky-50 p-3 hover:border-brand-primary"><Pic src={v.image} emoji={v.emoji} className="h-16 w-16" /><span lang="en" className="text-xl font-black text-brand-dark"><Sound word={v.word} letter={ph.letter} /></span></button></li>
+              <li key={v.id}><button onClick={() => void speak(v.word, { unit: unit.id })} className="flex w-full flex-col items-center gap-2 rounded-2xl border-2 border-sky-100 bg-sky-50 p-3 hover:border-brand-primary"><Pic src={v.image} emoji={v.emoji} className="h-16 w-16" /><span lang="en" className="text-xl font-black text-brand-dark">{!ph.words || ph.words.includes(v.word) ? <Sound word={v.word} letter={ph.letter} /> : v.word}</span></button></li>
             ))}
           </ul>
           <p className="text-sm font-semibold text-slate-600">Chạm vào từng hình để nghe.</p>

@@ -26,10 +26,16 @@ export default async function Page({ params }: P) {
     const words = e.payload.pairs!.map((x) => x.left);
     return { exercise: e.id, words: shuffle(words), pics: shuffle(words) };
   });
-  // Một lượt 7 câu: 3 câu nghĩa, 3 câu điền từ, 1 câu trả lời; hai nhóm đầu lấy từ khác nhau khi đủ từ
-  const meaning = shuffle(of("choose_meaning")).slice(0, 3);
-  const used = new Set(meaning.map((e) => e.word));
-  const blanks = shuffle(of("fill_blank")).sort((a, b) => Number(used.has(a.word)) - Number(used.has(b.word))).slice(0, 3);
-  const quiz = [...meaning, ...blanks, ...of("choose_reply").slice(0, 1)].map((e) => ({ ...e, payload: { ...e.payload, options: shuffle(e.payload.options!) } }));
+  // Lớp 1: 3 câu nghĩa, 3 câu điền từ, 1 câu trả lời. Lớp 2 thêm xếp từ thành câu, từ lớp 3 thêm ghép chữ.
+  // Các nhóm lấy từ khác nhau khi đủ từ.
+  const used = new Set<string | null>();
+  const take = (t: string, n: number) => {
+    const got = shuffle(of(t)).sort((a, b) => Number(used.has(a.word)) - Number(used.has(b.word))).slice(0, n);
+    for (const e of got) used.add(e.word);
+    return got;
+  };
+  const n = unit.grade === 1 ? 3 : 2;
+  const quiz = [...take("choose_meaning", n), ...take("fill_blank", n), ...take("order_words", 2), ...take("spell", 2), ...of("choose_reply").slice(0, 1)]
+    .map((e) => (e.payload.options ? { ...e, payload: { ...e.payload, options: shuffle(e.payload.options) } } : e));
   return <Player key={p.kind} kind={p.kind} unit={unit} student={student && { id: student.id, voice: student.voice, outfit: student.outfit }} listen={listen} boards={boards} quiz={quiz} />;
 }

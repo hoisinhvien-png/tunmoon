@@ -1,6 +1,6 @@
 # TunMoon English
 
-Web app học tiếng Anh miễn phí cho học sinh lớp 1, học và luyện tập ở nhà. Next.js, React, Tailwind CSS, PostgreSQL.
+Web app học tiếng Anh miễn phí cho học sinh lớp 1 đến lớp 5, học và luyện tập ở nhà. Có 96 bài. Next.js, React, Tailwind CSS, PostgreSQL.
 
 ## Chạy trên máy
 
@@ -29,6 +29,10 @@ Không đưa tệp `.env`, mật khẩu hay token lên GitHub. `.gitignore` đã
 ## Mức mở bài
 
 Khách học thử 2 bài đầu của mỗi lớp. Người đã đăng nhập học tối đa 60% số bài của mỗi lớp, làm tròn xuống (lớp 1: 10 trên 17 bài). Giáo viên và quản trị xem được mọi bài. Muốn đổi thì sửa `GUEST_UNITS` và `ACCOUNT_PERCENT` ở đầu tệp `lib/access.ts`.
+
+## Tải lên GitHub
+
+Trang GitHub nhận tối đa 100 tệp mỗi lần kéo thả. Thư mục `Tai_len_Git` có app và lớp 1; lớp 2 đến 5 nằm ở `Tai_len_Git_lop_2-5`, tải lên hai lần: `Lan-1-giong-doc` rồi `Lan-2-bai-hoc`.
 
 ## Nội dung
 

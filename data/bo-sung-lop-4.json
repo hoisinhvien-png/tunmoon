@@ -1,0 +1,995 @@
+{
+ "l4-u01": {
+  "ipa": {
+   "America": "/əˈmerɪkə/",
+   "Australia": "/ɔːˈstreɪljə/",
+   "Britain": "/ˈbrɪtən/",
+   "Japan": "/dʒəˈpæn/",
+   "Malaysia": "/məˈleɪʒə/",
+   "Singapore": "/ˈsɪŋəpɔːr/",
+   "Thailand": "/ˈtaɪlænd/",
+   "Viet Nam": "/ˌviːet ˈnɑːm/"
+  },
+  "images": {
+   "America": "/hinh-4.svg#America",
+   "Australia": "/hinh-4.svg#Australia",
+   "Britain": "/hinh-4.svg#Britain",
+   "Japan": "/hinh-4.svg#Japan",
+   "Malaysia": "/hinh-4.svg#Malaysia",
+   "Singapore": "/hinh-4.svg#Singapore",
+   "Thailand": "/hinh-4.svg#Thailand",
+   "Viet Nam": "/hinh-4.svg#Viet_Nam"
+  },
+  "phonics": {
+   "letter": "a",
+   "sound": "/ə/ – /æ/",
+   "tipVi": "Chữ a không được nhấn thì đọc nhẹ như \"ơ\": Japan, America.",
+   "words": [
+    "America",
+    "Japan"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Where are you from? Where are you from?",
+    "vi": "Bạn đến từ đâu? Bạn đến từ đâu?"
+   },
+   {
+    "en": "I'm from Britain. My name is Tom!",
+    "vi": "Mình đến từ nước Anh. Mình tên là Tom!"
+   },
+   {
+    "en": "Japan, Malaysia, Singapore, too,",
+    "vi": "Nhật Bản, Ma-lai-xi-a, cả Xinh-ga-po,"
+   },
+   {
+    "en": "I'm from Viet Nam. How about you?",
+    "vi": "Mình đến từ Việt Nam. Còn bạn thì sao?"
+   }
+  ]
+ },
+ "l4-u02": {
+  "ipa": {
+   "o'clock": "/əˈklɑːk/",
+   "fifteen": "/ˌfɪfˈtiːn/",
+   "thirty": "/ˈθɜːrti/",
+   "forty-five": "/ˌfɔːrti ˈfaɪv/",
+   "get up": "/ɡet ʌp/",
+   "have breakfast": "/hæv ˈbrekfəst/",
+   "go to school": "/ɡoʊ tə skuːl/",
+   "go to bed": "/ɡoʊ tə bed/"
+  },
+  "images": {
+   "o'clock": "/hinh-4.svg#oclock",
+   "fifteen": "/hinh-4.svg#fifteen",
+   "thirty": "/hinh-4.svg#thirty",
+   "forty-five": "/hinh-4.svg#forty-five",
+   "get up": "/hinh-4.svg#get_up",
+   "have breakfast": "/hinh-4.svg#have_breakfast",
+   "go to school": "/hinh-4.svg#go_to_school",
+   "go to bed": "/hinh-4.svg#go_to_bed"
+  },
+  "phonics": {
+   "letter": "t / d",
+   "sound": "/t/ – /d/",
+   "tipVi": "Đầu lưỡi chạm sau răng trên. Âm t chỉ bật hơi, âm d thì cổ họng rung.",
+   "words": [
+    "go to bed",
+    "get up"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Tick, tock, tick, tock, seven o'clock,",
+    "vi": "Tích tắc, tích tắc, bảy giờ đúng,"
+   },
+   {
+    "en": "Get up, get up, and find your sock!",
+    "vi": "Dậy thôi, dậy thôi, tìm tất đi nào!"
+   },
+   {
+    "en": "Have your breakfast, go to school,",
+    "vi": "Ăn sáng rồi đi đến trường,"
+   },
+   {
+    "en": "Go to bed early, that's the rule!",
+    "vi": "Đi ngủ sớm, đó là quy tắc!"
+   }
+  ]
+ },
+ "l4-u03": {
+  "ipa": {
+   "Monday": "/ˈmʌndeɪ/",
+   "Tuesday": "/ˈtuːzdeɪ/",
+   "Wednesday": "/ˈwenzdeɪ/",
+   "Thursday": "/ˈθɜːrzdeɪ/",
+   "Friday": "/ˈfraɪdeɪ/",
+   "Saturday": "/ˈsætərdeɪ/",
+   "Sunday": "/ˈsʌndeɪ/",
+   "study at school": "/ˈstʌdi ət skuːl/",
+   "do housework": "/duː ˈhaʊswɜːrk/",
+   "listen to music": "/ˈlɪsən tə ˈmjuːzɪk/"
+  },
+  "images": {
+   "Monday": "/hinh-4.svg#Monday",
+   "Tuesday": "/hinh-4.svg#Tuesday",
+   "Wednesday": "/hinh-4.svg#Wednesday",
+   "Thursday": "/hinh-4.svg#Thursday",
+   "Friday": "/hinh-4.svg#Friday",
+   "Saturday": "/hinh-4.svg#Saturday",
+   "Sunday": "/hinh-4.svg#Sunday",
+   "study at school": "/hinh-4.svg#study_at_school",
+   "do housework": "/hinh-4.svg#do_housework",
+   "listen to music": "/hinh-4.svg#listen_to_music"
+  },
+  "phonics": {
+   "letter": "u",
+   "sound": "/uː/ – /ʌ/",
+   "tipVi": "Cùng chữ u: trong Tuesday đọc dài, trong Sunday đọc ngắn.",
+   "words": [
+    "Tuesday",
+    "Sunday"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Monday, Tuesday, study and play,",
+    "vi": "Thứ Hai, thứ Ba, học và chơi,"
+   },
+   {
+    "en": "Wednesday, Thursday, a busy day!",
+    "vi": "Thứ Tư, thứ Năm, một ngày bận rộn!"
+   },
+   {
+    "en": "Friday, Saturday, music and fun,",
+    "vi": "Thứ Sáu, thứ Bảy, âm nhạc và niềm vui,"
+   },
+   {
+    "en": "Sunday, Sunday, rest in the sun!",
+    "vi": "Chủ nhật, Chủ nhật, nghỉ ngơi dưới nắng!"
+   }
+  ]
+ },
+ "l4-u04": {
+  "ipa": {
+   "January": "/ˈdʒænjueri/",
+   "February": "/ˈfebrueri/",
+   "March": "/mɑːrtʃ/",
+   "April": "/ˈeɪprəl/",
+   "party": "/ˈpɑːrti/",
+   "chips": "/tʃɪps/",
+   "grapes": "/ɡreɪps/",
+   "jam": "/dʒæm/",
+   "lemonade": "/ˌleməˈneɪd/",
+   "juice": "/dʒuːs/"
+  },
+  "images": {
+   "January": "/hinh-4.svg#January",
+   "February": "/hinh-4.svg#February",
+   "March": "/hinh-4.svg#March",
+   "April": "/hinh-4.svg#April",
+   "party": "/hinh-4.svg#party",
+   "chips": "/hinh-4.svg#chips",
+   "grapes": "/hinh-4.svg#grapes",
+   "jam": "/hinh-4.svg#jam",
+   "lemonade": "/hinh-4.svg#lemonade",
+   "juice": "/hinh-4.svg#juice"
+  },
+  "phonics": {
+   "letter": "j",
+   "sound": "/dʒ/",
+   "tipVi": "Chu môi, đầu lưỡi chạm vòm miệng rồi bật ra: January, juice, jam."
+  },
+  "chant": [
+   {
+    "en": "January, February, March and then,",
+    "vi": "Tháng Một, tháng Hai, tháng Ba rồi đến,"
+   },
+   {
+    "en": "April comes, let's count again!",
+    "vi": "Tháng Tư tới rồi, mình đếm lại nào!"
+   },
+   {
+    "en": "Jam and juice and lemonade,",
+    "vi": "Mứt, nước ép và nước chanh,"
+   },
+   {
+    "en": "Look at the birthday cake we made!",
+    "vi": "Hãy xem bánh sinh nhật chúng mình làm này!"
+   }
+  ]
+ },
+ "l4-u05": {
+  "ipa": {
+   "cook": "/kʊk/",
+   "draw": "/drɔː/",
+   "play the guitar": "/pleɪ ðə ɡɪˈtɑːr/",
+   "play the piano": "/pleɪ ðə piˈænoʊ/",
+   "ride a bike": "/raɪd ə baɪk/",
+   "ride a horse": "/raɪd ə hɔːrs/",
+   "roller skate": "/ˈroʊlər skeɪt/",
+   "swim": "/swɪm/"
+  },
+  "images": {
+   "cook": "/hinh-4.svg#cook",
+   "draw": "/hinh-4.svg#draw",
+   "play the guitar": "/hinh-4.svg#play_the_guitar",
+   "play the piano": "/hinh-4.svg#play_the_piano",
+   "ride a bike": "/hinh-4.svg#ride_a_bike",
+   "ride a horse": "/hinh-4.svg#ride_a_horse",
+   "roller skate": "/hinh-4.svg#roller_skate",
+   "swim": "/hinh-4.svg#swim"
+  },
+  "phonics": {
+   "letter": "y / i",
+   "sound": "/aɪ/ – /ɪ/",
+   "tipVi": "Trong ride, bike đọc /aɪ/; trong swim, piano đọc ngắn /ɪ/.",
+   "words": [
+    "ride a bike",
+    "ride a horse",
+    "swim"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Can you swim? Yes, I can!",
+    "vi": "Bạn biết bơi không? Có, mình biết!"
+   },
+   {
+    "en": "Can you ride a bike with Nam?",
+    "vi": "Bạn đạp xe cùng Nam được không?"
+   },
+   {
+    "en": "I can't cook, but I can play",
+    "vi": "Mình không biết nấu ăn, nhưng mình biết chơi"
+   },
+   {
+    "en": "The guitar and the piano all day!",
+    "vi": "Đàn ghi-ta và piano cả ngày!"
+   }
+  ]
+ },
+ "l4-u06": {
+  "ipa": {
+   "city": "/ˈsɪti/",
+   "mountains": "/ˈmaʊntənz/",
+   "town": "/taʊn/",
+   "village": "/ˈvɪlɪdʒ/",
+   "building": "/ˈbɪldɪŋ/",
+   "computer room": "/kəmˈpjuːtər ruːm/",
+   "garden": "/ˈɡɑːrdən/",
+   "playground": "/ˈpleɪɡraʊnd/"
+  },
+  "images": {
+   "city": "/hinh-4.svg#city",
+   "mountains": "/hinh-4.svg#mountains",
+   "town": "/hinh-4.svg#town",
+   "village": "/hinh-4.svg#village",
+   "building": "/hinh-4.svg#building",
+   "computer room": "/hinh-4.svg#computer_room",
+   "garden": "/hinh-4.svg#garden",
+   "playground": "/hinh-4.svg#playground"
+  },
+  "phonics": {
+   "letter": "s / es",
+   "sound": "/s/ – /z/ – /ɪz/",
+   "tipVi": "Chú ý âm cuối khi có nhiều vật: desks /s/, gardens /z/, villages /ɪz/.",
+   "words": [
+    "mountains"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Where's your school? Where can it be?",
+    "vi": "Trường bạn ở đâu? Có thể ở đâu nhỉ?"
+   },
+   {
+    "en": "In the mountains? In the city?",
+    "vi": "Ở vùng núi? Hay ở thành phố?"
+   },
+   {
+    "en": "Two big buildings, a garden, too,",
+    "vi": "Hai toà nhà to, cả một khu vườn,"
+   },
+   {
+    "en": "A playground there for me and you!",
+    "vi": "Có một sân chơi cho mình và bạn!"
+   }
+  ]
+ },
+ "l4-u07": {
+  "ipa": {
+   "art": "/ɑːrt/",
+   "English": "/ˈɪŋɡlɪʃ/",
+   "history and geography": "/ˈhɪstəri ənd dʒiˈɑːɡrəfi/",
+   "maths": "/mæθs/",
+   "music": "/ˈmjuːzɪk/",
+   "science": "/ˈsaɪəns/",
+   "Vietnamese": "/viˌetnəˈmiːz/"
+  },
+  "images": {
+   "art": "/hinh-4.svg#art",
+   "English": "/hinh-4.svg#English",
+   "history and geography": "/hinh-4.svg#history_and_geography",
+   "maths": "/hinh-4.svg#maths",
+   "music": "/hinh-4.svg#music",
+   "science": "/hinh-4.svg#science",
+   "Vietnamese": "/hinh-4.svg#Vietnamese"
+  },
+  "phonics": {
+   "letter": "sc",
+   "sound": "/s/",
+   "tipVi": "Khép răng và xì hơi. Chữ c trong science không đọc thành /k/: s, s, s."
+  },
+  "chant": [
+   {
+    "en": "Maths and science, music and art,",
+    "vi": "Toán và khoa học, âm nhạc và mĩ thuật,"
+   },
+   {
+    "en": "English and Vietnamese, let's start!",
+    "vi": "Tiếng Anh và tiếng Việt, bắt đầu thôi!"
+   },
+   {
+    "en": "History, geography, look at the map,",
+    "vi": "Lịch sử, địa lí, hãy nhìn bản đồ,"
+   },
+   {
+    "en": "We finish the lesson, so clap, clap, clap!",
+    "vi": "Học xong bài rồi, vỗ tay nào!"
+   }
+  ]
+ },
+ "l4-u08": {
+  "ipa": {
+   "IT": "/ˌaɪˈtiː/",
+   "PE": "/ˌpiːˈiː/",
+   "English teacher": "/ˈɪŋɡlɪʃ ˈtiːtʃər/",
+   "maths teacher": "/ˈmæθs ˌtiːtʃər/",
+   "painter": "/ˈpeɪntər/",
+   "favourite": "/ˈfeɪvərɪt/",
+   "because": "/bɪˈkɔːz/",
+   "why": "/waɪ/"
+  },
+  "images": {
+   "IT": "/hinh-4.svg#IT",
+   "PE": "/hinh-4.svg#PE",
+   "English teacher": "/hinh-4.svg#English_teacher",
+   "maths teacher": "/hinh-4.svg#maths_teacher",
+   "painter": "/hinh-4.svg#painter",
+   "favourite": "/hinh-4.svg#favourite",
+   "because": "/hinh-4.svg#because",
+   "why": "/hinh-4.svg#why"
+  },
+  "phonics": {
+   "letter": "ea",
+   "sound": "/iː/",
+   "tipVi": "Mỉm cười và kéo dài: i, i, i như trong teacher."
+  },
+  "chant": [
+   {
+    "en": "Why, why, why do you like PE?",
+    "vi": "Vì sao, vì sao bạn thích môn thể chất?"
+   },
+   {
+    "en": "Because it's fun for you and me!",
+    "vi": "Bởi vì nó vui cho bạn và mình!"
+   },
+   {
+    "en": "What's your favourite? Tell me, do!",
+    "vi": "Bạn thích môn nào nhất? Nói mình nghe đi!"
+   },
+   {
+    "en": "I love art, and my teacher, too!",
+    "vi": "Mình yêu mĩ thuật, và yêu cả cô giáo!"
+   }
+  ]
+ },
+ "l4-u09": {
+  "ipa": {
+   "May": "/meɪ/",
+   "June": "/dʒuːn/",
+   "July": "/dʒuˈlaɪ/",
+   "August": "/ˈɔːɡəst/",
+   "September": "/sepˈtembər/",
+   "October": "/ɑːkˈtoʊbər/",
+   "November": "/noʊˈvembər/",
+   "December": "/dɪˈsembər/",
+   "sports day": "/spɔːrts deɪ/"
+  },
+  "images": {
+   "May": "/hinh-4.svg#May",
+   "June": "/hinh-4.svg#June",
+   "July": "/hinh-4.svg#July",
+   "August": "/hinh-4.svg#August",
+   "September": "/hinh-4.svg#September",
+   "October": "/hinh-4.svg#October",
+   "November": "/hinh-4.svg#November",
+   "December": "/hinh-4.svg#December",
+   "sports day": "/hinh-4.svg#sports_day"
+  },
+  "phonics": {
+   "letter": "y",
+   "sound": "/aɪ/ – /i/",
+   "tipVi": "Chữ y trong July đọc /aɪ/; trong January đọc nhẹ /i/.",
+   "words": [
+    "July"
+   ]
+  },
+  "chant": [
+   {
+    "en": "May and June, July is hot,",
+    "vi": "Tháng Năm, tháng Sáu, tháng Bảy nóng,"
+   },
+   {
+    "en": "August, September, rain a lot!",
+    "vi": "Tháng Tám, tháng Chín, mưa thật nhiều!"
+   },
+   {
+    "en": "October, November, December, hooray!",
+    "vi": "Tháng Mười, Mười Một, Mười Hai, hoan hô!"
+   },
+   {
+    "en": "Run, jump and play on sports day!",
+    "vi": "Chạy, nhảy và chơi vào ngày hội thể thao!"
+   }
+  ]
+ },
+ "l4-u10": {
+  "ipa": {
+   "beach": "/biːtʃ/",
+   "campsite": "/ˈkæmpsaɪt/",
+   "countryside": "/ˈkʌntrisaɪd/",
+   "yesterday": "/ˈjestərdeɪ/",
+   "last": "/læst/",
+   "London": "/ˈlʌndən/",
+   "Tokyo": "/ˈtoʊkioʊ/",
+   "Bangkok": "/bæŋˈkɑːk/",
+   "Sydney": "/ˈsɪdni/"
+  },
+  "images": {
+   "beach": "/hinh-4.svg#beach",
+   "campsite": "/hinh-4.svg#campsite",
+   "countryside": "/hinh-4.svg#countryside",
+   "yesterday": "/hinh-4.svg#yesterday",
+   "last": "/hinh-4.svg#last",
+   "London": "/hinh-4.svg#London",
+   "Tokyo": "/hinh-4.svg#Tokyo",
+   "Bangkok": "/hinh-4.svg#Bangkok",
+   "Sydney": "/hinh-4.svg#Sydney"
+  },
+  "phonics": {
+   "letter": "ere / ea",
+   "sound": "/er/ – /iː/",
+   "tipVi": "Hai vần dễ nhầm: where đọc /er/, beach đọc /iː/."
+  },
+  "chant": [
+   {
+    "en": "Where were you last summer, my friend?",
+    "vi": "Mùa hè vừa rồi bạn ở đâu, bạn ơi?"
+   },
+   {
+    "en": "I was at the beach every weekend!",
+    "vi": "Cuối tuần nào mình cũng ở bãi biển!"
+   },
+   {
+    "en": "London, Tokyo, Bangkok, too,",
+    "vi": "Luân Đôn, Tô-ky-ô, cả Băng Cốc,"
+   },
+   {
+    "en": "Yesterday I sent a card to you!",
+    "vi": "Hôm qua mình đã gửi bạn một tấm thiệp!"
+   }
+  ]
+ },
+ "l4-u11": {
+  "ipa": {
+   "road": "/roʊd/",
+   "street": "/striːt/",
+   "live": "/lɪv/",
+   "big": "/bɪɡ/",
+   "busy": "/ˈbɪzi/",
+   "noisy": "/ˈnɔɪzi/",
+   "quiet": "/ˈkwaɪət/"
+  },
+  "images": {
+   "road": "/hinh-4.svg#road",
+   "street": "/hinh-4.svg#street",
+   "live": "/hinh-4.svg#live",
+   "big": "/hinh-4.svg#big",
+   "busy": "/hinh-4.svg#busy",
+   "noisy": "/hinh-4.svg#noisy",
+   "quiet": "/hinh-4.svg#quiet"
+  },
+  "phonics": {
+   "letter": "i / ee",
+   "sound": "/ɪ/ – /iː/",
+   "tipVi": "Trong live, big đọc ngắn; trong street mỉm cười đọc dài.",
+   "words": [
+    "street",
+    "live",
+    "big"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Where do you live? Where do you live?",
+    "vi": "Bạn sống ở đâu? Bạn sống ở đâu?"
+   },
+   {
+    "en": "In a quiet street with a little bridge!",
+    "vi": "Ở một phố yên tĩnh có cây cầu nhỏ!"
+   },
+   {
+    "en": "Beep, beep, beep, on the noisy road,",
+    "vi": "Bíp, bíp, bíp, trên con đường ồn ào,"
+   },
+   {
+    "en": "A busy truck with a big, big load!",
+    "vi": "Xe tải bận rộn chở thật nhiều hàng!"
+   }
+  ]
+ },
+ "l4-u12": {
+  "ipa": {
+   "actor": "/ˈæktər/",
+   "farmer": "/ˈfɑːrmər/",
+   "nurse": "/nɜːrs/",
+   "office worker": "/ˈɔːfɪs ˈwɜːrkər/",
+   "policeman": "/pəˈliːsmən/",
+   "factory": "/ˈfæktəri/",
+   "farm": "/fɑːrm/",
+   "hospital": "/ˈhɑːspɪtəl/",
+   "nursing home": "/ˈnɜːrsɪŋ hoʊm/"
+  },
+  "images": {
+   "actor": "/hinh-4.svg#actor",
+   "farmer": "/hinh-4.svg#farmer",
+   "nurse": "/hinh-4.svg#nurse",
+   "office worker": "/hinh-4.svg#office_worker",
+   "policeman": "/hinh-4.svg#policeman",
+   "factory": "/hinh-4.svg#factory",
+   "farm": "/hinh-4.svg#farm",
+   "hospital": "/hinh-4.svg#hospital",
+   "nursing home": "/hinh-4.svg#nursing_home"
+  },
+  "phonics": {
+   "letter": "ar / ur",
+   "sound": "/ɑːr/ – /ɜːr/",
+   "tipVi": "Trong farmer mở miệng rộng; trong nurse miệng hơi khép, cong lưỡi."
+  },
+  "chant": [
+   {
+    "en": "A farmer works on a farm all day,",
+    "vi": "Bác nông dân làm ở nông trại cả ngày,"
+   },
+   {
+    "en": "A nurse can help when you're not OK!",
+    "vi": "Cô y tá giúp khi bạn không khoẻ!"
+   },
+   {
+    "en": "An actor acts and he's on TV,",
+    "vi": "Chú diễn viên đóng phim, ở trên ti vi,"
+   },
+   {
+    "en": "What does your mother do? Please tell me!",
+    "vi": "Mẹ bạn làm nghề gì? Nói mình nghe nhé!"
+   }
+  ]
+ },
+ "l4-u13": {
+  "ipa": {
+   "tall": "/tɔːl/",
+   "short": "/ʃɔːrt/",
+   "slim": "/slɪm/",
+   "big": "/bɪɡ/",
+   "long": "/lɔːŋ/",
+   "round": "/raʊnd/",
+   "eyes": "/aɪz/",
+   "face": "/feɪs/",
+   "hair": "/her/"
+  },
+  "images": {
+   "tall": "/hinh-4.svg#tall",
+   "short": "/hinh-4.svg#short",
+   "slim": "/hinh-4.svg#slim",
+   "big": "/hinh-4.svg#big",
+   "long": "/hinh-4.svg#long",
+   "round": "/hinh-4.svg#round",
+   "eyes": "/hinh-4.svg#eyes",
+   "face": "/hinh-4.svg#face",
+   "hair": "/hinh-4.svg#hair"
+  },
+  "phonics": {
+   "letter": "l / r",
+   "sound": "/l/ – /r/",
+   "tipVi": "Âm l: đầu lưỡi chạm sau răng trên. Âm r: lưỡi cong, không chạm gì cả."
+  },
+  "chant": [
+   {
+    "en": "Long, long hair and a round, round face,",
+    "vi": "Tóc dài thật dài, khuôn mặt tròn xoe,"
+   },
+   {
+    "en": "Big brown eyes and a happy place!",
+    "vi": "Đôi mắt nâu to, nơi nào cũng vui!"
+   },
+   {
+    "en": "Tall or short or slim or strong,",
+    "vi": "Cao hay thấp, mảnh khảnh hay khoẻ,"
+   },
+   {
+    "en": "We are friends all day long!",
+    "vi": "Chúng mình là bạn suốt cả ngày!"
+   }
+  ]
+ },
+ "l4-u14": {
+  "ipa": {
+   "in the morning": "/ɪn ðə ˈmɔːrnɪŋ/",
+   "at noon": "/ət nuːn/",
+   "in the afternoon": "/ɪn ði ˌæftərˈnuːn/",
+   "in the evening": "/ɪn ði ˈiːvnɪŋ/",
+   "clean the floor": "/kliːn ðə flɔːr/",
+   "help with the cooking": "/help wɪð ðə ˈkʊkɪŋ/",
+   "wash the clothes": "/wɑːʃ ðə kloʊðz/",
+   "wash the dishes": "/wɑːʃ ðə ˈdɪʃɪz/"
+  },
+  "images": {
+   "in the morning": "/hinh-4.svg#in_the_morning",
+   "at noon": "/hinh-4.svg#at_noon",
+   "in the afternoon": "/hinh-4.svg#in_the_afternoon",
+   "in the evening": "/hinh-4.svg#in_the_evening",
+   "clean the floor": "/hinh-4.svg#clean_the_floor",
+   "help with the cooking": "/hinh-4.svg#help_with_the_cooking",
+   "wash the clothes": "/hinh-4.svg#wash_the_clothes",
+   "wash the dishes": "/hinh-4.svg#wash_the_dishes"
+  },
+  "phonics": {
+   "letter": "sh",
+   "sound": "/ʃ/",
+   "tipVi": "Chu môi và thổi hơi như khi nhắc giữ yên lặng: wash, dishes."
+  },
+  "chant": [
+   {
+    "en": "In the morning, wash your face,",
+    "vi": "Buổi sáng, rửa mặt nào,"
+   },
+   {
+    "en": "At noon we meet at the lunch place!",
+    "vi": "Buổi trưa, mình gặp nhau ở chỗ ăn!"
+   },
+   {
+    "en": "In the afternoon, clean the floor,",
+    "vi": "Buổi chiều, lau sàn nhà,"
+   },
+   {
+    "en": "In the evening, dishes, one, two, three, four!",
+    "vi": "Buổi tối, rửa bát, một, hai, ba, bốn!"
+   }
+  ]
+ },
+ "l4-u15": {
+  "ipa": {
+   "cinema": "/ˈsɪnəmə/",
+   "shopping centre": "/ˈʃɑːpɪŋ ˈsentər/",
+   "sports centre": "/ˈspɔːrts ˌsentər/",
+   "swimming pool": "/ˈswɪmɪŋ puːl/",
+   "cook meals": "/kʊk miːlz/",
+   "do yoga": "/duː ˈjoʊɡə/",
+   "play tennis": "/pleɪ ˈtenɪs/",
+   "watch films": "/wɑːtʃ fɪlmz/"
+  },
+  "images": {
+   "cinema": "/hinh-4.svg#cinema",
+   "shopping centre": "/hinh-4.svg#shopping_centre",
+   "sports centre": "/hinh-4.svg#sports_centre",
+   "swimming pool": "/hinh-4.svg#swimming_pool",
+   "cook meals": "/hinh-4.svg#cook_meals",
+   "do yoga": "/hinh-4.svg#do_yoga",
+   "play tennis": "/hinh-4.svg#play_tennis",
+   "watch films": "/hinh-4.svg#watch_films"
+  },
+  "phonics": {
+   "letter": "g / s",
+   "sound": "/ɡ/ – /s/",
+   "tipVi": "Âm g bật ra từ cuống họng. Âm s khép răng và xì hơi.",
+   "words": [
+    "do yoga",
+    "sports centre",
+    "swimming pool"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Saturday, Saturday, where do we go?",
+    "vi": "Thứ Bảy, thứ Bảy, mình đi đâu?"
+   },
+   {
+    "en": "To the cinema to see a show!",
+    "vi": "Đến rạp chiếu phim để xem phim!"
+   },
+   {
+    "en": "Sunday, Sunday, Dad plays tennis,",
+    "vi": "Chủ nhật, Chủ nhật, bố chơi quần vợt,"
+   },
+   {
+    "en": "Mum does yoga with Aunt Alice!",
+    "vi": "Mẹ tập yoga cùng dì Alice!"
+   }
+  ]
+ },
+ "l4-u16": {
+  "ipa": {
+   "cloudy": "/ˈklaʊdi/",
+   "rainy": "/ˈreɪni/",
+   "sunny": "/ˈsʌni/",
+   "windy": "/ˈwɪndi/",
+   "bakery": "/ˈbeɪkəri/",
+   "bookshop": "/ˈbʊkʃɑːp/",
+   "food stall": "/fuːd stɔːl/",
+   "water park": "/ˈwɔːtər pɑːrk/"
+  },
+  "images": {
+   "cloudy": "/hinh-4.svg#cloudy",
+   "rainy": "/hinh-4.svg#rainy",
+   "sunny": "/hinh-4.svg#sunny",
+   "windy": "/hinh-4.svg#windy",
+   "bakery": "/hinh-4.svg#bakery",
+   "bookshop": "/hinh-4.svg#bookshop",
+   "food stall": "/hinh-4.svg#food_stall",
+   "water park": "/hinh-4.svg#water_park"
+  },
+  "phonics": {
+   "letter": "SUN-ny",
+   "sound": "/ˈsʌni/",
+   "tipVi": "Nhấn mạnh phần đầu của từ: SUN-ny, RAIN-y, WIN-dy, CLOU-dy."
+  },
+  "chant": [
+   {
+    "en": "Sunny, sunny, shine on me,",
+    "vi": "Nắng ơi, nắng ơi, chiếu sáng mình đi,"
+   },
+   {
+    "en": "Windy, windy, shake the tree!",
+    "vi": "Gió ơi, gió ơi, lay cành cây đi!"
+   },
+   {
+    "en": "Rainy, rainy, splish, splash, splish,",
+    "vi": "Mưa ơi, mưa ơi, tí tách, lộp độp,"
+   },
+   {
+    "en": "Cloudy days, I make a wish!",
+    "vi": "Ngày nhiều mây, mình ước một điều!"
+   }
+  ]
+ },
+ "l4-u17": {
+  "ipa": {
+   "go straight": "/ɡoʊ streɪt/",
+   "turn left": "/tɜːrn left/",
+   "turn right": "/tɜːrn raɪt/",
+   "turn round": "/tɜːrn raʊnd/",
+   "stop": "/stɑːp/",
+   "sign": "/saɪn/",
+   "traffic light": "/ˈtræfɪk laɪt/"
+  },
+  "images": {
+   "go straight": "/hinh-4.svg#go_straight",
+   "turn left": "/hinh-4.svg#turn_left",
+   "turn right": "/hinh-4.svg#turn_right",
+   "turn round": "/hinh-4.svg#turn_round",
+   "stop": "/hinh-4.svg#stop",
+   "sign": "/hinh-4.svg#sign",
+   "traffic light": "/hinh-4.svg#traffic_light"
+  },
+  "phonics": {
+   "letter": "BOOK-shop",
+   "sound": "/ˈbʊkʃɑːp/",
+   "tipVi": "Nhấn mạnh phần đầu của từ ghép: BOOK-shop, CAMP-site."
+  },
+  "chant": [
+   {
+    "en": "Go straight, go straight, do not stop,",
+    "vi": "Đi thẳng, đi thẳng, đừng dừng lại,"
+   },
+   {
+    "en": "Turn left, turn left, at the bookshop!",
+    "vi": "Rẽ trái, rẽ trái, ở hiệu sách!"
+   },
+   {
+    "en": "The light is red, so stop, stop, stop!",
+    "vi": "Đèn đỏ rồi, dừng lại, dừng lại!"
+   },
+   {
+    "en": "Now turn right, hop, hop, hop!",
+    "vi": "Giờ rẽ phải, nhảy, nhảy, nhảy!"
+   }
+  ]
+ },
+ "l4-u18": {
+  "ipa": {
+   "behind": "/bɪˈhaɪnd/",
+   "between": "/bɪˈtwiːn/",
+   "near": "/nɪr/",
+   "opposite": "/ˈɑːpəzɪt/",
+   "gift shop": "/ɡɪft ʃɑːp/",
+   "skirt": "/skɜːrt/",
+   "T-shirt": "/ˈtiːʃɜːrt/",
+   "thousand": "/ˈθaʊzənd/"
+  },
+  "images": {
+   "behind": "/hinh-4.svg#behind",
+   "between": "/hinh-4.svg#between",
+   "near": "/hinh-4.svg#near",
+   "opposite": "/hinh-4.svg#opposite",
+   "gift shop": "/hinh-4.svg#gift_shop",
+   "skirt": "/hinh-4.svg#skirt",
+   "T-shirt": "/hinh-4.svg#T-shirt",
+   "thousand": "/hinh-4.svg#thousand"
+  },
+  "phonics": {
+   "letter": "be-HIND",
+   "sound": "/bɪˈhaɪnd/",
+   "tipVi": "Nhấn mạnh phần sau của từ: be-HIND, be-TWEEN."
+  },
+  "chant": [
+   {
+    "en": "Behind the bank, between the trees,",
+    "vi": "Phía sau ngân hàng, giữa những cái cây,"
+   },
+   {
+    "en": "Near the gift shop, help me, please!",
+    "vi": "Gần cửa hàng quà tặng, giúp mình với!"
+   },
+   {
+    "en": "How much is this skirt for me?",
+    "vi": "Chân váy này giá bao nhiêu vậy ạ?"
+   },
+   {
+    "en": "Fifty thousand dong! Let me see!",
+    "vi": "Năm mươi nghìn đồng! Để mình xem nào!"
+   }
+  ]
+ },
+ "l4-u19": {
+  "ipa": {
+   "crocodiles": "/ˈkrɑːkədaɪlz/",
+   "giraffes": "/dʒəˈræfs/",
+   "hippos": "/ˈhɪpoʊz/",
+   "lions": "/ˈlaɪənz/",
+   "dance beautifully": "/dæns ˈbjuːtəfli/",
+   "roar loudly": "/rɔːr ˈlaʊdli/",
+   "run quickly": "/rʌn ˈkwɪkli/",
+   "sing merrily": "/sɪŋ ˈmerəli/"
+  },
+  "images": {
+   "crocodiles": "/hinh-4.svg#crocodiles",
+   "giraffes": "/hinh-4.svg#giraffes",
+   "hippos": "/hinh-4.svg#hippos",
+   "lions": "/hinh-4.svg#lions",
+   "dance beautifully": "/hinh-4.svg#dance_beautifully",
+   "roar loudly": "/hinh-4.svg#roar_loudly",
+   "run quickly": "/hinh-4.svg#run_quickly",
+   "sing merrily": "/hinh-4.svg#sing_merrily"
+  },
+  "phonics": {
+   "letter": "LOUD-ly",
+   "sound": "/ˈlaʊdli/",
+   "tipVi": "Nhấn mạnh phần đầu của từ: LOUD-ly, QUICK-ly, MER-ri-ly."
+  },
+  "chant": [
+   {
+    "en": "Lions, lions, roar loudly,",
+    "vi": "Sư tử, sư tử, gầm thật to,"
+   },
+   {
+    "en": "Birds in the trees sing merrily!",
+    "vi": "Chim trên cây hót vui vẻ!"
+   },
+   {
+    "en": "Horses run quickly, look at them go,",
+    "vi": "Ngựa chạy nhanh, nhìn chúng phi kìa,"
+   },
+   {
+    "en": "Hippos in water, big and slow!",
+    "vi": "Hà mã dưới nước, to và chậm chạp!"
+   }
+  ]
+ },
+ "l4-u20": {
+  "ipa": {
+   "building a campfire": "/ˈbɪldɪŋ ə ˈkæmpfaɪər/",
+   "playing card games": "/ˈpleɪɪŋ kɑːrd ɡeɪmz/",
+   "playing tug of war": "/ˈpleɪɪŋ tʌɡ əv wɔːr/",
+   "putting up a tent": "/ˈpʌtɪŋ ʌp ə tent/",
+   "singing songs": "/ˈsɪŋɪŋ sɔːŋz/",
+   "taking a photo": "/ˈteɪkɪŋ ə ˈfoʊtoʊ/",
+   "telling a story": "/ˈtelɪŋ ə ˈstɔːri/",
+   "dancing around the campfire": "/ˈdænsɪŋ əˈraʊnd ðə ˈkæmpfaɪər/"
+  },
+  "images": {
+   "building a campfire": "/hinh-4.svg#building_a_campfire",
+   "playing card games": "/hinh-4.svg#playing_card_games",
+   "playing tug of war": "/hinh-4.svg#playing_tug_of_war",
+   "putting up a tent": "/hinh-4.svg#putting_up_a_tent",
+   "singing songs": "/hinh-4.svg#singing_songs",
+   "taking a photo": "/hinh-4.svg#taking_a_photo",
+   "telling a story": "/hinh-4.svg#telling_a_story",
+   "dancing around the campfire": "/hinh-4.svg#dancing_around_the_campfire"
+  },
+  "phonics": {
+   "letter": "CAMP-fire",
+   "sound": "/ˈkæmpfaɪər/",
+   "tipVi": "Nhấn mạnh phần đầu của từ: CAMP-fire, STO-ry, VIS-it."
+  },
+  "chant": [
+   {
+    "en": "Around the campfire, sing with me,",
+    "vi": "Quanh lửa trại, hát cùng mình nào,"
+   },
+   {
+    "en": "Putting up a tent beside a tree!",
+    "vi": "Dựng lều bên cạnh một cái cây!"
+   },
+   {
+    "en": "Telling a story, taking a photo,",
+    "vi": "Kể một câu chuyện, chụp một tấm ảnh,"
+   },
+   {
+    "en": "Tug of war! Ready, steady, go!",
+    "vi": "Kéo co nào! Chuẩn bị, sẵn sàng, bắt đầu!"
+   }
+  ]
+ },
+ "l4-u21": {
+  "ipa": {
+   "hungry": "/ˈhʌŋɡri/",
+   "thirsty": "/ˈθɜːrsti/",
+   "tired": "/ˈtaɪərd/",
+   "hot": "/hɑːt/",
+   "cold": "/koʊld/",
+   "strong": "/strɔːŋ/",
+   "weak": "/wiːk/",
+   "angry": "/ˈæŋɡri/",
+   "sad": "/sæd/"
+  },
+  "images": {
+   "hungry": "/hinh-4.svg#hungry",
+   "thirsty": "/hinh-4.svg#thirsty",
+   "tired": "/hinh-4.svg#tired",
+   "hot": "/hinh-4.svg#hot",
+   "cold": "/hinh-4.svg#cold",
+   "strong": "/hinh-4.svg#strong",
+   "weak": "/hinh-4.svg#weak",
+   "angry": "/hinh-4.svg#angry",
+   "sad": "/hinh-4.svg#sad"
+  },
+  "phonics": {
+   "letter": "ea / i",
+   "sound": "/iː/ – /ɪ/",
+   "tipVi": "Mỉm cười đọc dài trong weak; đọc ngắn trong drink.",
+   "words": [
+    "weak"
+   ]
+  },
+  "chant": [
+   {
+    "en": "Are you hungry? Have some bread!",
+    "vi": "Bạn đói à? Ăn chút bánh mì đi!"
+   },
+   {
+    "en": "Are you tired? Go to bed!",
+    "vi": "Bạn mệt à? Đi ngủ thôi!"
+   },
+   {
+    "en": "Are you sad? Come sit with me,",
+    "vi": "Bạn buồn à? Lại ngồi với mình,"
+   },
+   {
+    "en": "We'll be strong and happy, one, two, three!",
+    "vi": "Mình sẽ khoẻ và vui, một, hai, ba!"
+   }
+  ]
+ }
+}

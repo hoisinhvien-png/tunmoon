@@ -1,7 +1,7 @@
 "use client";
 // Các trò chơi có chấm: Nghe và chọn hình, Nối từ với hình, Bài tập
 import { useEffect, useState } from "react";
-import type { Answer, Exercise, Unit } from "@/lib/types";
+import type { Answer, Exercise, Unit, Vocab } from "@/lib/types";
 import { loadPack, speak, stopAudio } from "../audio";
 import { Pic } from "../Pic";
 import { useCheckpoint } from "../StudyTime";
@@ -101,7 +101,8 @@ export function MatchGame({ unit, boards, back, onDone }: { unit: Unit; boards: 
   );
 }
 
-const GUIDE: Record<string, string> = { choose_meaning: "Từ này nghĩa là gì?", fill_blank: "Chọn từ đúng cho chỗ trống", choose_reply: "Chọn câu trả lời phù hợp" };
+const GUIDE: Record<string, string> = { choose_meaning: "Từ này nghĩa là gì?", fill_blank: "Chọn từ đúng cho chỗ trống", choose_reply: "Chọn câu trả lời phù hợp", order_words: "Chạm các từ để xếp thành câu", spell: "Chạm các chữ cái để ghép từ" };
+const ARRANGE = new Set(["order_words", "spell"]);
 export function Quiz({ unit, items, back, onDone }: { unit: Unit; items: Exercise[]; back: string; onDone: Done }) {
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState<Answer[]>([]);
@@ -112,7 +113,7 @@ export function Quiz({ unit, items, back, onDone }: { unit: Unit; items: Exercis
   const say = (s: string, slow = false) => void speak(s, { unit: unit.id, slow });
   useEffect(() => {
     void loadPack(unit.id);
-    if (e.type !== "fill_blank") void speak(e.payload.text!, { unit: unit.id });
+    if (e.payload.text && e.type !== "fill_blank" && !ARRANGE.has(e.type)) void speak(e.payload.text!, { unit: unit.id });
     return stopAudio;
   }, [e, unit.id]);
   const full = e.type === "fill_blank" ? p.text!.replace("_____", p.answer!) : "";
@@ -128,6 +129,13 @@ export function Quiz({ unit, items, back, onDone }: { unit: Unit; items: Exercis
   };
   const next = () => { check(); if (i + 1 >= items.length) onDone(answers); else { t.reset(); setI(i + 1); } };
   const en = e.type !== "choose_meaning";
+  if (ARRANGE.has(e.type))
+    return (
+      <Frame back={back} step={i} total={items.length} guide={GUIDE[e.type]}>
+        <Arrange key={e.id} e={e} unit={unit.id} vocab={unit.vocab.find((v) => v.word === e.word)}
+          onFirst={(answer) => setAnswers([...answers, { exercise: e.id, answer }])} onNext={next} last={i + 1 >= items.length} />
+      </Frame>
+    );
   return (
     <Frame back={back} step={i} total={items.length} guide={GUIDE[e.type]}>
       <div key={e.id} className="card animate-pop space-y-3 text-center">
@@ -154,5 +162,57 @@ export function Quiz({ unit, items, back, onDone }: { unit: Unit; items: Exercis
       {t.over ? <><Feedback state={t.solved ? "ok" : "reveal"}>{t.solved ? "Đúng rồi! Giỏi lắm!" : <>Đáp án là <b>{p.answer}</b></>}</Feedback><Nav onNext={next} last={i + 1 >= items.length} /></>
         : t.tries.length > 0 && <Feedback state="retry">Gần đúng rồi. Thử lần nữa nhé!</Feedback>}
     </Frame>
+  );
+}
+
+/** Xếp từ thành câu, hoặc xếp chữ cái thành từ. Cũng được thử hai lần, chỉ lần đầu ghi điểm. */
+function Arrange({ e, unit, vocab, onFirst, onNext, last }: { e: Exercise; unit: string; vocab?: Vocab; onFirst: (answer: string) => void; onNext: () => void; last: boolean }) {
+  const p = e.payload;
+  const spell = e.type === "spell";
+  const parts = spell ? [...p.letters!] : p.tokens!;
+  const sep = spell ? "" : " ";
+  const [placed, setPlaced] = useState<number[]>([]);
+  const [tries, setTries] = useState(0);
+  const [state, setState] = useState<"play" | "retry" | "ok" | "reveal">("play");
+  const over = state === "ok" || state === "reveal";
+  const put = (k: number) => {
+    if (over || placed.includes(k)) return;
+    const now = [...placed, k];
+    setPlaced(now);
+    setState("play");
+    if (now.length < parts.length) return;
+    const answer = now.map((x) => parts[x]).join(sep);
+    if (!tries) onFirst(answer);
+    setTries(tries + 1);
+    if (answer === p.answer) setState("ok");
+    else if (tries) setState("reveal");
+    else { setState("retry"); setPlaced([]); }
+    if (answer === p.answer || tries) void speak(p.answer!, { unit });
+  };
+  const size = spell ? "h-14 w-12 text-3xl sm:h-16 sm:w-14" : "min-h-14 px-4 text-xl";
+  const shown = over ? (spell ? [...p.answer!] : p.answer!.split(" ")) : placed.map((k) => parts[k]);
+  return (
+    <>
+      <div className="card animate-pop space-y-4 text-center">
+        {vocab && <Pic src={vocab.image} emoji={vocab.emoji} className="mx-auto h-24 w-24" />}
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <p className="text-xl font-bold text-slate-700">{spell ? p.text : p.hintVi}</p>
+          <Listen text={p.answer!} unit={unit} />
+        </div>
+        <div lang="en" aria-live="polite" aria-label="Phần bé đã xếp" className={`flex min-h-20 flex-wrap items-center justify-center gap-2 rounded-2xl border-3 border-dashed p-3 ${state === "ok" ? "border-emerald-500 bg-emerald-50" : state === "reveal" ? "border-amber-400 bg-amber-50" : "border-sky-200 bg-sky-50"}`}>
+          {shown.map((t, k) => (
+            <button key={k} type="button" disabled={over} aria-label={`Bỏ ${t}`} onClick={() => setPlaced(placed.filter((_, x) => x !== k))} className={`${size} rounded-xl bg-white font-black text-brand-dark shadow-sm ring-1 ring-slate-200`}>{t}</button>
+          ))}
+        </div>
+      </div>
+      {!over && (
+        <div lang="en" className="flex flex-wrap justify-center gap-3">
+          {parts.map((t, k) => <button key={k} type="button" disabled={placed.includes(k)} onClick={() => put(k)} className={`${size} rounded-xl border-3 font-black text-brand-dark transition disabled:opacity-25 ${markClass.idle}`}>{t}</button>)}
+        </div>
+      )}
+      {over ? <><Feedback state={state === "ok" ? "ok" : "reveal"}>{state === "ok" ? "Đúng rồi! Giỏi lắm!" : <>Đáp án là <b lang="en">{p.answer}</b></>}</Feedback><Nav onNext={onNext} last={last} /></>
+        : state === "retry" ? <Feedback state="retry">Gần đúng rồi. Bé nghe mẫu rồi xếp lại nhé!</Feedback>
+        : <p className="text-center font-bold text-slate-600">Chạm vào ô đã xếp để bỏ ra.</p>}
+    </>
   );
 }

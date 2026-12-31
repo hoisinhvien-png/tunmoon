@@ -4,13 +4,13 @@ export type Vocab = {
 };
 export type Exercise = {
   id: string; type: string; prompt: string; word: string | null;
-  payload: { text?: string; audioText?: string; hintVi?: string; options?: string[]; answer?: string; pairs?: { left: string; right: string }[] };
+  payload: { text?: string; audioText?: string; hintVi?: string; options?: string[]; answer?: string; tokens?: string[]; letters?: string; pairs?: { left: string; right: string }[] };
 };
 export type Line = { speaker: string; en: string; vi: string };
 export type Unit = {
   id: string; grade: number; number: number; title: string; titleVi: string; isExtra: boolean; bookRef: string | null;
   status: "draft" | "published"; reviewed: boolean; activity: string; valueEn: string; valueVi: string;
-  phonics: { letter: string; sound: string; tipVi: string } | null;
+  phonics: { letter: string; sound: string; tipVi: string; words?: string[] } | null;
   chant: { en: string; vi: string }[];
   vocab: Vocab[]; patterns: { en: string; vi: string }[]; dialogue: Line[]; exercises: Exercise[];
 };

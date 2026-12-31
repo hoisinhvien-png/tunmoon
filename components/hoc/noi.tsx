@@ -8,7 +8,7 @@ import { useCheckpoint } from "../StudyTime";
 import { Feedback, Frame, Listen } from "./ui";
 import { Nav, type Done } from "./xem";
 
-const LOOK: Record<string, string> = { An: "bg-sky-600", Tom: "bg-emerald-700", Vy: "bg-rose-600", Kim: "bg-purple-600", Bin: "bg-amber-700", "Miss Hana": "bg-indigo-700" };
+const LOOK: Record<string, string> = { An: "bg-sky-600", Tom: "bg-emerald-700", Vy: "bg-rose-600", Kim: "bg-purple-600", Bin: "bg-amber-700", "Miss Hana": "bg-indigo-700", Seller: "bg-teal-700" };
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export function Dialogue({ unit, back, onDone }: { unit: Unit; back: string; onDone: Done }) {
