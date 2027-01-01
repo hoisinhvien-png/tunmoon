@@ -2,19 +2,26 @@ import Link from "next/link";
 import { GradePicker } from "@/components/GradePicker";
 import { Mascot } from "@/components/Mascot";
 import { Icon } from "@/components/Pic";
+import { Standing } from "@/components/Standing";
 import { getSession, getStudent } from "@/lib/auth";
 import { getLevels, lockOf } from "@/lib/access";
 import { ACTIVITIES, KINDS } from "@/lib/activities";
 import { doneKinds, gradeCounts, listUnits } from "@/lib/content";
+import { finishedUnits, getStanding } from "@/lib/standing";
 
 export default async function Home() {
   const [counts, student, session, levels] = await Promise.all([gradeCounts(), getStudent(), getSession(), getLevels()]);
   const grade = student && counts[student.grade] ? student.grade : 1;
-  const [units, done] = await Promise.all([listUnits(grade), student ? doneKinds(student.id) : {}]);
+  const [units, done, standing, finishedIds] = await Promise.all([
+    listUnits(grade), student ? doneKinds(student.id) : {}, student && getStanding(student.id, student.grade), student ? finishedUnits(student.id) : []]);
   // Bài đang học: bài đang mở đầu tiên chưa xong hết các hoạt động
   const role = session?.role ?? null;
   const open = units.filter((u, i) => !lockOf(i + 1, units.length, role, levels, u.access));
   const cur = open.find((u) => (((done as Record<string, string[]>)[u.id])?.length ?? 0) < KINDS.length) ?? open[0];
+  const curDone = (cur && (done as Record<string, string[]>)[cur.id]?.length) || 0;
+  // Bài đã xong vẫn được tính nếu sau đó quản trị khóa lại
+  const finished = finishedIds.flatMap((id) => units.find((u) => u.id === id) ?? []);
+  const reach = new Set([...open, ...finished]).size;
   const learn = [
     { href: `/lop/${grade}`, icon: "ui-backpack", box: "bg-blue-50 border-blue-100", t: "Chọn bài học", d: "Xem mọi bài của từng lớp và chọn bài bé thích.", a: "Xem bài học", lock: false },
     ...ACTIVITIES.map((a) => ({ href: cur ? `/hoc/${cur.id}/${a.kind}` : "/lop/1", icon: a.icon as string, box: a.color as string, t: a.title as string, d: `${a.desc}.`, a: "Vào học", lock: false })),
@@ -27,23 +34,25 @@ export default async function Home() {
   ];
   return (
     <div className="space-y-10">
-      <section className="relative overflow-hidden rounded-3xl border border-sky-200/80 bg-linear-to-br from-sky-100 via-blue-50 to-indigo-100 p-6 shadow-card sm:p-8 lg:p-12">
-        <div className="grid items-center gap-8 lg:grid-cols-12">
-          <div className="space-y-5 text-center lg:col-span-7 lg:text-left">
-            <p className="inline-flex items-center gap-2 rounded-full border border-sky-200 bg-white/90 px-3.5 py-1.5 text-xs font-extrabold text-brand-sky shadow-sm sm:text-sm">📚 Theo khung <span className="text-brand-dark">Global Success</span></p>
-            <h1 className="text-4xl leading-tight font-black tracking-tight text-brand-dark lg:text-5xl">{student ? <>Chào {student.name}!</> : <>TunMoon <span className="text-brand-primary">English</span></>}</h1>
-            <p className="mx-auto max-w-xl text-base font-semibold text-slate-600 sm:text-lg lg:mx-0">{student && cur ? <>Mình học tiếp Unit {cur.number}: <span lang="en">{cur.title}</span> nhé!</> : "Học tiếng Anh thật vui và miễn phí tại nhà cho bé tiểu học: từ vựng, flashcard, trò chơi, hội thoại và luyện nói mỗi ngày."}</p>
-            {student && cur ? <Link href={`/hoc/${cur.id}`} className="btn-main w-full sm:w-auto">🚀 Học tiếp Unit {cur.number}</Link> : <GradePicker start={grade} counts={counts} />}
-            {session && !student && <Link href="/ho-so" className="btn-soft">Chọn hồ sơ của bé</Link>}
+      <section className="relative overflow-hidden rounded-3xl border border-sky-200/80 bg-linear-to-r from-sky-100 via-blue-50 to-indigo-100 p-4 shadow-card sm:p-5">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-5">
+          <div className="relative shrink-0">
+            <div className="absolute inset-1 rounded-full bg-amber-200/60 blur-lg" />
+            {["-top-1 left-0 h-4 w-4", "top-2 -right-1 h-3.5 w-3.5", "right-0 bottom-1 h-4 w-4"].map((c, i) => <span key={c} className={`absolute animate-twinkle ${c}`} style={{ animationDelay: `${i * 0.5}s` }}><Icon name="ui-star" className="h-full w-full" /></span>)}
+            <Mascot outfit={student?.outfit} className="relative h-20 w-20 animate-float drop-shadow-lg sm:h-24 sm:w-24" />
           </div>
-          <div className="flex justify-center lg:col-span-5">
-            <div className="relative flex h-64 w-64 items-center justify-center sm:h-72 sm:w-72 lg:h-80 lg:w-80">
-              <div className="absolute inset-4 rounded-full bg-linear-to-tr from-amber-200/60 via-sky-200/50 to-white/80 blur-xl" />
-              {["top-4 left-6 h-7 w-7", "top-12 right-4 h-5 w-5", "bottom-12 left-4 h-6 w-6", "right-8 bottom-14 h-8 w-8"].map((c, i) => <span key={c} className={`absolute animate-twinkle ${c}`} style={{ animationDelay: `${i * 0.5}s` }}><Icon name="ui-star" className="h-full w-full" /></span>)}
-              <Mascot outfit={student?.outfit} className="relative h-60 w-60 animate-float drop-shadow-xl sm:h-64 sm:w-64" />
-            </div>
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-extrabold text-brand-sky">Theo khung Global Success</p>
+            <h1 className="text-2xl leading-tight font-black tracking-tight text-brand-dark sm:text-3xl">{student ? <>Chào {student.name}!</> : <>TunMoon <span className="text-brand-primary">English</span></>}</h1>
+            <p className="mt-0.5 text-sm font-semibold text-slate-600 sm:text-base">{student && cur ? <>Mình học tiếp Unit {cur.number}: <span lang="en">{cur.title}</span> nhé!</> : "Học tiếng Anh thật vui và miễn phí tại nhà cho bé tiểu học."}</p>
           </div>
+          {student && cur ? <Link href={`/hoc/${cur.id}`} className="btn-main w-full sm:w-auto">🚀 Học tiếp Unit {cur.number}</Link>
+            : session && !student ? <Link href="/ho-so" className="btn-main w-full sm:w-auto">Chọn hồ sơ của bé</Link> : null}
         </div>
+        {student && standing ? (
+          <Standing grade={student.grade} {...standing} finished={finished.length} units={reach} last={finished[0]}
+            current={cur && curDone < KINDS.length ? { number: cur.number, title: cur.title, done: curDone, of: KINDS.length } : undefined} />
+        ) : <div className="mt-4"><GradePicker start={grade} counts={counts} /></div>}
       </section>
       <Cards title="Khám phá góc học tập của bé" text={cur ? `Các hoạt động dưới đây mở bài Unit ${cur.number}: ${cur.title}.` : "Chọn một hoạt động để luyện tiếng Anh cùng bạn TunMoon nhé!"} cards={learn} />
       <Cards title="Theo dõi và phần thưởng" text={session ? "Ôn đúng lúc, đổi sao và xem kết quả của bé." : "Các phần này cần tài khoản miễn phí để lưu kết quả của bé."} cards={mine} />
