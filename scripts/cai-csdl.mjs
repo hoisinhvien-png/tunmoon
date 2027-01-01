@@ -76,8 +76,8 @@ async function seed() {
     const extraFile = `bo-sung-lop-${g}.json`;
     const extra = fs.existsSync(path.join(root, "data", extraFile)) ? read(extraFile) : {};
     const all = read(`lop-${g}.json`).units;
-    // Bài đã được giáo viên duyệt thì không bị tệp dữ liệu ghi đè.
-    const { rows: kept } = await db.query("SELECT ext_id FROM units WHERE reviewed_at IS NOT NULL AND ext_id = ANY($1)", [all.map((u) => u.id)]);
+    // Bài giáo viên đã duyệt hoặc đã sửa trên web thì không bị tệp dữ liệu ghi đè.
+    const { rows: kept } = await db.query("SELECT ext_id FROM units WHERE (reviewed_at IS NOT NULL OR edited_at IS NOT NULL) AND ext_id = ANY($1)", [all.map((u) => u.id)]);
     const units = all.filter((u) => !kept.some((k) => k.ext_id === u.id));
     // Gửi cả lớp trong vài câu lệnh, vì máy chủ ở xa thì mỗi câu lệnh mất một lượt đi về.
     const image = (u, w) => extra[u.id]?.images?.[w] ?? (g === 1 ? `/hinh.svg#${w.replace(/ /g, "_")}` : null);
@@ -119,6 +119,6 @@ async function seed() {
        JOIN units u ON u.ext_id = x.unit LEFT JOIN vocabularies v ON v.ext_id = x.word_id ORDER BY u.id, x.n
        ON CONFLICT (ext_id) DO UPDATE SET vocab_id = EXCLUDED.vocab_id, type = EXCLUDED.type, skill = EXCLUDED.skill, prompt_vi = EXCLUDED.prompt_vi, payload = EXCLUDED.payload`,
       [rows((u) => u.exercises.map(({ id, type, skill, promptVi, wordId, ...payload }, i) => ({ ext_id: id, unit: u.id, word_id: wordId ?? null, n: i + 1, type, skill, prompt: promptVi, payload })))]);
-    console.log(`Lớp ${g}: nạp ${units.length} bài${kept.length ? `, giữ nguyên ${kept.length} bài đã duyệt` : ""}`);
+    console.log(`Lớp ${g}: nạp ${units.length} bài${kept.length ? `, giữ nguyên ${kept.length} bài giáo viên đã duyệt hoặc sửa` : ""}`);
   }
 }

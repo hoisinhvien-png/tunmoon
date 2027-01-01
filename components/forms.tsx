@@ -26,7 +26,7 @@ export function LoginForm() {
   const router = useRouter();
   const { busy, error, run } = useSubmit();
   return (
-    <form onSubmit={(e) => { const d = data(e); void run(async () => { await call("/api/auth/login", "POST", d); router.push("/ho-so"); router.refresh(); }); }} className="space-y-4">
+    <form onSubmit={(e) => { const d = data(e); void run(async () => { const r = await call<{ role: string }>("/api/auth/login", "POST", d); router.push(r.role === "parent" ? "/ho-so" : "/quan-tri"); router.refresh(); }); }} className="space-y-4">
       <Field label="Email hoặc số điện thoại" name="contact" autoComplete="username" />
       <Field label="Mật khẩu" name="password" type="password" autoComplete="current-password" />
       <Err>{error}</Err>
@@ -58,7 +58,7 @@ export function NewStudent({ first }: { first: boolean }) {
     <form onSubmit={(e) => { const d = data(e); void run(async () => { await call("/api/students", "POST", { name: d.name, grade: Number(d.grade), consentLearning: d.learning === "on", consentVoice: d.voice === "on" }); router.push("/"); router.refresh(); }); }} className="card space-y-5">
       <h2 className="text-2xl font-black text-brand-dark">{first ? "Tạo hồ sơ cho bé" : "Thêm hồ sơ"}</h2>
       <Field label="Tên gọi của bé" name="name" maxLength={50} autoComplete="off" hint="Nên dùng tên ở nhà, không cần họ tên đầy đủ." />
-      <label className="block space-y-1.5"><span className="block text-sm font-extrabold text-slate-700">Lớp</span><select name="grade" defaultValue="1" className="field">{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Lớp {n}{n > 1 ? " (bài học đang được soạn)" : ""}</option>)}</select></label>
+      <label className="block space-y-1.5"><span className="block text-sm font-extrabold text-slate-700">Lớp</span><select name="grade" defaultValue="1" className="field">{[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>Lớp {n}</option>)}</select></label>
       <fieldset className="space-y-3 rounded-2xl bg-slate-50 p-4">
         <legend className="float-left mb-2 w-full font-black text-brand-dark">Phụ huynh đồng ý</legend>
         <label className="clear-both flex items-start gap-3 font-semibold"><input type="checkbox" name="learning" required className="mt-1 h-6 w-6 shrink-0" /><span><b>Lưu tiến độ học của bé</b> (bắt buộc): tên gọi, lớp, kết quả bài làm, thời gian học.</span></label>

@@ -21,6 +21,7 @@ export async function createSession(accountId: number) {
     `INSERT INTO sessions (token_hash, account_id, student_id, expires_at)
      VALUES ($1, $2, (SELECT min(id) FROM student_profiles WHERE parent_id = $2 HAVING count(*) = 1), now() + $3 * interval '1 day')`,
     [hash(token), accountId, DAYS]);
+  await q("UPDATE accounts SET last_login_at = now() WHERE id = $1", [accountId]);
   const secure = (await headers()).get("x-forwarded-proto") === "https";
   (await cookies()).set(COOKIE, token, { httpOnly: true, sameSite: "lax", secure, path: "/", maxAge: DAYS * 86400 });
 }
@@ -39,7 +40,7 @@ export const getSession = cache(async (): Promise<Session | null> => {
     `SELECT s.token_hash AS hash, s.account_id AS "accountId", a.full_name AS name, a.role, s.student_id AS "studentId",
             coalesce(s.parent_until > now(), false) AS "parentOpen"
      FROM sessions s JOIN accounts a ON a.id = s.account_id
-     WHERE s.token_hash = $1 AND s.expires_at > now() AND a.deleted_at IS NULL`, [hash(t)]);
+     WHERE s.token_hash = $1 AND s.expires_at > now() AND a.deleted_at IS NULL AND a.locked_at IS NULL`, [hash(t)]);
   return r ?? null;
 });
 
@@ -84,5 +85,10 @@ export async function needOwnStudent(idText: string, s: Session) {
 export async function needTeacher() {
   const s = await needSession();
   if (s.role === "parent") throw new ApiError(403, "Trang này dành cho giáo viên.");
+  return s;
+}
+export async function needAdmin() {
+  const s = await needSession();
+  if (s.role !== "admin") throw new ApiError(403, "Chỉ quản trị viên làm được việc này.");
   return s;
 }

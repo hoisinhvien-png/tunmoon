@@ -3,17 +3,17 @@ import { GradePicker } from "@/components/GradePicker";
 import { Mascot } from "@/components/Mascot";
 import { Icon } from "@/components/Pic";
 import { getSession, getStudent } from "@/lib/auth";
-import { ACCOUNT_PERCENT, GUEST_UNITS, openCount } from "@/lib/access";
+import { getLevels, lockOf } from "@/lib/access";
 import { ACTIVITIES, KINDS } from "@/lib/activities";
 import { doneKinds, gradeCounts, listUnits } from "@/lib/content";
 
 export default async function Home() {
-  const [counts, student, session] = await Promise.all([gradeCounts(), getStudent(), getSession()]);
+  const [counts, student, session, levels] = await Promise.all([gradeCounts(), getStudent(), getSession(), getLevels()]);
   const grade = student && counts[student.grade] ? student.grade : 1;
   const [units, done] = await Promise.all([listUnits(grade), student ? doneKinds(student.id) : {}]);
   // Bài đang học: bài đang mở đầu tiên chưa xong hết các hoạt động
   const role = session?.role ?? null;
-  const open = units.slice(0, openCount(units.length, role));
+  const open = units.filter((u, i) => !lockOf(i + 1, units.length, role, levels, u.access));
   const cur = open.find((u) => (((done as Record<string, string[]>)[u.id])?.length ?? 0) < KINDS.length) ?? open[0];
   const learn = [
     { href: `/lop/${grade}`, icon: "ui-backpack", box: "bg-blue-50 border-blue-100", t: "Chọn bài học", d: "Xem mọi bài của từng lớp và chọn bài bé thích.", a: "Xem bài học", lock: false },
@@ -49,7 +49,7 @@ export default async function Home() {
       <Cards title="Theo dõi và phần thưởng" text={session ? "Ôn đúng lúc, đổi sao và xem kết quả của bé." : "Các phần này cần tài khoản miễn phí để lưu kết quả của bé."} cards={mine} />
       {!session && (
         <section className="flex flex-col items-center gap-4 rounded-3xl border border-sky-200 bg-sky-50 p-6 text-center sm:flex-row sm:text-left">
-          <p className="flex-1 font-semibold text-sky-950">Khách học thử <strong>{GUEST_UNITS} bài đầu</strong> của mỗi lớp. Có tài khoản miễn phí, bé học được tới <strong>{ACCOUNT_PERCENT}% số bài</strong> của mỗi lớp.</p>
+          <p className="flex-1 font-semibold text-sky-950">Khách học thử <strong>{levels.guestUnits} bài đầu</strong> của mỗi lớp. Có tài khoản miễn phí, bé học được tới <strong>{levels.accountPercent}% số bài</strong> của mỗi lớp.</p>
           <div className="flex flex-wrap justify-center gap-3"><Link href="/dang-ky" className="btn-main">Tạo tài khoản miễn phí</Link><Link href="/dang-nhap" className="btn-soft">Đăng nhập</Link></div>
         </section>
       )}

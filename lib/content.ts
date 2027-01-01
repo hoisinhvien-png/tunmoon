@@ -9,7 +9,7 @@ export async function gradeCounts(): Promise<Record<number, number>> {
 
 export async function listUnits(grade: number): Promise<UnitCard[]> {
   return q<UnitCard>(
-    `SELECT u.ext_id AS id, u.unit_number AS number, u.title, u.title_vi AS "titleVi", u.is_extra AS "isExtra",
+    `SELECT u.ext_id AS id, u.unit_number AS number, u.title, u.title_vi AS "titleVi", u.is_extra AS "isExtra", u.access_mode AS access,
        (array_agg(v.image_url ORDER BY v.order_index))[1] AS image, array_agg(v.word ORDER BY v.order_index) AS words
      FROM units u JOIN vocabularies v ON v.unit_id = u.id
      WHERE u.grade_id = $1 AND u.status = 'published' GROUP BY u.id ORDER BY u.unit_number`, [grade]);

@@ -99,7 +99,7 @@ async function grade(c: PoolClient, studentId: number, unitPk: number | null, r:
       seen.add(a.exercise);
       const { rows: [e] } = await c.query(
         `SELECT e.id, e.vocab_id, e.payload, e.unit_id FROM exercises e JOIN units u ON u.id = e.unit_id
-         WHERE e.ext_id = $1 AND u.status = 'published' AND (e.unit_id = $2 OR ($2::int IS NULL AND EXISTS (SELECT 1 FROM vocab_progress p WHERE p.student_id = $3 AND p.vocab_id = e.vocab_id)))`, [a.exercise, unitPk, studentId]);
+         WHERE e.ext_id = $1 AND u.status = 'published' AND u.access_mode <> 'locked' AND (e.unit_id = $2 OR ($2::int IS NULL AND EXISTS (SELECT 1 FROM vocab_progress p WHERE p.student_id = $3 AND p.vocab_id = e.vocab_id)))`, [a.exercise, unitPk, studentId]);
       if (!e) throw new ApiError(400, "Câu hỏi không thuộc bài học này.");
       let ok = true;
       if (Array.isArray(a.pairs)) {
@@ -179,7 +179,7 @@ export async function notebook(studentId: number) {
   return q<{ id: string; word: string; meaning: string; image: string | null; status: string; box: number; due: boolean; unit: string; exercise: string; options: string[] }>(
     `SELECT v.ext_id AS id, v.word, v.meaning_vi AS meaning, v.image_url AS image, p.status, p.box, p.next_review_at <= now() AS due, u.ext_id AS unit,
        e.ext_id AS exercise, e.payload->'options' AS options
-     FROM vocab_progress p JOIN vocabularies v ON v.id = p.vocab_id JOIN units u ON u.id = v.unit_id AND u.status = 'published'
+     FROM vocab_progress p JOIN vocabularies v ON v.id = p.vocab_id JOIN units u ON u.id = v.unit_id AND u.status = 'published' AND u.access_mode <> 'locked'
      JOIN exercises e ON e.vocab_id = v.id AND e.type = 'listen_choose'
      WHERE p.student_id = $1 ORDER BY p.next_review_at, v.id`, [studentId]);
 }

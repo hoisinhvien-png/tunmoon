@@ -14,7 +14,9 @@ export type Unit = {
   chant: { en: string; vi: string }[];
   vocab: Vocab[]; patterns: { en: string; vi: string }[]; dialogue: Line[]; exercises: Exercise[];
 };
-export type UnitCard = { id: string; number: number; title: string; titleVi: string; isExtra: boolean; image: string | null; words: string[] };
+export type UnitCard = { id: string; number: number; title: string; titleVi: string; isExtra: boolean; image: string | null; words: string[]; access: Access };
+/** Mức mở riêng của bài do quản trị đặt. auto: theo mức chung. */
+export type Access = "auto" | "locked" | "account" | "all";
 export type Student = {
   id: number; name: string; grade: number; stars: number; streak: number;
   sessionLimit: number; dailyLimit: number; voice: boolean; outfit: { slot: string; icon: string }[];

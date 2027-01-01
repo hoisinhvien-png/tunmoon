@@ -15,7 +15,7 @@ export function Header({ account, student }: { account: { name: string; role: st
   const streak = student ? student.streak : guest.streak;
   const nav = [
     ["/", "Trang chủ"], [`/lop/${student?.grade ?? 1}`, "Bài học"], ["/so-tay", "Sổ tay"], ["/cua-hang", "Cửa hàng Sao"], ["/phu-huynh", "Góc Phụ huynh"],
-    ...(account && account.role !== "parent" ? [["/quan-tri", "Duyệt bài"]] : []),
+    ...(account && account.role !== "parent" ? [["/quan-tri", account.role === "admin" ? "Quản trị" : "Duyệt bài"]] : []),
   ];
   const showNumbers = !account || student;
   const logout = async () => { await call("/api/auth/logout", "POST").catch(() => {}); setOpen(false); router.push("/"); router.refresh(); };

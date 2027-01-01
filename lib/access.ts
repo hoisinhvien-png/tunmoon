@@ -1,42 +1,56 @@
 import "server-only";
+import { cache } from "react";
 import { notFound, redirect } from "next/navigation";
 import { getSession, getStudent, type Session } from "./auth";
 import { getUnit } from "./content";
 import { q } from "./db";
+import type { Access } from "./types";
 
-// ---------- Mức mở bài. Muốn đổi thì sửa hai số này. ----------
-/** Khách chưa đăng nhập được học thử bấy nhiêu bài đầu của mỗi lớp. */
-export const GUEST_UNITS = 2;
-/** Người đã đăng nhập được học tối đa bấy nhiêu phần trăm số bài của mỗi lớp (làm tròn xuống). */
-export const ACCOUNT_PERCENT = 60;
+// ---------- Mức mở bài. Quản trị chỉnh ở trang Quản trị > Cấu hình; đây là mức dùng khi chưa chỉnh. ----------
+/** guestUnits: khách học thử bấy nhiêu bài đầu mỗi lớp. accountPercent: người đăng nhập học tối đa bấy nhiêu phần trăm số bài mỗi lớp (làm tròn xuống). */
+export type Levels = { guestUnits: number; accountPercent: number };
+export const DEFAULT_LEVELS: Levels = { guestUnits: 2, accountPercent: 60 };
+export const getLevels = cache(async (): Promise<Levels> => {
+  const [r] = await q("SELECT value FROM app_settings WHERE key = 'levels'");
+  return { ...DEFAULT_LEVELS, ...r?.value };
+});
 
 type Role = Session["role"] | null;
-/** Số bài đầu của một lớp đang mở. Giáo viên và quản trị xem được mọi bài để duyệt. */
-export function openCount(total: number, role: Role) {
+/** Số bài đầu của một lớp mở theo mức chung. Giáo viên và quản trị xem được mọi bài. */
+export function openCount(total: number, role: Role, lv: Levels) {
   if (role && role !== "parent") return total;
-  const guest = Math.min(GUEST_UNITS, total);
-  return role ? Math.max(guest, Math.floor((total * ACCOUNT_PERCENT) / 100)) : guest;
+  const guest = Math.min(lv.guestUnits, total);
+  return role ? Math.max(guest, Math.floor((total * lv.accountPercent) / 100)) : guest;
 }
 
-/** Vị trí của bài trong các bài đang phát hành cùng lớp. */
-export async function unitPlace(extId: string): Promise<{ rank: number; total: number } | null> {
-  const [r] = await q(
-    `SELECT count(*)::int AS total, (count(*) FILTER (WHERE x.unit_number <= u.unit_number))::int AS rank
-     FROM units u JOIN units x ON x.grade_id = u.grade_id AND x.status = 'published'
-     WHERE u.ext_id = $1 AND u.status = 'published' GROUP BY u.id`, [extId]);
-  return r ?? null;
+export type Lock = null | "login" | "later" | "paused";
+/** null: đang mở. "login": đăng nhập là mở. "later": đăng nhập cũng chưa mở. "paused": quản trị đang khóa bài. */
+export function lockOf(rank: number, total: number, role: Role, lv: Levels, access: Access): Lock {
+  if (role && role !== "parent") return null;
+  if (access === "locked") return "paused";
+  if (access === "all" || rank <= openCount(total, role, lv)) return null;
+  if (access === "account") return role ? null : "login";
+  return !role && rank <= openCount(total, "parent", lv) ? "login" : "later";
 }
 
-export type Lock = null | "login" | "later";
-/** null: đang mở. "login": đăng nhập là mở. "later": đăng nhập cũng chưa mở. */
-export function lockOf(rank: number, total: number, role: Role): Lock {
-  if (rank <= openCount(total, role)) return null;
-  return !role && rank <= openCount(total, "parent") ? "login" : "later";
+/** Bài có mở cho người này không, tính theo vị trí trong các bài đang phát hành cùng lớp. */
+export async function unitLock(extId: string, role: Role) {
+  const [rows, lv] = await Promise.all([
+    q<{ id: string; access: Access }>(
+      `SELECT x.ext_id AS id, x.access_mode AS access FROM units x
+       WHERE x.status = 'published' AND x.grade_id = (SELECT grade_id FROM units WHERE ext_id = $1) ORDER BY x.unit_number`, [extId]),
+    getLevels()]);
+  const at = rows.findIndex((r) => r.id === extId);
+  if (at < 0) return null;
+  const count = (r: Role) => rows.filter((x, i) => !lockOf(i + 1, rows.length, r, lv, x.access)).length;
+  return { total: rows.length, open: { guest: count(null), account: count("parent") }, lock: lockOf(at + 1, rows.length, role, lv, rows[at].access) };
 }
 
 export async function openUnit(id: string) {
-  const [unit, place, session, student] = await Promise.all([getUnit(id), unitPlace(id), getSession(), getStudent()]);
+  const [unit, session, student] = await Promise.all([getUnit(id), getSession(), getStudent()]);
+  const place = unit && (await unitLock(id, session?.role ?? null));
   if (!unit || !place) notFound();
-  if (session && !student) redirect("/ho-so");
-  return { unit, student, signedIn: !!session, total: place.total, lock: lockOf(place.rank, place.total, session?.role ?? null) };
+  // Giáo viên và quản trị xem thử được mà không cần tạo hồ sơ bé
+  if (session?.role === "parent" && !student) redirect("/ho-so");
+  return { unit, student, signedIn: !!session, ...place };
 }

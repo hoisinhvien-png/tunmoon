@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return { title: u ? `Unit ${u.number}: ${u.title}` : "Bài học" };
 }
 export default async function Page({ params }: P) {
-  const { unit, student, signedIn, total, lock } = await openUnit((await params).unit);
-  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} signedIn={signedIn} />;
+  const { unit, student, signedIn, total, open, lock } = await openUnit((await params).unit);
+  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} open={open} signedIn={signedIn} />;
   const done = student ? (await doneKinds(student.id))[unit.id] ?? [] : null;
   return (
     <div className="space-y-6">

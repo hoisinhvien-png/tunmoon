@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Header } from "@/components/Header";
+import { TrackView } from "@/components/TrackView";
 import { getSession, getStudent } from "@/lib/auth";
 import "./globals.css";
 
@@ -15,6 +16,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
   return (
     <html lang="vi">
       <body className="flex flex-col font-sans text-slate-800 antialiased">
+        <TrackView />
         <Header account={s && { name: s.name, role: s.role }} student={student} />
         <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 sm:py-8 lg:px-8">{children}</main>
         <footer className="mt-10 bg-brand-dark text-white">

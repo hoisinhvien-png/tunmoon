@@ -18,9 +18,10 @@ npm run dev
 | Biến | Việc |
 |---|---|
 | `DATABASE_URL` | Địa chỉ PostgreSQL. Bắt buộc. Máy chủ phải nhận kết nối từ Internet, vì IP của Vercel thay đổi |
+| `MA_QUAN_TRI` | Mã tự đặt, từ 12 ký tự, để đặt quản trị viên đầu tiên ở trang `/kich-hoat-quan-tri`. Dùng xong thì xóa |
 | `MA_XEM_THU` | Mã xem thử. Khi có biến này, trang hỏi mã trước khi vào (ô tên để gì cũng được). Bỏ biến và deploy lại để mở cho mọi người |
 
-Mỗi lần Vercel dựng bản chính thức (nhánh `main`), app tự tạo bảng nếu chưa có và nạp bài học nếu nội dung đổi; không xóa bảng, gặp bảng trùng tên thì dừng. Nếu không nối được cơ sở dữ liệu, app vẫn được dựng; xem lý do trong *Build Logs*. Mở `/api/suc-khoe` để xem app đã nối được cơ sở dữ liệu chưa.
+Mỗi lần Vercel dựng bản chính thức (nhánh `main`), app tự tạo bảng nếu chưa có và nạp bài học nếu nội dung đổi; không xóa bảng, gặp bảng trùng tên thì dừng. Nếu không nối được cơ sở dữ liệu hoặc cập nhật bảng bị lỗi, Vercel dừng dựng và giữ bản đang chạy; xem lý do trong *Build Logs*. Mở `/api/suc-khoe` để xem app đã nối được cơ sở dữ liệu chưa.
 
 ## Bảo mật
 
@@ -28,7 +29,7 @@ Không đưa tệp `.env`, mật khẩu hay token lên GitHub. `.gitignore` đã
 
 ## Mức mở bài
 
-Khách học thử 2 bài đầu của mỗi lớp. Người đã đăng nhập học tối đa 60% số bài của mỗi lớp, làm tròn xuống (lớp 1: 10 trên 17 bài). Giáo viên và quản trị xem được mọi bài. Muốn đổi thì sửa `GUEST_UNITS` và `ACCOUNT_PERCENT` ở đầu tệp `lib/access.ts`.
+Khách học thử 2 bài đầu của mỗi lớp. Người đã đăng nhập học tối đa 60% số bài của mỗi lớp, làm tròn xuống (lớp 1: 10 trên 17 bài). Giáo viên và quản trị xem được mọi bài. Quản trị viên đổi hai số này ở *Quản trị > Cấu hình*, và khóa hoặc mở riêng từng bài ở trang của bài đó.
 
 ## Tải lên GitHub
 

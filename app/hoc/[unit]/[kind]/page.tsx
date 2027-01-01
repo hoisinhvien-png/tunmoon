@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function Page({ params }: P) {
   const p = await params;
   if (!ACTIVITIES.some((a) => a.kind === p.kind)) notFound();
-  const { unit, student, signedIn, total, lock } = await openUnit(p.unit);
-  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} signedIn={signedIn} />;
+  const { unit, student, signedIn, total, open, lock } = await openUnit(p.unit);
+  if (lock) return <LockedUnit lock={lock} grade={unit.grade} total={total} open={open} signedIn={signedIn} />;
   const of = (t: string) => unit.exercises.filter((e) => e.type === t);
   const word = (w: string) => unit.vocab.find((v) => v.word === w)!;
   const listen = shuffle(of("listen_choose")).map((e) => ({
